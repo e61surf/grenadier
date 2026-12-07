@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390" role="img" aria-label="INEOS Grenadier Multiplex CAN Bus Architecture Schematic">
+  <defs>
+    <linearGradient id="etgwGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="390" fill="#070b12"/>
+  <g stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="0" y1="75" x2="820" y2="75" />
+    <line x1="0" y1="195" x2="820" y2="195" />
+    <line x1="0" y1="315" x2="820" y2="315" />
+  </g>
+  <g>
+    <rect x="16" y="120" width="165" height="150" rx="10" fill="#0f172a" stroke="#06b6d4" stroke-width="2"/>
+    <text x="98" y="145" text-anchor="middle" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">SAE J1962 16-Pin DLC</text>
+    <text x="98" y="162" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">Beneath Steering Column</text>
+    <line x1="30" y1="172" x2="166" y2="172" stroke="#334155"/>
+    <text x="32" y="190" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="10">Pin 4 : Chassis GND</text>
+    <text x="32" y="206" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="10">Pin 5 : Signal GND</text>
+    <text x="32" y="222" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">Pin 6 : CAN High (500k)</text>
+    <text x="32" y="238" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">Pin 14: CAN Low (500k)</text>
+    <text x="32" y="254" fill="#f97316" font-family="JetBrains Mono, monospace" font-size="10">Pin 16: +12V Unswitched</text>
+  </g>
+  <line x1="181" y1="188" x2="258" y2="188" stroke="#06b6d4" stroke-width="3"/>
+  <line x1="181" y1="202" x2="258" y2="202" stroke="#0284c7" stroke-width="3" stroke-dasharray="5,3"/>
+  <text x="219" y="178" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9">ISO 11898-2</text>
+  <text x="219" y="220" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9">UDS / ISO-TP</text>
+  <g>
+    <rect x="258" y="88" width="190" height="214" rx="12" fill="url(#etgwGrad)" stroke="#f97316" stroke-width="2.5"/>
+    <text x="353" y="114" text-anchor="middle" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">BOSCH ETGW</text>
+    <text x="353" y="130" text-anchor="middle" fill="#fdba74" font-family="JetBrains Mono, monospace" font-size="10">Req: 0x0682 | Res: 0x0602</text>
+    <line x1="274" y1="140" x2="432" y2="140" stroke="#475569"/>
+    <text x="353" y="158" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="10" font-weight="600">Security Firewall &amp; Router</text>
+    <text x="274" y="176" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="9.5">• Blocks raw frame injection</text>
+    <text x="274" y="192" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="9.5">• Filters 0x07DF broadcasts</text>
+    <text x="274" y="208" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="9.5">• Routes addressed UDS (0x22/2E)</text>
+    <text x="274" y="224" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="9.5">• Terminal Power &amp; Immobilizer</text>
+    <rect x="274" y="238" width="158" height="48" rx="6" fill="#090d16" stroke="#334155"/>
+    <text x="353" y="254" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9">Fuses: FI16 (30A), FI19 (15A)</text>
+    <text x="353" y="268" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9">FI37 (7.5A Rear) / FU05 (5A Bay)</text>
+  </g>
+  <path d="M 448 125 L 515 65 L 540 65" fill="none" stroke="#ef4444" stroke-width="3"/>
+  <path d="M 448 175 L 540 160" fill="none" stroke="#10b981" stroke-width="3"/>
+  <path d="M 448 225 L 540 255" fill="none" stroke="#eab308" stroke-width="3"/>
+  <path d="M 353 302 L 353 345 L 540 345" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="6,4"/>
+  <g>
+    <rect x="540" y="22" width="262" height="82" rx="8" fill="#0f172a" stroke="#ef4444" stroke-width="2"/>
+    <text x="554" y="42" fill="#f87171" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">FACAN (Fast CAN — 500 kbps)</text>
+    <text x="554" y="57" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10">Powertrain Backbone: Torque, Pedal, RPM, Gear</text>
+    <text x="554" y="75" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">DME/DDE (0x0692) • EGS ZF 8HP (0x0618)</text>
+    <text x="554" y="90" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">GWS Shifter (0x065E) • TTC Cluster (0x0690)</text>
+  </g>
+  <g>
+    <rect x="540" y="118" width="262" height="82" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+    <text x="554" y="138" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CHCAN (Chassis CAN — 500 kbps)</text>
+    <text x="554" y="153" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10">Dynamic Stability, Steering, Yaw &amp; ADAS Vision</text>
+    <text x="554" y="171" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">ESC (0x06A9) • EHPS Steering (0x06AA)</text>
+    <text x="554" y="186" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">FCM Camera (0x0691) • SCM (0x069A) • PDC (0x0686)</text>
+  </g>
+  <g>
+    <rect x="540" y="214" width="262" height="88" rx="8" fill="#0f172a" stroke="#eab308" stroke-width="2"/>
+    <text x="554" y="234" fill="#facc15" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">BodyCAN (Cabin &amp; Utility — 500 kbps)</text>
+    <text x="554" y="249" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="10">Lighting, TPMS, Infotainment, HVAC, Towing</text>
+    <text x="554" y="267" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">BCM (0x0681) • HU (0x0683) • TRM Tow (0x06BB)</text>
+    <text x="554" y="282" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">CCU (0x0689) • RVC (0x0687) • ACM Airbag (0x0688)</text>
+  </g>
+  <g>
+    <rect x="540" y="314" width="262" height="62" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="2"/>
+    <text x="554" y="334" fill="#c084fc" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Single-Wire LIN Sub-Buses</text>
+    <text x="554" y="350" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="9.5">Key Barrel Transponder Reader (to ETGW)</text>
+    <text x="554" y="364" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9">Steering Column Switch Matrix • Door Mirrors</text>
+  </g>
+</svg>

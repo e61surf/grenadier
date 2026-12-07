@@ -1,0 +1,189 @@
+import { BOM_ITEMS } from "@/lib/portal/bom";
+import { BUS_DETAILS } from "@/lib/portal/buses";
+import { DIDS } from "@/lib/portal/dids";
+import { ECU_LIST } from "@/lib/portal/ecus";
+import { FLASH_STEPS } from "@/lib/portal/flash-steps";
+import {
+  CONVERTER_ALTS,
+  DIY_LINES,
+  DIY_PRESETS,
+  DIY_REFERENCE,
+  FOUR_WIRE_BANNER,
+  INSTALL_STEPS,
+  INSTALL_TIME,
+  INSTALL_TOOLS,
+  LEGALITY_NOTE,
+  NONAME_RULES,
+  ORGG_DIY_MODE_ID,
+  ORGG_PRODUCT,
+  ORGG_SCHEMATIC,
+  ORGG_SCHEMATIC_LEGEND,
+  SAFETY_NOTES,
+  SOCKET_HOOKUP,
+  SOCKET_NOTE,
+  VEHICLE_HOOKUP,
+  WARRANTY_NOTE,
+} from "@/lib/portal/orgg-diy";
+import { REFERENCES } from "@/lib/portal/references";
+import { TOOL_MATRIX } from "@/lib/portal/tools";
+import { buildUdsFrame, UDS_SERVICES } from "@/lib/portal/uds-sim";
+
+export type CatalogFile = {
+  file: string;
+  title: string;
+  description: string;
+};
+
+export const CATALOGS: CatalogFile[] = [
+  {
+    file: "ecus.json",
+    title: "ECUs",
+    description: "Sixteen modules with acronym, name, diagnostic request ID, response ID, bus, and notes.",
+  },
+  {
+    file: "buses.json",
+    title: "Buses",
+    description: "DLC, ETGW, FACAN, CHCAN, BodyCAN, and LIN. Only the OBD-II DLC bitrate is confirmed at 500 kbps.",
+  },
+  {
+    file: "uds.json",
+    title: "UDS services and DIDs",
+    description: "Service catalog with example frames addressed to the BCM, plus identification DIDs.",
+  },
+  {
+    file: "flash-steps.json",
+    title: "Flash steps",
+    description: "Eight-step programming sequence. Example traces use the DME address 0x0692 / 0x0612.",
+  },
+  {
+    file: "bom.json",
+    title: "Tow parts",
+    description: "Tow and brake-controller parts with cost ranges and source URLs. Builder checkboxes are omitted.",
+  },
+  {
+    file: "orgg-diy.json",
+    title: "ORGG 4-wire DIY kit",
+    description: "ORGG-TW1 product facts, DIY parts lines, vehicle and socket hookup, and install notes.",
+  },
+  {
+    file: "tools.json",
+    title: "Diagnostic tools",
+    description: "Comparison of dealer, aftermarket, and open-source tools: role, protocol layer, license, and fit.",
+  },
+  {
+    file: "references.json",
+    title: "Sources",
+    description: "External citations with id, category (CAN_UDS, TOOLS_HW, TOWING), title, and URL.",
+  },
+];
+
+const EXAMPLE_ECU = ECU_LIST.find((ecu) => ecu.acronym === "BCM") ?? ECU_LIST[0];
+
+function catalogBody(file: string): unknown {
+  switch (file) {
+    case "ecus.json":
+      return {
+        id: "ecus",
+        title: "ECU diagnostic addresses",
+        html: "/architecture",
+        records: ECU_LIST,
+      };
+    case "buses.json":
+      return {
+        id: "buses",
+        title: "Buses",
+        html: "/architecture",
+        records: BUS_DETAILS,
+      };
+    case "uds.json":
+      return {
+        id: "uds",
+        title: "UDS services and DIDs",
+        html: "/uds",
+        exampleEcu: EXAMPLE_ECU.acronym,
+        exampleRequestId: EXAMPLE_ECU.req,
+        exampleResponseId: EXAMPLE_ECU.res,
+        frameNote:
+          "exampleFrame is addressed to the example ECU. read_tpms is BCM-only. For another module, substitute req and res from ecus.json.",
+        services: UDS_SERVICES.map((service) => {
+          const built = buildUdsFrame(EXAMPLE_ECU, service.key);
+          return { key: service.key, label: service.label, note: built.note, exampleFrame: built.frame };
+        }),
+        dids: DIDS,
+      };
+    case "flash-steps.json":
+      return {
+        id: "flash-steps",
+        title: "Flashing sequence",
+        html: "/uds",
+        exampleRequestId: "0x0692",
+        exampleResponseId: "0x0612",
+        records: FLASH_STEPS,
+      };
+    case "bom.json":
+      return {
+        id: "bom",
+        title: "Tow parts",
+        html: "/towing",
+        records: BOM_ITEMS.map(({ id, code, name, url, note, minCost, maxCost }) => ({
+          id,
+          code,
+          name,
+          url,
+          note,
+          minCost,
+          maxCost,
+        })),
+      };
+    case "orgg-diy.json":
+      return {
+        id: "orgg-diy",
+        title: "ORGG 4-wire DIY kit",
+        html: "/towing",
+        modeId: ORGG_DIY_MODE_ID,
+        fourWire: FOUR_WIRE_BANNER,
+        product: ORGG_PRODUCT,
+        diyReference: DIY_REFERENCE,
+        lines: DIY_LINES,
+        presets: DIY_PRESETS,
+        converterAlts: CONVERTER_ALTS,
+        nonameRules: NONAME_RULES,
+        vehicleHookup: VEHICLE_HOOKUP,
+        socketHookup: SOCKET_HOOKUP,
+        socketNote: SOCKET_NOTE,
+        installTools: INSTALL_TOOLS,
+        installSteps: INSTALL_STEPS,
+        installTime: INSTALL_TIME,
+        safetyNotes: SAFETY_NOTES,
+        warrantyNote: WARRANTY_NOTE,
+        legalityNote: LEGALITY_NOTE,
+        schematic: ORGG_SCHEMATIC,
+        schematicLegend: ORGG_SCHEMATIC_LEGEND,
+      };
+    case "tools.json":
+      return {
+        id: "tools",
+        title: "Diagnostic tools",
+        html: "/tools",
+        records: TOOL_MATRIX,
+      };
+    case "references.json":
+      return {
+        id: "references",
+        title: "Sources",
+        html: "/references",
+        categories: {
+          CAN_UDS: "Diagnostics, CAN, and UDS",
+          TOOLS_HW: "Scan tools and hardware",
+          TOWING: "Towing and trailer wiring",
+        },
+        records: REFERENCES,
+      };
+    default:
+      return null;
+  }
+}
+
+export function catalogResponseBody(file: string): unknown | null {
+  return catalogBody(file);
+}

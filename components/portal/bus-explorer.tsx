@@ -1,0 +1,48 @@
+"use client";
+
+import { useState } from "react";
+import { BusSchematic } from "@/components/portal/markup/bus-schematic";
+import { BUS_DETAILS } from "@/lib/portal/buses";
+
+const BUSES = [
+  ["dlc", "OBD-II port"],
+  ["etgw", "Gateway"],
+  ["facan", "FACAN"],
+  ["chcan", "CHCAN"],
+  ["bodycan", "BodyCAN"],
+  ["lin", "LIN"],
+] as const;
+
+type BusKey = (typeof BUSES)[number][0];
+
+export function BusExplorer() {
+  const [bus, setBus] = useState<BusKey>("dlc");
+  const detail = BUS_DETAILS[bus];
+
+  return (
+    <section id="busTopologyPanel" className="doc-section">
+      <h2>Bus map</h2>
+      <p className="prose muted">Select a bus, or click it in the diagram, to see its modules and traffic rules.</p>
+      <div className="seg" role="group" aria-label="Bus">
+        {BUSES.map(([key, label]) => (
+          <button key={key} type="button" aria-pressed={bus === key} onClick={() => setBus(key)}>
+            {label}
+          </button>
+        ))}
+      </div>
+      <div className="figure">
+        <BusSchematic active={bus} onSelect={(key) => setBus(key as BusKey)} />
+      </div>
+      <div className="detail" aria-live="polite">
+        <h3>{detail.title}</h3>
+        <p className="muted small">{detail.speed}</p>
+        <p>{detail.desc}</p>
+        <ul>
+          {detail.bullets.map((bullet) => (
+            <li key={bullet}>{bullet}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Env files (only the example is committed)
+.env
+.env.*
+!.env.example
+
+# Hosting
+.vercel
+.netlify
+
+# Local scratch and backups
+*.bak*
+
+# Local agent tooling
+.agents/
+skills-lock.json
+.claude/settings.local.json

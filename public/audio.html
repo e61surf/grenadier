@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redirecting to Audio… — Grenadier Technical Reference</title>
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content="0;url=/audio" />
+  <script>
+    (function () {
+      var map = {
+        l1: 'l1',
+        l2: 'l2',
+        l3: 'l3',
+        baseline: 'baseline',
+        packages: 'baseline',
+        taps: 'taps',
+        tuning: 'tuning',
+        checklist: 'checklist',
+        sources: 'sources'
+      };
+      var raw = (location.hash || '').replace(/^#/, '').toLowerCase();
+      if (raw.indexOf('audio-') === 0) raw = raw.slice(6);
+      var section = map[raw] || (raw && raw !== 'audio' ? raw : '');
+      var target = '/audio';
+      if (section) target += '?section=' + encodeURIComponent(section) + '#audio-' + encodeURIComponent(section);
+      location.replace(target);
+    })();
+  </script>
+</head>
+<body style="background:#0A0C0B;color:#9AA396;font-family:system-ui,sans-serif;padding:2rem;">
+  <p>Audio now lives in the main portal as a primary tab.</p>
+  <p><a href="/audio" style="color:#7A9E8E;">Continue to Audio</a></p>
+</body>
+</html>

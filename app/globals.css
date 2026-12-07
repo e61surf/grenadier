@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* ponytail: bump Tailwind's small sizes globally instead of editing every class list */
+@theme {
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.5rem;
+}
