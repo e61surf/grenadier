@@ -81,6 +81,15 @@ export function HeritageSection() {
             <strong>B57 twin-turbo diesel</strong> with a Bosch MD1 ECU and ZF 8HP76, plus a BMW-sourced gear selector. Even so, standard BMW
             diagnostic suites (<span className="mono">ISTA, E-Sys, INPA, BimmerCode</span>) can&apos;t open a session. Three things get in the way.
           </p>
+          <p>
+            Where the trucks are built is changing. In November 2026 INEOS{" "}
+            <a href="https://www.ineos.com/news/american-made-ineos-will-produce-the-grenadier-4x4-in-the-usa-to-drive-the-brands-worldwide-growth" target="_blank" rel="noopener noreferrer">
+              announced
+            </a>{" "}
+            US assembly of the Grenadier and Quartermaster from 2028, at a site still to be chosen. In the same release it confirmed exclusive talks to sell the Hambach, France
+            plant to BYD, with both models staying in production there for the medium term. No change to the BMW engine supply has been announced. MY27 so far brings only special
+            editions such as the Helmsman, with no reported ECU, powertrain, or network changes.
+          </p>
         </div>
       </header>
 

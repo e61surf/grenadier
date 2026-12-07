@@ -35,19 +35,19 @@ export const BOM_ITEMS = [
     "code": "3",
     "name": "REDARC Tow-Pro Elite V3 Electric Brake Controller (EBRH-ACCV3-NA)",
     "url": "https://www.redarcelectronics.com/us/tow-pro-elite-electric-brake-controller",
-    "note": "Mounts under rear passenger seat; ties to factory pre-wired YEL/RED (+12V), BLK (GND), and GRY (12 AWG Brake Out).",
-    "minCost": 250,
-    "maxCost": 280
+    "note": "Mounts under rear passenger seat; ties to factory pre-wired YEL/RED (+12V), BLK (GND), and GRY (12 AWG Brake Out). $290 at Redarc US and ORGG (Dec 7, 2026). Agile Offroad sells it with a Grenadier under-seat bracket for $329.99 (bracket alone $32.99).",
+    "minCost": 280,
+    "maxCost": 330
   },
   {
     "id": "4",
     "checked": true,
     "code": "4",
     "name": "REDARC 13ft (4m) Remote Head Extension Cable (RHWK-004)",
-    "url": "https://www.redarcelectronics.com/us/tow-pro-elite-electric-brake-controller",
-    "note": "Mandatory when mounting Redarc main unit under rear seat and routing control knob to center console / dash.",
-    "minCost": 35,
-    "maxCost": 45
+    "url": "https://www.redarcelectronics.com/us/electric-brake-controller/13ft-tow-pro-elite-remote-head-wiring-kit",
+    "note": "Mandatory when mounting Redarc main unit under rear seat and routing control knob to center console / dash. $30 at Redarc US and ORGG (Dec 7, 2026).",
+    "minCost": 30,
+    "maxCost": 30
   },
   {
     "id": "5A",

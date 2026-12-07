@@ -17,7 +17,7 @@ Full catalog: [towing-install-media-catalog.md](towing-install-media-catalog.md)
 | 7 | **Trigger wire thread** | Confirms TRM = RR quarter (not under-seat) | https://www.theineosforum.com/threads/brake-controller-trigger-wire.12419544/ | link-out |
 | 8 | **4-wire harness + RR panel** | Panel-off access; BLU/ORG ID | https://www.theineosforum.com/threads/installed-4-wire-trailer-harness-on-truck.12417080/ | ask permission · link-out |
 | 9 | **FuseBoxInfo 2025** | FI14 TRM · FI13/FI25 brake provision | https://fuseboxinfo.com/index.php/cars/113-ineos/6140-ineos-grenadier-2025-fuses | link-out |
-| 10 | **ORGG trailer wiring kit** | Path B socket kit product page | https://offroadgearguys.com/shop/grenadier-trailer-wiring-kit-easy-install/ | link-out · ask permission for images |
+| 10 | **ORGG trailer wiring kit** | Path B socket kit product page | https://offroadgearguys.com/products/orgg-grenadier-trailer-wiring-kit-easy-install | link-out · ask permission for images |
 | 11 | **Adventure Additions gallery** | Redarc + under-seat mounts/shunt | https://adventureadditions.com.au/project/ineos-grenadier-towing-set-up/ | link-out · ask permission |
 | 12 | **REDARC EPDK PDF** | Generic diode polarity (pair with #5) | https://www.the4wdshed.com/assets/brochures/EPDK-001.pdf | link-out (REDARC ©) |
 

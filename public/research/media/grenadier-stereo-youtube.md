@@ -197,3 +197,16 @@ Confidence: **Grenadier-specific** = vehicle in frame · **Generic** = useful me
 1. Deep-link the **watch** (or Shorts) URL — never hotlink `i.ytimg.com` or rehost frames.  
 2. Caption: “community / installer example — not OEM documentation.”  
 3. Prefer Grenadier-specific rows above generics; label generics clearly when shown.
+
+---
+
+## December 2026 additions
+
+| ID | Channel | Level | Notes |
+| --- | --- | --- | --- |
+| [2e9i_Xw2mX0](https://www.youtube.com/watch?v=2e9i_Xw2mX0) | Grendel Werks Garage | L1 | About $99 Amazon powered sub compared with the factory premium option (published 2026-12-07). The sub model and tap point are not named in the description. |
+| [-fazyPHkE6o](https://www.youtube.com/watch?v=-fazyPHkE6o) | World Wide Stereo | L2 | Trialmaster: Focal PC 165 FE / 100 AC speakers, AudioControl ACX-300.4 under the front seat (2025-02-18). Independent shop. |
+| [wo_akfV_11g](https://www.youtube.com/watch?v=wo_akfV_11g) | Sound in Motion Boston | L3 | Dynaudio speakers, Mosconi amps, Illusion Audio sub (2024-12-22). Independent shop. |
+| [iabMFOzQC_A](https://www.youtube.com/watch?v=iabMFOzQC_A) | Studio Incar | L3 | Audison, Morel and JL Audio build (2024-05-26). |
+
+These channels' feeds are watched by `scripts/kb/watch.mjs` (see `kb/README.md`).

@@ -12,6 +12,29 @@ export function TowingQuirks() {
           </a>{" "}
           (or equivalent) diode in at the TRM plug.
         </p>
+        <p>
+          Identify the pin 9 brake-sense wire by its function, not its colour. One 2025 Quartermaster owner found it <span className="mono">WHT/ORG</span> rather than{" "}
+          <span className="mono">BLU/ORG</span>. A Tekonsha Prodigy P2 wired on a 2025 truck without the blocking diode raised TCM, Trailer Stability Assist, and AEB warnings with no trailer
+          connected, and the diode cleared them. Both are{" "}
+          <a href="https://www.theineosforum.com/threads/na-trailer-brake-controller-install.12414979/" target="_blank" rel="noopener noreferrer">
+            forum reports
+          </a>{" "}
+          (Dec 2026), not INEOS documents.
+        </p>
+      </div>
+      <div className="detail">
+        <h3>Plug-in brake controllers need a working factory 7-pin</h3>
+        <p>
+          Redarc&apos;s{" "}
+          <a href="https://www.redarcelectronics.com/us/tow-pro-link-electric-brake-controller" target="_blank" rel="noopener noreferrer">
+            Tow-Pro Link
+          </a>{" "}
+          ($399, Dec 2026) sits between the factory USCAR 7-pin and the trailer plug. Redarc&apos;s{" "}
+          <a href="https://www.redarcelectronics.com/us/tow-pro-link-compatibility" target="_blank" rel="noopener noreferrer">
+            compatibility list
+          </a>{" "}
+          doesn&apos;t mention the Grenadier either way, so fit is unverified. It only applies to trucks with a factory 7-pin socket and a live brake output.
+        </p>
       </div>
       <div className="detail">
         <h3>LED trailers and Euro 13-pin adapters trigger warnings</h3>

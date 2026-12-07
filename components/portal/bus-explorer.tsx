@@ -7,7 +7,7 @@ import { BUS_DETAILS } from "@/lib/portal/buses";
 const BUSES = [
   ["dlc", "OBD-II port"],
   ["etgw", "Gateway"],
-  ["facan", "FACAN"],
+  ["facan", "Powertrain"],
   ["chcan", "CHCAN"],
   ["bodycan", "BodyCAN"],
   ["lin", "LIN"],

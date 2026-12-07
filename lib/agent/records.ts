@@ -43,7 +43,7 @@ export const CATALOGS: CatalogFile[] = [
   {
     file: "buses.json",
     title: "Buses",
-    description: "DLC, ETGW, FACAN, CHCAN, BodyCAN, and LIN. Only the OBD-II DLC bitrate is confirmed at 500 kbps.",
+    description: "DLC (D-CAN), ETGW, powertrain (FA-CAN, LP-CAN, FlexRay), CHCAN, BodyCAN plus HMI-CAN, and LIN, per the Dec 2026 workshop topology sheets. Only the OBD-II DLC bitrate is confirmed at 500 kbps.",
   },
   {
     file: "uds.json",

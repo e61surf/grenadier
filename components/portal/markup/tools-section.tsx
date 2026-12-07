@@ -19,7 +19,9 @@ export function ToolsSection() {
           <p>
             Dieter Reuter&apos;s <a href="https://www.facebook.com/groups/754330368649291/posts/2232344700847843/" {...ext}>Grenadier OBD2</a>, known as{" "}
             <a href="https://desertrose.app/" {...ext}>Desert Rose</a>, is an iOS/iPadOS app built for remote travel. It runs fully offline,
-            with no cellular connection or cloud tokens. The project cites <strong>350+ alpha testers in 17 countries</strong>.
+            with no cellular connection or cloud tokens. It is in a public TestFlight beta, and{" "}
+            <a href="https://overland-europe.com/ineos-grenadier-independent-diagnostics/" {...ext}>Overland Europe</a> reported more than{" "}
+            <strong>400 owners</strong> using it and a new Apple CarPlay view (Aug 2026).
           </p>
         </div>
         <ul className="list">
@@ -37,7 +39,7 @@ export function ToolsSection() {
           </li>
         </ul>
         <p className="inline-links">
-          <a href="https://signup.alpha-grenadier-obd2.perlan.net/vin.html" {...ext}>Grenadier VIN inspector ↗</a>
+          <a href="https://desertrose.app/vin/" {...ext}>Grenadier VIN inspector ↗</a>
           <a href="https://www.theineosforum.com/threads/looking-for-real-obd2-can-bus-experts.12421509/" {...ext}>CAN bus experts thread ↗</a>
         </p>
       </section>
@@ -47,7 +49,10 @@ export function ToolsSection() {
         <div className="prose">
           <p>
             AVD-GREN-BASIC, by Dustie at <a href="https://agileoffroad.com/products/agile-vehicle-diagnostic-for-ineos-grenadier-by-agile-offroad" {...ext}>Agile Offroad</a>,
-            is a Windows app that costs <strong>$449.99</strong> and uses a USB J2534 / OpenPort dongle. Health scans (15–20 s) and DTC clearing work
+            is a Windows app. The licence costs <strong>$449.99</strong> ($499.99 bundled with an OpenPort interface) and covers one VIN with two years of
+            updates; extra VINs and renewals are $99.99 a year. It uses a USB J2534 / OpenPort dongle. A Dealer Edition launched in November 2026 at{" "}
+            <a href="https://agileoffroad.com/products/dealer-edition-agile-vehicle-diagnostic-for-ineos-grenadier-by-agile-offroad" {...ext}>$3,500 a year</a>{" "}
+            for unlimited VINs on up to three PCs. Health scans (15–20 s) and DTC clearing work
             offline; coding goes through a cloud backend that resolves the dynamic UDS <span className="mono">0x27</span> security keys.
           </p>
         </div>
@@ -63,6 +68,12 @@ export function ToolsSection() {
             <strong>ADAS and service.</strong> Guided toggles for the MY24–MY26 mandatory speed warnings and mirror prompts, plus oil service interval resets
             (days and mileage).
           </li>
+          <li>
+            <strong>Recent releases.</strong> The{" "}
+            <a href="https://agileoffroad.com/pages/avd-whats-new" {...ext}>changelog</a> runs to v4.7.0. It added fleet comparison in health scans, SCR/AdBlue fault reading,
+            recognition of the E-Call and Driver Monitoring modules, Quartermaster and LHD/RHD detection, steering-angle and transmission-adaptation resets, a DPF service, and
+            battery registration. On North American trucks the E-Call module can show &quot;no communication&quot;.
+          </li>
         </ul>
         <p className="inline-links">
           <a href="https://www.theineosforum.com/threads/avd-vehicle-health-scans-post-yours.12422390/" {...ext}>Owner health scans ↗</a>
@@ -75,7 +86,7 @@ export function ToolsSection() {
         <div className="prose">
           <p>
             Dealers run <strong>Grade-X Runtime</strong> (version varies) over{" "}
-            <a href="https://www.etas.com/ww/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/" {...ext}>ETAS cloud-hosted diagnostics</a>.
+            <a href="https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/" {...ext}>ETAS cloud-hosted diagnostics</a>.
             Consultancies such as <a href="https://optimotive.co.uk/consultancy/" {...ext}>Optimotive</a> publish Grade-X / ODX capability, though that
             shows consultancy presence rather than a Grenadier product.
           </p>
@@ -92,7 +103,7 @@ export function ToolsSection() {
           <li>
             <a href="https://globeguard.ch" {...ext}>GlobeGuard BASIC – INEOS</a> and the{" "}
             <a href="https://expeditionhq.com.au/product/ucr9000-obd2-diagnostic-scanner-ineos-grenadier-quartermaster/" {...ext}>Expedition HQ UCR9000</a>{" "}
-            are regional and workshop scan options.
+            are regional and workshop scan options. GlobeGuard now does service-interval resets; TPMS is announced but not yet available (Dec 2026).
           </li>
         </ul>
       </section>
@@ -101,8 +112,9 @@ export function ToolsSection() {
         <h2>Wiring schematics</h2>
         <div className="prose">
           <p>
-            The community schematics by holto and koshari-dev (with KristinaM, Mitchell300, TD5-90, and DenisM) are not OEM, and the repo had no license as of
-            2026-10-16. The key sheets are listed on <Link href="/architecture#wiringDiagramsPanel">Architecture</Link>. The full set also covers the Redarc BCDC
+            The original community schematics by holto and koshari-dev (with KristinaM, Mitchell300, TD5-90, and DenisM) are not OEM. On 2026-12-02 the repo
+            added 164 sheets taken from a workshop PDF, including the bus topology this site&apos;s bus map now follows. The repo still had no license on 2026-12-07,
+            so link to the sheets rather than copying them. The key sheets are listed on <Link href="/architecture#wiringDiagramsPanel">Architecture</Link>. The full set also covers the Redarc BCDC
             power schematic, the auxiliary fuse box relays and dual-battery combiner, AU and NA towing looms, inverters, HVAC, diff locks, and winch prep.
           </p>
         </div>
@@ -118,7 +130,7 @@ export function ToolsSection() {
           <p>
             A dual-channel design pairs an <strong>STM32H743ZI</strong> or <strong>NXP S32K3</strong> MCU with <strong>TI TCAN1042V-Q1 / TCAN1044-Q1</strong>{" "}
             transceivers (±58 V fault protection) and <strong>Analog Devices ADuM1201</strong> isolation. Channel 1 connects to the OBD-II port (pins 6 and 14);
-            channel 2 taps an internal FACAN or BodyCAN bus directly, behind the ETGW.
+            channel 2 taps an internal domain bus (for example BodyCAN or CHCAN) directly, behind the ETGW.
           </p>
         </div>
       </section>

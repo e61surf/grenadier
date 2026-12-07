@@ -8,9 +8,10 @@ import { useToast } from "@/components/portal/portal-chrome";
 
 const FILTERS = [
   ["ALL", "All (16)"],
-  ["FACAN", "FACAN"],
+  ["Powertrain", "Powertrain"],
   ["CHCAN", "CHCAN"],
   ["BodyCAN", "BodyCAN"],
+  ["HMI", "HMI-CAN"],
   ["Gateway", "Gateway"],
 ] as const;
 

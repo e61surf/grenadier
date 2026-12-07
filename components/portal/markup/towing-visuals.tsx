@@ -25,7 +25,7 @@ const GROUPS: { title: string; links: Link[] }[] = [
     title: "Fuse maps, kits, and manuals",
     links: [
       ["FuseBoxInfo 2025", "https://fuseboxinfo.com/index.php/cars/113-ineos/6140-ineos-grenadier-2025-fuses", "FI14 trailer module, FI13/FI25 brake provision"],
-      ["ORGG Grenadier trailer wiring kit", "https://offroadgearguys.com/shop/grenadier-trailer-wiring-kit-easy-install/", "ORGG-TW1 for the Grenadier, ORGG-TW2 for the Quartermaster"],
+      ["ORGG Grenadier trailer wiring kit", "https://offroadgearguys.com/products/orgg-grenadier-trailer-wiring-kit-easy-install", "ORGG-TW1 for the Grenadier, ORGG-TW2 for the Quartermaster"],
       ["Adventure Additions towing set-up", "https://adventureadditions.com.au/project/ineos-grenadier-towing-set-up/", "Redarc Tow-Pro, under-seat mounts and shunt (AU)"],
       ["REDARC EPDK-001 tech tip (PDF)", "https://www.the4wdshed.com/assets/brochures/EPDK-001.pdf", "Diode polarity"],
     ],

@@ -1,7 +1,7 @@
 # Source note: ETAS / Bosch Grade-X cloud diagnostics
 
 - **URLs:**
-  - ETAS: https://www.etas.com/ww/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/
+  - ETAS: https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/
   - Grade-X Runtime overview: https://grade-x-runtime.software.informer.com/
   - Optimotive: https://optimotive.co.uk/consultancy/
 - **Portal REF:** #23, #24, #29

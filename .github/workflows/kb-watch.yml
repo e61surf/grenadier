@@ -1,0 +1,72 @@
+name: Knowledge-base watch
+
+# Weekly, deterministic check of everything the site cites: dead links, new
+# videos and commits from watched sources, recalls and complaints, and prices
+# that no longer match the site. Opens (or comments on) one issue labelled
+# kb-watch when something needs a look. No LLM runs here.
+
+on:
+  schedule:
+    - cron: "17 13 * * 1" # Mondays 13:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the state branch
+  issues: write
+
+concurrency:
+  group: kb-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Restore state from the kb-watch-state branch
+        run: |
+          if git fetch --depth 1 origin kb-watch-state; then
+            git show FETCH_HEAD:state.json > kb/state.json
+          else
+            echo "No saved state yet; this run seeds it."
+          fi
+
+      - name: Run the watcher
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/kb/watch.mjs --state kb/state.json --digest kb-digest.md --json kb-digest.json
+
+      - name: Open or update the kb-watch issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(node -p 'require("./kb-digest.json").actionable')
+          if [ "$count" -eq 0 ]; then
+            echo "Nothing to report."
+            exit 0
+          fi
+          gh label create kb-watch --color 0E8A16 --description "Knowledge-base watch digest" --force
+          issue=$(gh issue list --label kb-watch --state open --json number --jq '.[0].number // empty')
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --body-file kb-digest.md
+          else
+            gh issue create --title "Knowledge-base watch: $count item(s) to review" --label kb-watch --body-file kb-digest.md
+          fi
+
+      - name: Save state to the kb-watch-state branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          dir=$(mktemp -d)
+          cp kb/state.json "$dir/state.json"
+          cd "$dir"
+          git init -q -b kb-watch-state
+          git add state.json
+          git commit -qm "KB watch state $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kb-watch-state

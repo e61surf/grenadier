@@ -61,6 +61,6 @@ export const FLASH_STEPS = [
     "title": "Reset into the new application (ECUReset)",
     "desc": "Following successful HSM signature verification, the client sends ECUReset (0x11 01), rebooting the microcontroller out of the bootloader and into the newly flashed application software.",
     "trace": "TX (0x0692): 02 11 01 00 00 00 00 00\nRX (0x0612): 02 51 01 00 00 00 00 00",
-    "sec": "Re-enables normal cyclic CAN communication across FACAN / CHCAN / BodyCAN."
+    "sec": "Re-enables normal cyclic communication across all domain buses (FA-CAN, LP-CAN, CHCAN, BodyCAN, HMI-CAN)."
   }
 ] as const;

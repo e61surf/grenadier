@@ -7,7 +7,7 @@
 
 One buy at each level. Example parts illustrate that buy. Confirm current availability and price before you order. Verify every connector on the vehicle before cutting.
 
-The public Audio tab (`index.html?tab=audio`) and this note use the same path.
+The public Audio page (`/audio`) and this note use the same path.
 
 ---
 
@@ -270,7 +270,7 @@ Two layouts, both current JL. The dual-8 is one sub in either layout.
 
 Save the profiles after the street tune is stable, and change level and sub more than the whole EQ.
 
-An optical input on a VXi or TwK-88, or an [Audison B-CON](https://audison.com/product/b-con/), can feed the DSP and leave the head unit for CarPlay and nav. HELIX NEXT V EIGHT DSP ULTIMATE already has USB PerfectStream. A Helix Conductor or DIRECTOR is the profile remote for that DSP.
+An optical input on a VXi or TwK-88, or an Audison B-CON (product page retired in 2026), can feed the DSP and leave the head unit for CarPlay and nav. HELIX NEXT V EIGHT DSP ULTIMATE already has USB PerfectStream. A Helix Conductor or DIRECTOR is the profile remote for that DSP.
 
 Measure with a **Umik-1** and REW, or with TüN, bit Drive, or DSP PC-Tool.
 
@@ -326,6 +326,6 @@ Active two-way crossover is about **2.5–3.5 kHz**, then phase-align the tweet 
 
 - [Factory OSINT](./grenadier-audio-osint.md)
 - [DIY audio plan](./diy-audio-plan.md)
-- Live site: https://grenadier-ten.vercel.app/?tab=audio
+- Live site: https://grenadier-ten.vercel.app/audio
 
 *Verify on the vehicle. Independent Filbey / e61 Labs reference — not an INEOS document.*
