@@ -10,7 +10,7 @@ export type ToolRow = {
 export const TOOL_MATRIX: ToolRow[] = [
   {
     tool: "Bosch Grade-X Runtime 2.0",
-    href: "https://www.etas.com/ww/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/",
+    href: "https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/",
     role: "OEM dealer tool",
     layer: "Full app (UDS, cloud)",
     license: "Proprietary OEM",
@@ -21,7 +21,7 @@ export const TOOL_MATRIX: ToolRow[] = [
     href: "https://agileoffroad.com/products/agile-vehicle-diagnostic-for-ineos-grenadier-by-agile-offroad",
     role: "Aftermarket coding suite",
     layer: "Full app (UDS 0x2E / 0x27)",
-    license: "Commercial ($449.99)",
+    license: "Commercial ($449.99; $499.99 with OpenPort; $99.99/yr after 2 yrs)",
     fit: "Offline scans and DTCs; cloud-assisted 0x27 coding for TPMS, ADAS, head unit chimes, service resets.",
   },
   {
@@ -29,7 +29,7 @@ export const TOOL_MATRIX: ToolRow[] = [
     href: "https://desertrose.app/",
     role: "Field app",
     layer: "App layer (UDS 0x19 / 14 / 22)",
-    license: "Closed prototype",
+    license: "Free TestFlight beta",
     fit: "Fully offline on iOS/iPadOS; 17+ ECU discovery, sequential DTC clear, BCM TPMS hex readout.",
   },
   {

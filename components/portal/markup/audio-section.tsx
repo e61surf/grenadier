@@ -289,7 +289,13 @@ export function AudioSection() {
           <p>
             Car-U V3 is a 360 W four-channel DSP kit: 16.5 cm front woofers, adapters, a 20 cm sub under the passenger seat, harnesses,
             and an amp plate. The 25 mm A-pillar tweeters are extra, the base kit has no rear speakers, and the listing doesn’t name the
-            amplifier. It was €1,789 incl. VAT when checked on 21 Oct 2026.
+            amplifier. It was still €1,789 incl. VAT, now shown as a starting price, on 7 Dec 2026.
+          </p>
+          <p>
+            Car-U also sells smaller{" "}
+            <a href="https://shop.car-u-audio.de/fahrzeugspezifisch/ineos/grenadier-quartermaster.html" {...ext}>Grenadier and Quartermaster kits</a>: speakers only (V1 from
+            €289, V2 with rear coaxials from €409), an amp-only 4 × 90 W DSP upgrade (from €999), and an under-seat sub enclosure (€759, needs an external amp). Prices
+            include VAT (Dec 2026).
           </p>
         </div>
 
@@ -532,7 +538,7 @@ export function AudioSection() {
         <div className="prose">
           <p>
             Save presets once the street tune is stable, and vary level and sub rather than the whole EQ. An optical input on a VXi or
-            TwK-88, or an <a href="https://audison.com/product/b-con/" {...ext}>Audison B-CON</a>, can feed the DSP directly and leave the
+            TwK-88, or an Audison B-CON (Audison retired its product page in 2026), can feed the DSP directly and leave the
             head unit for CarPlay and navigation. The HELIX NEXT V EIGHT DSP ULTIMATE already has USB PerfectStream, and a Helix Conductor
             or DIRECTOR is its preset remote.
           </p>
@@ -770,6 +776,12 @@ export function AudioSection() {
         <p className="prose muted">Grenadier-specific videos first; generic ones are labeled.</p>
         <ul className="link-list">
           <li>
+            <a href="https://www.youtube.com/watch?v=2e9i_Xw2mX0" {...ext}>
+              $99 powered sub vs the factory upgrade
+              <span>L1 · Grendel Werks Garage (Dec 2026)</span>
+            </a>
+          </li>
+          <li>
             <a href="https://www.youtube.com/watch?v=wwqeWjYvpdU" {...ext}>
               Tuning your Grenadier sound system
               <span>L1 · Ko Ineos Grenadier</span>
@@ -785,6 +797,18 @@ export function AudioSection() {
             <a href="https://www.youtube.com/watch?v=h1NtL7w1scc" {...ext}>
               Full sound system upgrade explained
               <span>L2–L3 · Studio Incar</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/watch?v=-fazyPHkE6o" {...ext}>
+              Focal speakers and AudioControl amp in a Trialmaster
+              <span>L2 · World Wide Stereo (independent shop)</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/watch?v=wo_akfV_11g" {...ext}>
+              Dynaudio, Mosconi, and Illusion Audio build
+              <span>L3 · Sound in Motion Boston (independent shop)</span>
             </a>
           </li>
           <li>

@@ -34,7 +34,7 @@ export const FOUR_WIRE_BANNER = {
 export const ORGG_PRODUCT = {
   researched: "Oct 25, 2026",
   vehicle: "INEOS Grenadier, US-spec, built without the factory tow pack",
-  qm: "ORGG also sells a Quartermaster kit, part ORGG-TW2.",
+  qm: "ORGG also sells a Quartermaster kit, part ORGG-TW2. It has no product listing of its own (Dec 2026); order it by part number.",
   summary:
     "ORGG-TW1 is a powered taillight converter, a Hopkins 48470-style socket, taps, a fuse kit, and a bumper adapter plate. The value is the pre-sorted parts and the mount. No CAN integration, brake controller, or trailer 12 V is included.",
   facts: [
@@ -59,12 +59,12 @@ export const ORGG_PRODUCT = {
     {
       item: "Seller",
       finding: "Off-Road Gear Guys, Sinton, TX, (361) 254-1427.",
-      source: { label: "Legacy shop page", href: "https://offroadgearguys.com/shop/grenadier-trailer-wiring-kit-easy-install/" },
+      source: { label: "ORGG product page", href: "https://offroadgearguys.com/products/orgg-grenadier-trailer-wiring-kit-easy-install" },
       status: "verified" as const,
     },
     {
       item: "Matching hitch",
-      finding: "ORGG/Road Armor receiver hitch 1241IR-RHB, $395, 10K rating. Sold separately from the wiring kit.",
+      finding: "ORGG/Road Armor receiver hitch 1241IR-RHB, $395, 10K rating. Sold separately from the wiring kit. Other bolt-on 2-inch receivers: CAtuned Off-Road $229 and DVA Mechanics $299 (Dec 2026).",
       source: { label: "ORGG hitch page", href: "https://offroadgearguys.com/products/rear-receiver-hitch-grenadier-qm" },
       status: "verified" as const,
     },
@@ -194,13 +194,12 @@ export const DIY_LINES: DiyLine[] = [
     id: "48470",
     part: "7-blade + 5/4-flat socket",
     pick: "Hopkins 48470 Endurance Multi-Tow, with bracket.",
-    price: "$12.30 Top RV sale · $31.47 Humphreys · ≈$34.99 Amazon",
+    price: "$31.47 Humphreys · ≈$34.99 Amazon",
     note: "Cut the converter’s 4-flat plug off and land the wires on the screw terminals. The 4-flat and 5-flat sockets are fed from the same terminals.",
     links: [
-      { label: "Top RV", href: "https://www.toprvproducts.com/product/hopkins-48470-endurance-multi-tow-7-blade-5-and-4-flat-vehicle-side/" },
       { label: "Humphreys", href: "https://www.humphreystrailerparts.com/index.php?main_page=product_info&products_id=6053" },
     ],
-    minCost: 12,
+    minCost: 31,
     maxCost: 35,
     flag: "Amazon price unverified",
     presets: ["curt", "cheap", "hd"],

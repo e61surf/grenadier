@@ -1,5 +1,14 @@
 # Engineering Architecture and Diagnostic System Design for the INEOS Grenadier
 
+> **Update, December 2026.** Workshop bus-topology sheets published in the community repo [koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg) on 2026-12-02 change parts of this paper:
+>
+> - There are more than three domain buses. The sheets show FA-CAN, LP-CAN, FlexRay, CH-CAN, Body-CAN, HMI-CAN, a diagnostic D-CAN and LIN.
+> - FA-CAN is only the engine PCM ↔ gateway link. The transmission (EGS), gear shifter (GWS) and SCR module sit on LP-CAN behind the PCM. The telltale controller is on Body-CAN, and the head unit is on its own HMI-CAN.
+> - The bitrates given below for the internal buses are community figures; the sheets don't state them.
+> - The gateway and electronics supplier attribution is unresolved. Public partner material credits Haberl Electronic with the entry and gateway hardware, so read "engineered jointly by Magna Steyr and Robert Bosch" and "manufactured by Bosch" below as unconfirmed.
+>
+> The site's [Architecture page](/architecture) carries the corrected model. The rest of this paper is unchanged from its original version.
+
 ## Vehicle Electrical and Multiplex Bus Architecture
 The INEOS Grenadier incorporates a distributed automotive electronic multiplex architecture engineered jointly by Magna Steyr and Robert Bosch GmbH. Rather than utilizing a single broadcast network, the vehicle isolates electronic control units across dedicated Controller Area Network (CAN) sub-buses segmented by functional domains and real-time performance requirements. The diagnostic physical interface conforms to the legislated SAE J1962 16-pin Diagnostic Link Connector (DLC) located beneath the steering column. The vehicle connects its diagnostic entry point to high-speed Controller Area Network physical signaling (ISO 11898-2) operating at a nominal bitrate of 500 kbps, using Pin 6 for CAN High and Pin 14 for CAN Low, alongside chassis ground on Pin 4, signal ground on Pin 5, and unswitched battery potential on Pin 16.
 
@@ -13,20 +22,20 @@ Diagnostic communication with individual electronic control units relies on stan
 | :- | :- | :- | :- | :- |
 | **BCM** | Body Control Module | 0x0681 | 0x0601 | BodyCAN |
 | **ETGW** | Entry & Terminal Gateway | 0x0682 | 0x0602 | Gateway Router / Security Hub |
-| **HU** | Head Unit / Infotainment Center | 0x0683 | 0x0603 | BodyCAN |
-| **PDC** | Parking Distance Control | 0x0686 | 0x0606 | CHCAN / BodyCAN |
+| **HU** | Head Unit / Infotainment Center | 0x0683 | 0x0603 | HMI-CAN |
+| **PDC** | Parking Distance Control | 0x0686 | 0x0606 | BodyCAN |
 | **RVC** | Rear View Camera | 0x0687 | 0x0607 | BodyCAN |
 | **ACM** | Airbag Control Module | 0x0688 | 0x0608 | BodyCAN / Safety Subnet |
 | **CCU** | Climate Control Unit | 0x0689 | 0x0609 | BodyCAN |
-| **TTC** | Telltale Controller (Instrument Display) | 0x0690 | 0x0610 | FACAN / BodyCAN |
+| **TTC** | Telltale Controller (Instrument Display) | 0x0690 | 0x0610 | BodyCAN |
 | **FCM** | Front Camera Module (ADAS System) | 0x0691 | 0x0611 | CHCAN |
-| **DME / DDE** | Digital Motor Electronics (Powertrain Engine) | 0x0692 | 0x0612 | FACAN |
+| **DME / DDE** | Digital Motor Electronics (Powertrain Engine) | 0x0692 | 0x0612 | FA-CAN / LP-CAN / FlexRay |
 | **SCM** | Steering Column Module | 0x069A | 0x061A | CHCAN / LIN |
 | **ESC** | Electronic Stability Control | 0x06A9 | 0x0629 | CHCAN |
 | **EHPS** | Electro-Hydraulic Power Steering | 0x06AA | 0x062A | CHCAN |
 | **TRM** | Trailer Control Module | 0x06BB | 0x063B | BodyCAN |
-| **EGS** | Electronic Transmission Control (ZF 8HP) | 0x0618 | 0x0618 | FACAN |
-| **GWS** | Gear Selector Switch | 0x065E | 0x065E | FACAN |
+| **EGS** | Electronic Transmission Control (ZF 8HP) | 0x0618 | 0x0618 | LP-CAN |
+| **GWS** | Gear Selector Switch | 0x065E | 0x065E | LP-CAN |
 
 All functional request identifiers are organized in the 0x068X and 0x06AX range, with affirmative slave responses following an offset of -0x0080 (appearing in the 0x060X and 0x062X space), while mechatronic modules such as the ZF transmission controller and gear shifter utilize unified request-response IDs.
 

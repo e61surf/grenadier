@@ -141,7 +141,7 @@ export const REFERENCES = [
     "id": 24,
     "cat": "CAN_UDS",
     "title": "ETAS Cloud-Hosted Diagnostics Solution for Vehicle Service",
-    "url": "https://www.etas.com/ww/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/"
+    "url": "https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/"
   },
   {
     "id": 25,
@@ -327,7 +327,7 @@ export const REFERENCES = [
     "id": 55,
     "cat": "TOOLS_HW",
     "title": "Desert Rose Web VIN Inspector for INEOS Grenadier (by Dieter Reuter)",
-    "url": "https://signup.alpha-grenadier-obd2.perlan.net/vin.html"
+    "url": "https://desertrose.app/vin/"
   },
   {
     "id": 56,
@@ -429,7 +429,7 @@ export const REFERENCES = [
     "id": 72,
     "cat": "TOWING",
     "title": "ORGG Grenadier Trailer Wiring Kit — legacy shop page (seller, Sinton TX)",
-    "url": "https://offroadgearguys.com/shop/grenadier-trailer-wiring-kit-easy-install/"
+    "url": "https://offroadgearguys.com/products/orgg-grenadier-trailer-wiring-kit-easy-install"
   },
   {
     "id": 73,
@@ -458,8 +458,8 @@ export const REFERENCES = [
   {
     "id": 78,
     "cat": "TOWING",
-    "title": "Hopkins 48470 Endurance Multi-Tow — Top RV Products",
-    "url": "https://www.toprvproducts.com/product/hopkins-48470-endurance-multi-tow-7-blade-5-and-4-flat-vehicle-side/"
+    "title": "Hopkins 48470 Endurance Multi-Tow — Humphreys Trailer Parts",
+    "url": "https://www.humphreystrailerparts.com/index.php?main_page=product_info&products_id=6053"
   },
   {
     "id": 79,
@@ -508,5 +508,23 @@ export const REFERENCES = [
     "cat": "TOWING",
     "title": "Generic powered 3-to-2 Amazon listing B07WVVMB9H (rating and price unverified)",
     "url": "https://www.amazon.com/dp/B07WVVMB9H"
+  },
+  {
+    "id": 87,
+    "cat": "CAN_UDS",
+    "title": "Workshop bus-topology sheets: FA-CAN, LP-CAN, FlexRay, CH-CAN, Body-CAN, HMI-CAN, D-CAN/LIN (Dec 2026) — koshari-dev/grenwiring-svg",
+    "url": "https://github.com/koshari-dev/grenwiring-svg/tree/main/wire-diagrams"
+  },
+  {
+    "id": 88,
+    "cat": "TOOLS_HW",
+    "title": "AVD release notes (v4.5–4.7) — Agile Offroad",
+    "url": "https://agileoffroad.com/pages/avd-whats-new"
+  },
+  {
+    "id": 89,
+    "cat": "TOWING",
+    "title": "Tow-Pro Link plug-in brake controller and compatibility list — REDARC",
+    "url": "https://www.redarcelectronics.com/us/tow-pro-link-compatibility"
   }
 ] as const;

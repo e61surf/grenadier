@@ -4,7 +4,7 @@ export const ECU_LIST = [
     "name": "Body Control Module",
     "req": "0x0681",
     "res": "0x0601",
-    "bus": "BodyCAN",
+    "bus": "BodyCAN / CHCAN",
     "filter": "BodyCAN",
     "notes": "Houses exterior lighting current monitoring & unencrypted TPMS sensor hex ID registers."
   },
@@ -22,17 +22,17 @@ export const ECU_LIST = [
     "name": "Head Unit / Infotainment Center",
     "req": "0x0683",
     "res": "0x0603",
-    "bus": "BodyCAN",
-    "filter": "BodyCAN",
-    "notes": "Stores Expert Coding Blocks for acoustic chimes, seatbelt warnings, and splash screens."
+    "bus": "HMI-CAN (private link to ETGW)",
+    "filter": "HMI",
+    "notes": "Stores Expert Coding Blocks for acoustic chimes, seatbelt warnings, and splash screens. Sits on its own HMI-CAN with E-Call (where fitted), not on BodyCAN. MY26 adds a head-unit shortcut that mutes the speed-limit (ISA) chime."
   },
   {
     "acronym": "PDC",
     "name": "Parking Distance Control",
     "req": "0x0686",
     "res": "0x0606",
-    "bus": "CHCAN / BodyCAN",
-    "filter": "CHCAN",
+    "bus": "BodyCAN",
+    "filter": "BodyCAN",
     "notes": "Ultrasonic bumper sensors; automatically muted in reverse when coded TRM (0x06BB) detects a trailer."
   },
   {
@@ -67,27 +67,27 @@ export const ECU_LIST = [
     "name": "Telltale Controller (Instrument Display)",
     "req": "0x0690",
     "res": "0x0610",
-    "bus": "FACAN / BodyCAN",
-    "filter": "FACAN",
-    "notes": "Steering column telltale warning cluster bridging FACAN and BodyCAN alerts."
+    "bus": "BodyCAN",
+    "filter": "BodyCAN",
+    "notes": "Telltale warning cluster. The workshop sheets put it on BodyCAN, not FA-CAN."
   },
   {
     "acronym": "FCM",
     "name": "Front Camera Module (ADAS System)",
     "req": "0x0691",
     "res": "0x0611",
-    "bus": "CHCAN",
+    "bus": "CHCAN / BodyCAN",
     "filter": "CHCAN",
-    "notes": "Target node for suppressing MY24–MY26 mandatory speed warnings & ADAS prompts."
+    "notes": "Target node for suppressing MY24–MY26 mandatory speed warnings & ADAS prompts. MY26 softened lane-keep and ISA warnings at the factory (press reviews, Jan 2026)."
   },
   {
     "acronym": "DME / DDE",
     "name": "Digital Motor Electronics (Powertrain Engine)",
     "req": "0x0692",
     "res": "0x0612",
-    "bus": "FACAN",
-    "filter": "FACAN",
-    "notes": "Bosch MG1 (B58C Petrol) or MD1 (B57 Diesel) on Infineon TriCore AURIX; reports 0xF101 CAFD."
+    "bus": "FA-CAN / LP-CAN / FlexRay",
+    "filter": "Powertrain",
+    "notes": "Bosch MG1 (B58C Petrol) or MD1 (B57 Diesel) on Infineon TriCore AURIX; reports 0xF101 CAFD. Terminates LP-CAN, so the transmission and shifter are reached behind it."
   },
   {
     "acronym": "SCM",
@@ -103,7 +103,7 @@ export const ECU_LIST = [
     "name": "Electronic Stability Control",
     "req": "0x06A9",
     "res": "0x0629",
-    "bus": "CHCAN",
+    "bus": "CHCAN / FlexRay",
     "filter": "CHCAN",
     "notes": "ABS, traction, and Trailer Stability Assist (TSA anti-sway compensation)."
   },
@@ -130,8 +130,8 @@ export const ECU_LIST = [
     "name": "Electronic Transmission Control (ZF 8HP)",
     "req": "0x0618",
     "res": "0x0618",
-    "bus": "FACAN",
-    "filter": "FACAN",
+    "bus": "LP-CAN (behind the PCM)",
+    "filter": "Powertrain",
     "notes": "ZF 8HP51 (Petrol) / 8HP76 (Diesel) mechatronic controller; uses unified Req/Res ID 0x0618 & 0xF101 CAFD."
   },
   {
@@ -139,8 +139,8 @@ export const ECU_LIST = [
     "name": "Gear Selector Switch",
     "req": "0x065E",
     "res": "0x065E",
-    "bus": "FACAN",
-    "filter": "FACAN",
+    "bus": "LP-CAN (behind the PCM)",
+    "filter": "Powertrain",
     "notes": "BMW-sourced electronic center console shifter; uses unified Req/Res ID 0x065E."
   }
 ] as const;

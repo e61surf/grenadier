@@ -1,0 +1,217 @@
+{
+  "$comment": "Sources for scripts/kb/watch.mjs. Links and BOM/DIY prices come from the site's own data files; list here only feeds and pages that are not already cited. theineosforum.com is behind a bot challenge and cannot be polled: check it by hand.",
+  "timeoutMs": 20000,
+  "concurrency": 8,
+  "perHostDelayMs": 750,
+  "staleAfterDays": 120,
+  "links": {
+    "scan": [
+      "lib/portal",
+      "components/portal",
+      "public/research",
+      "public/docs"
+    ],
+    "skipHosts": [
+      "facebook.com",
+      "m.facebook.com",
+      "instagram.com",
+      "ebay.at",
+      "ebay.com",
+      "amazon.com",
+      "a.co",
+      "amzn.to"
+    ],
+    "ignore": [
+      "https://raw.githubusercontent.com/koshari-dev/grenwiring-svg/refs/heads/main/"
+    ],
+    "$comment": "ignore: exact strings that are URL prefixes in code, not links."
+  },
+  "feeds": [
+    {
+      "id": "yt-redarc-na",
+      "label": "REDARC (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjfew19k9sE7cNCv43gvfWw"
+    },
+    {
+      "id": "yt-zero-to-awesome",
+      "label": "Zero To Awesome (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8U1eEgHmCzuRaBBvWxhq-Q"
+    },
+    {
+      "id": "yt-design-build-go",
+      "label": "Design Build Go (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGsmzm6Blt1YxPpS-C7uYhw"
+    },
+    {
+      "id": "yt-studio-incar",
+      "label": "Studio Incar (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAFZP-UnudUq_3-wc19f-Gg"
+    },
+    {
+      "id": "yt-grendel-werks",
+      "label": "Grendel Werks Garage (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLuU65Tsc_wwZN2okNUw8IQ"
+    },
+    {
+      "id": "yt-ko-ineos",
+      "label": "Ko Ineos Grenadier (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHiKowhfgWP_ja2ZH_7wzLw"
+    },
+    {
+      "id": "yt-genesis-offroad",
+      "label": "Genesis Offroad (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuAyZMFgBJYTk604SxEy-SQ"
+    },
+    {
+      "id": "agile-offroad-products",
+      "label": "Agile Offroad new products",
+      "url": "https://agileoffroad.com/collections/all.atom"
+    }
+  ],
+  "github": [
+    {
+      "repo": "koshari-dev/grenwiring-svg"
+    }
+  ],
+  "recalls": {
+    "nhtsa": {
+      "make": "INEOS",
+      "models": [
+        "GRENADIER"
+      ],
+      "complaintModels": [
+        "GRENADIER"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "$comment": "NHTSA files Quartermaster under GRENADIER. New model strings are discovered per year automatically."
+    },
+    "transportCanada": {
+      "make": "INEOS"
+    }
+  },
+  "prices": {
+    "tolerance": 0,
+    "extra": [
+      {
+        "label": "Agile AVD licence",
+        "url": "https://agileoffroad.com/products/agile-vehicle-diagnostic-for-ineos-grenadier-by-agile-offroad",
+        "min": 449.99,
+        "max": 449.99,
+        "file": "lib/portal/tools.ts"
+      },
+      {
+        "label": "Agile AVD Dealer Edition",
+        "url": "https://agileoffroad.com/products/dealer-edition-agile-vehicle-diagnostic-for-ineos-grenadier-by-agile-offroad",
+        "min": 3500,
+        "max": 3500,
+        "file": "components/portal/markup/tools-section.tsx"
+      },
+      {
+        "label": "ORGG 1241IR-RHB hitch",
+        "url": "https://offroadgearguys.com/products/rear-receiver-hitch-grenadier-qm",
+        "min": 395,
+        "max": 395,
+        "file": "lib/portal/orgg-diy.ts"
+      },
+      {
+        "label": "Agile Offroad Redarc bracket kit",
+        "url": "https://agileoffroad.com/products/brake-controller-mounting-kit-for-ineos-grenadier-by-agile-offroad",
+        "file": "lib/portal/bom.ts"
+      },
+      {
+        "label": "Redarc Tow-Pro Link",
+        "url": "https://www.redarcelectronics.com/us/tow-pro-link-electric-brake-controller",
+        "min": 399,
+        "max": 399,
+        "file": "components/portal/markup/towing-quirks.tsx"
+      },
+      {
+        "label": "CAtuned 2in receiver",
+        "url": "https://catunedoffroad.com/products/ineos-grenadier-rear-2-hitch-receiver",
+        "min": 229,
+        "max": 229,
+        "file": "lib/portal/orgg-diy.ts"
+      },
+      {
+        "label": "DVA 2in receiver (Overland Kitted)",
+        "url": "https://overlandkitted.com/products/ineos-grenadier-rear-2-hitch-receiver-heavy-duty-towing-upgrade",
+        "min": 299,
+        "max": 299,
+        "file": "lib/portal/orgg-diy.ts"
+      },
+      {
+        "label": "Genesis Offroad speaker relocation",
+        "url": "https://www.genesisoffroad.com/products/grenadier-speaker-relocation-bracket",
+        "min": 119,
+        "max": 119,
+        "file": "components/portal/markup/audio-section.tsx"
+      },
+      {
+        "label": "Car-U V3 sound system",
+        "url": "https://shop.car-u-audio.de/plug-and-play-Soundsystem-V3-fuer-Ineos-Grenadier-und-Quartermaster/KIT-SOUND-GRENADIER-V3",
+        "min": 1789,
+        "max": 1789,
+        "currency": "EUR",
+        "file": "components/portal/markup/audio-section.tsx"
+      },
+      {
+        "label": "Car-U V4M sound system",
+        "url": "https://shop.car-u-audio.de/plug-and-play-Soundsystem-V4M-fuer-Ineos-Grenadier-und-Quartermaster/KIT-SOUND-GRENADIER-V4M",
+        "min": 2549,
+        "max": 2549,
+        "currency": "EUR",
+        "file": "components/portal/markup/audio-section.tsx"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "avd-changelog",
+      "label": "AVD changelog versions",
+      "url": "https://agileoffroad.com/pages/avd-whats-new",
+      "pattern": "Version\\s+(\\d+\\.\\d+(?:\\.\\d+)?)",
+      "affects": "components/portal/markup/tools-section.tsx"
+    },
+    {
+      "id": "pelican-status",
+      "label": "Pelican PID coverage",
+      "url": "https://pelican.clutch.engineering/cars/ineos/grenadier/",
+      "pattern": "(Tester needed|\\d+\\s+(?:signals|parameters|PIDs))",
+      "affects": "lib/portal/tools.ts"
+    },
+    {
+      "id": "globeguard-tpms",
+      "label": "GlobeGuard TPMS status",
+      "url": "https://globeguard.ch",
+      "pattern": "(TPMS[^.]{0,60})",
+      "affects": "components/portal/markup/tools-section.tsx"
+    },
+    {
+      "id": "redarc-link-compat",
+      "label": "Tow-Pro Link incompatible list",
+      "url": "https://www.redarcelectronics.com/us/tow-pro-link-compatibility",
+      "pattern": "(Grenadier|Quartermaster|INEOS|Transit|X5|Cayenne)",
+      "affects": "components/portal/markup/towing-quirks.tsx"
+    },
+    {
+      "id": "grenwiring-viewer",
+      "label": "Wiring viewer sheet count",
+      "url": "https://grenadierwiring.netlify.app/",
+      "pattern": "(\\d{2,4})\\s+(?:diagrams|sheets|drawings)",
+      "affects": "lib/portal/buses.ts"
+    },
+    {
+      "id": "desertrose-status",
+      "label": "Desert Rose status",
+      "url": "https://desertrose.app/",
+      "pattern": "(TestFlight[^.]{0,60}|beta[^.]{0,40}|App Store)",
+      "affects": "components/portal/markup/tools-section.tsx"
+    }
+  ]
+}

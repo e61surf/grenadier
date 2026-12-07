@@ -237,7 +237,7 @@ Recommended use: **link-out** · **ask permission** · **skip**.
 | Field | Value |
 | --- | --- |
 | **Title** | ORGG – Grenadier Trailer Wiring Kit – Easy Install |
-| **URL** | https://offroadgearguys.com/shop/grenadier-trailer-wiring-kit-easy-install/ |
+| **URL** | https://offroadgearguys.com/products/orgg-grenadier-trailer-wiring-kit-easy-install |
 | **What it shows** | Product page for ORGG aftermarket trailer plug kit (bolts into factory location); hitch also available; QM PN ORGG-TW2 |
 | **Source** | Shop — Off-Road Gear Guys |
 | **License / rights** | Commercial product photography — **unknown**; do not host |

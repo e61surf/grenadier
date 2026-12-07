@@ -16,7 +16,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "kb:watch": "node scripts/kb/watch.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -32,3 +32,16 @@ Related (sibling dirs):
 ## How to add a source note
 
 Create `sources/<short-kebab-name>.md` with: URL, access date, license (if any), what portal claims it allegedly supports, IP/risk notes, and excerpts only when freely redistributable. Prefer links + summaries over wholesale copies.
+
+## Refresh log
+
+### 2026-12-07
+
+Four research agents swept diagnostics, towing, audio and vehicle news (briefs in `kb/research-briefs.md`). The first run of the watcher (`kb/README.md`) checked links and prices. Changes:
+
+- **Bus model.** The community wiring repo added workshop bus-topology sheets on 2026-12-02. FA-CAN is only PCM ↔ ETGW. EGS, GWS and SCR sit on LP-CAN behind the PCM. FlexRay joins PCM, ESC and ETGW. TTC and PDC are on Body-CAN. The head unit has its own HMI-CAN. The OBD port uses a dedicated D-CAN, and the ETGW runs LIN-1 (SCM) and LIN-2 (immobiliser). Updated `lib/portal/buses.ts`, `ecus.ts`, the bus schematic, and the architecture paper's correction note. Claims C-001 and C-016 to C-020 in `claims-register.md` are superseded by this.
+- **Tools.** AVD licence terms, the $3,500/yr Dealer Edition, and changelog v4.7.0. Desert Rose is now a TestFlight beta with 400+ users (Aug 2026). GlobeGuard service reset is live and TPMS announced. ETAS and the Desert Rose VIN tool moved.
+- **Towing.** The Redarc Tow-Pro Elite is now $290 and RHWK-004 is $30; BOM item 4 had pointed at the controller page. Added the Agile Offroad bracket kit, other 2-inch receivers, and the ORGG-TW2 listing status. Added forum reports on the pin 9 wire colour and Prodigy P2 warnings, and the Redarc Tow-Pro Link (fit unverified). The Top RV Hopkins link is dead.
+- **Audio.** Car-U V3 and V4M prices are unchanged. Added Car-U's smaller kits and three install videos. The Audison B-CON product page is gone.
+- **Vehicle.** US assembly from 2028 and BYD talks for Hambach (INEOS, 2026-11-24). No new INEOS recalls at NHTSA or Transport Canada since 2025. NHTSA files Quartermaster under GRENADIER.
+- **Not settled.** Forum threads sit behind a bot challenge, so forum-only claims (findings from search snippets) are marked as forum reports. Low-confidence items not applied: the factory premium audio price, and Android Auto on Android 16 (MY23).

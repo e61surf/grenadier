@@ -18,8 +18,8 @@ export function BusSchematic({ active, onSelect }: { active: string; onSelect: (
         <line x1="30" y1="172" x2="166" y2="172" stroke="#262927" />
         <text x="32" y="190" fill="#ECEDEB" fontFamily="var(--font-plex-mono), monospace" fontSize="10">{"Pin 4 : Chassis GND"}</text>
         <text x="32" y="206" fill="#ECEDEB" fontFamily="var(--font-plex-mono), monospace" fontSize="10">{"Pin 5 : Signal GND"}</text>
-        <text x="32" y="222" fill="#BFDCCB" fontFamily="var(--font-plex-mono), monospace" fontSize="10" fontWeight="600">{"Pin 6 : CAN High (500k)"}</text>
-        <text x="32" y="238" fill="#BFDCCB" fontFamily="var(--font-plex-mono), monospace" fontSize="10" fontWeight="600">{"Pin 14: CAN Low (500k)"}</text>
+        <text x="32" y="222" fill="#BFDCCB" fontFamily="var(--font-plex-mono), monospace" fontSize="10" fontWeight="600">{"Pin 6 : D-CAN High (500k)"}</text>
+        <text x="32" y="238" fill="#BFDCCB" fontFamily="var(--font-plex-mono), monospace" fontSize="10" fontWeight="600">{"Pin 14: D-CAN Low (500k)"}</text>
         <text x="32" y="254" fill="#B0B4B1" fontFamily="var(--font-plex-mono), monospace" fontSize="10">{"Pin 16: +12V Unswitched"}</text>
       </g>
       <line x1="181" y1="188" x2="258" y2="188" stroke="#6F8F8A" strokeWidth="3" />
@@ -47,32 +47,32 @@ export function BusSchematic({ active, onSelect }: { active: string; onSelect: (
       <path d="M 353 302 L 353 367 L 540 367" fill="none" stroke="#7A6F8F" strokeWidth="2.5" strokeDasharray="6,4" />
       <g className={"bus-node" + (active === "facan" ? " is-active" : "")} data-bus-node="facan" onClick={() => onSelect("facan")}>
         <rect x="540" y="18" width="284" height="86" rx="8" fill="#181A19" stroke="#B06A5C" strokeWidth="2" />
-        <text x="554" y="38" fill="#B06A5C" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"FACAN — Fast CAN (community)"}</text>
-        <text x="554" y="53" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="10">{"Powertrain: Torque, Pedal, RPM, Gear"}</text>
+        <text x="554" y="38" fill="#B06A5C" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"Powertrain — FA-CAN · LP-CAN · FlexRay"}</text>
+        <text x="554" y="53" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="10">{"FA-CAN: PCM↔ETGW · LP-CAN: behind PCM"}</text>
         <text x="554" y="71" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"DME/DDE 0x0692 · EGS 0x0618"}</text>
-        <text x="554" y="86" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"GWS 0x065E · TTC 0x0690"}</text>
+        <text x="554" y="86" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"GWS 0x065E (LP-CAN)"}</text>
       </g>
       <g className={"bus-node" + (active === "chcan" ? " is-active" : "")} data-bus-node="chcan" onClick={() => onSelect("chcan")}>
         <rect x="540" y="116" width="284" height="98" rx="8" fill="#181A19" stroke="#5B8F6B" strokeWidth="2" />
-        <text x="554" y="136" fill="#5B8F6B" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"CHCAN — Chassis (community)"}</text>
+        <text x="554" y="136" fill="#5B8F6B" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"CHCAN — Chassis"}</text>
         <text x="554" y="151" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="10">{"Stability, Steering, Yaw & ADAS Vision"}</text>
         <text x="554" y="169" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"ESC 0x06A9 · EHPS 0x06AA"}</text>
         <text x="554" y="184" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"FCM 0x0691 · SCM 0x069A"}</text>
-        <text x="554" y="199" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"PDC 0x0686"}</text>
+        <text x="554" y="199" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"BCM · yaw sensor"}</text>
       </g>
       <g className={"bus-node" + (active === "bodycan" ? " is-active" : "")} data-bus-node="bodycan" onClick={() => onSelect("bodycan")}>
         <rect x="540" y="226" width="284" height="98" rx="8" fill="#181A19" stroke="#A8945A" strokeWidth="2" />
-        <text x="554" y="246" fill="#A8945A" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"BodyCAN — Cabin (community)"}</text>
-        <text x="554" y="261" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="10">{"Lighting, TPMS, HU, HVAC, Towing"}</text>
-        <text x="554" y="279" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"BCM 0x0681 · HU 0x0683"}</text>
+        <text x="554" y="246" fill="#A8945A" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"BodyCAN — Cabin"}</text>
+        <text x="554" y="261" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="10">{"Lighting, TPMS, HVAC, Towing"}</text>
+        <text x="554" y="279" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"BCM 0x0681 · TTC 0x0690"}</text>
         <text x="554" y="294" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"TRM 0x06BB · CCU 0x0689"}</text>
-        <text x="554" y="309" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"RVC 0x0687 · ACM 0x0688"}</text>
+        <text x="554" y="309" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"RVC · ACM · PDC · HU on HMI-CAN"}</text>
       </g>
       <g className={"bus-node" + (active === "lin" ? " is-active" : "")} data-bus-node="lin" onClick={() => onSelect("lin")}>
         <rect x="540" y="336" width="284" height="62" rx="8" fill="#181A19" stroke="#7A6F8F" strokeWidth="2" />
         <text x="554" y="356" fill="#C4B6DC" fontFamily="var(--font-plex-mono), monospace" fontSize="11" fontWeight="700">{"Single-Wire LIN Sub-Buses"}</text>
-        <text x="554" y="372" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="9.5">{"Key Barrel Transponder Reader (to ETGW)"}</text>
-        <text x="554" y="386" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"Column Switch Matrix · Door Mirrors"}</text>
+        <text x="554" y="372" fill="#B0B4B1" fontFamily="var(--font-body), sans-serif" fontSize="9.5">{"ETGW LIN-2: Immobiliser / Key Reader"}</text>
+        <text x="554" y="386" fill="#8D928E" fontFamily="var(--font-plex-mono), monospace" fontSize="9">{"ETGW LIN-1: SCM · Door Mirrors"}</text>
       </g>
     </svg>
     </>
