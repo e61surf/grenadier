@@ -2,9 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import Link from "next/link";
 import { ECU_LIST } from "@/lib/portal/ecus";
 import { UDS_SERVICES, buildUdsFrame, isUdsService } from "@/lib/portal/uds-sim";
 import { useToast } from "@/components/portal/portal-chrome";
+import { sheetsForEcu, variantLabel } from "@/lib/portal/wiring";
 
 const FILTERS = [
   ["ALL", "All (16)"],
@@ -147,7 +149,27 @@ export function EcuRegistry() {
         </div>
         <pre id="simCanFrameOutput">{frame.frame}</pre>
         <p id="simEngineeringNote" className="muted">{frame.note}</p>
+        <EcuSheets acronym={selected.acronym} />
       </div>
     </section>
+  );
+}
+
+function EcuSheets({ acronym }: { acronym: string }) {
+  const sheets = sheetsForEcu(acronym);
+  if (sheets.length === 0) return null;
+  const primary = sheets[0];
+  const where = variantLabel(primary);
+  return (
+    <p className="inline-links">
+      <Link href={primary.href}>
+        Wiring sheet: {primary.title}
+        {where ? `, ${where}` : ""}
+      </Link>
+      {sheets.length > 1 ? <Link href={`/wiring?module=${encodeURIComponent(acronym)}`}>All {sheets.length} sheets</Link> : null}
+      <a href={primary.upstreamUrl} target="_blank" rel="noopener noreferrer">
+        View upstream
+      </a>
+    </p>
   );
 }

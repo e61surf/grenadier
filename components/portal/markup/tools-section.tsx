@@ -112,14 +112,16 @@ export function ToolsSection() {
         <h2>Wiring schematics</h2>
         <div className="prose">
           <p>
-            The original community schematics by holto and koshari-dev (with KristinaM, Mitchell300, TD5-90, and DenisM) are not OEM. On 2026-12-02 the repo
-            added 164 sheets taken from a workshop PDF, including the bus topology this site&apos;s bus map now follows. The repo still had no license on 2026-12-07,
-            so link to the sheets rather than copying them. The key sheets are listed on <Link href="/architecture#wiringDiagramsPanel">Architecture</Link>. The full set also covers the Redarc BCDC
-            power schematic, the auxiliary fuse box relays and dual-battery combiner, AU and NA towing looms, inverters, HVAC, diff locks, and winch prep.
+            The community schematics by <a href="https://github.com/koshari-dev" {...ext}>koshari-dev (holto)</a> are not OEM. On 2026-12-02 the upstream repo
+            added 164 sheets taken from a workshop PDF, including the bus topology this site&apos;s bus map follows. Those drawings are now on{" "}
+            <Link href="/wiring">Wiring</Link>, pinned to that commit and credited on every sheet. Git history at the pin names koshari-dev as the only author.
+            The repo still has no license, so the copies stay the authors&apos; property and are outside this site&apos;s MIT and CC BY 4.0 grants. The set covers the Redarc BCDC
+            power schematic, the auxiliary fuse box, AU and NA towing looms, HVAC, diff locks, and winch prep.
           </p>
         </div>
         <p className="inline-links">
-          <a href="https://grenadierwiring.netlify.app" {...ext}>Wiring viewer ↗</a>
+          <Link href="/wiring">Wiring sheets</Link>
+          <a href="https://grenadierwiring.netlify.app" {...ext}>Upstream viewer ↗</a>
           <a href="https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/" {...ext}>Forum discussion ↗</a>
         </p>
       </section>

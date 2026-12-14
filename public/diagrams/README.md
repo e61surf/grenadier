@@ -1,46 +1,36 @@
 # Diagrams — provenance & integration
 
-Local home for open-source / original wiring and topology assets.
+Local home for original diagrams and the vendored community wiring set.
 
-## Already in this repo (original e61 Labs)
+## Original e61 Labs diagrams (CC BY 4.0)
 
 | Asset | Path | Notes |
 |---|---|---|
-| Multiplex bus topology | `../assets/schematics/multiplex_bus_topology.svg` (~7 KB) | Also inlined as interactive SVG in Architecture tab (`#busTopologyPanel`) |
-| TRM / Redarc diode wiring | `../assets/schematics/trm_redarc_diode_wiring.svg` (~7 KB) | Also inlined in Towing tab |
+| Multiplex bus topology | `../assets/schematics/multiplex_bus_topology.svg` | Also inlined as the interactive bus map on Architecture |
+| TRM / Redarc diode wiring | `../assets/schematics/trm_redarc_diode_wiring.svg` | Also inlined on Towing |
 
-These are original Filbey / e61 Labs diagrams synthesizing open claims — **not** OEM drawings.
+These are original Filbey / e61 Labs diagrams synthesizing open claims. They are covered by `LICENSE-CONTENT` (CC BY 4.0), not by the MIT code license. They are not OEM drawings.
 
-## Upstream wiring — link + attribute only (no vendoring)
+## Vendored community wiring
 
-### koshari-dev / grenwiring-svg
+On 2026-12-14 the owner accepted a copy of [koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg) into this repo even though that project has no license (GitHub `license: null`). The earlier rule on this page was "link and attribute only, do not vendor." That rule is retired for this one repository. The files are still not owned by this site and are not covered by MIT or CC BY 4.0.
 
-| Field | Value |
+| | |
 |---|---|
-| GitHub | https://github.com/koshari-dev/grenwiring-svg |
-| Interactive viewer | https://grenadierwiring.netlify.app |
-| Forum announcement | https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/ |
-| License | **None declared** (no `LICENSE` file; GitHub `license: null` as of 2026-10-16). Treat as all-rights-reserved until clarified. **Do not** bulk-rehost SVGs as owned content. |
-| Maintainers | holto; contributors KristinaM, Mitchell300, TD5-90, DenisM |
+| Path | `wiring/` (`schematics/`, `sheets/`, `toc.csv`, `NOTICE.md`, `UPSTREAM.json`) |
+| Pin | `1680b0a66f41f73d88032fdedd68559dd31e5e5b` (2026-12-02, "Add 164 vector wiring diagrams from workshop PDF") |
+| Viewer | `/wiring` and `/wiring/<slug>` |
+| Upstream viewer | https://grenadierwiring.netlify.app (kept as an outbound link) |
+| Forum | https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/ |
+| Re-sync | `node scripts/kb/sync-wiring.mjs <sha>` |
 
-**Wave 4–5 site integration (live):**
+Git history at the pin attributes every commit to koshari-dev (holto@hotmail.com). See `wiring/NOTICE.md`.
 
-- Architecture tab: **Open Wiring Diagrams** panel — provenance copy, attribution bar, optional iframe embed of the Netlify viewer, deep links to GitHub + viewer + forum.
-- Tools tab: attributed card (holto / koshari-dev — not OEM; no LICENSE → link only).
-- Sources: REF #53 (GitHub), #54 (viewer), #31 (forum).
-- Fuse maps: FuseBoxInfo **link + attribute only** (2023 REF #5, 2025 REF #66) — do not scrape/mirror.
-
-**Do not** clone large upstream SVGs into `diagrams/wiring/` or `vendor/` until SPDX license or written permission exists.
-
-### FuseBoxInfo (fuse maps)
+## FuseBoxInfo (fuse maps)
 
 | Map | URL |
 |---|---|
 | 2025 (preferred) | https://fuseboxinfo.com/index.php/cars/113-ineos/6140-ineos-grenadier-2025-fuses |
 | 2023 | https://fuseboxinfo.com/index.php/cars/113-ineos/5460-ineos-grenadier-2023-fuses |
 
-Third-party aggregator; Cloudflare-protected. Cite for FI16/FI19/FI37/FU05 (ETGW), FI14 (TRM), etc. Soften “primary” language — community aggregator, not OEM handbook.
-
-## Empty staging
-
-`wiring/` — reserved for attributed, license-cleared assets. Currently only `.gitkeep`.
+Third-party aggregator. Link and attribute only. Do not scrape or mirror those pages.

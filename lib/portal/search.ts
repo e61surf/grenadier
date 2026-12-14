@@ -2,6 +2,7 @@ import { BOM_ITEMS } from "@/lib/portal/bom";
 import { DIDS } from "@/lib/portal/dids";
 import { ECU_LIST } from "@/lib/portal/ecus";
 import { ORGG_DIY_SEARCH } from "@/lib/portal/orgg-diy";
+import { WIRING_CATALOG, sheetSearchText, variantLabel } from "@/lib/portal/wiring";
 
 export type SearchHit = {
   type: string;
@@ -58,5 +59,22 @@ export function searchPortal(raw: string, limit = 12): SearchHit[] {
     }
   }
 
-  return results.slice(0, limit);
+  const sheetHits: SearchHit[] = [];
+  if (query) {
+    for (const sheet of WIRING_CATALOG.sheets) {
+      if (!sheetSearchText(sheet).includes(query)) continue;
+      const where = [sheet.ph ? `PH-${sheet.ph}` : "Schematic", variantLabel(sheet)].filter(Boolean).join(" · ");
+      sheetHits.push({
+        type: "Wiring sheet",
+        title: sheet.title,
+        sub: where,
+        href: sheet.href,
+      });
+    }
+  }
+
+  if (sheetHits.length === 0) return results.slice(0, limit);
+  const sheetSlots = Math.min(sheetHits.length, Math.max(4, limit - results.length));
+  const otherSlots = Math.max(0, limit - sheetSlots);
+  return [...results.slice(0, otherSlots), ...sheetHits.slice(0, sheetSlots)];
 }

@@ -27,6 +27,7 @@ import {
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
 import { buildUdsFrame, UDS_SERVICES } from "@/lib/portal/uds-sim";
+import { WIRING_CATALOG, shortSha } from "@/lib/portal/wiring";
 
 export type CatalogFile = {
   file: string;
@@ -74,6 +75,11 @@ export const CATALOGS: CatalogFile[] = [
     file: "references.json",
     title: "Sources",
     description: "External citations with id, category (CAN_UDS, TOOLS_HW, TOWING), title, and URL.",
+  },
+  {
+    file: "wiring.json",
+    title: "Wiring sheets",
+    description: `${WIRING_CATALOG.fileCount} community schematics and workshop sheets from koshari-dev/grenwiring-svg at ${shortSha()}. Third-party material, not covered by the MIT or CC BY 4.0 grants.`,
   },
 ];
 
@@ -178,6 +184,37 @@ function catalogBody(file: string): unknown {
           TOWING: "Towing and trailer wiring",
         },
         records: REFERENCES,
+      };
+    case "wiring.json":
+      return {
+        id: "wiring",
+        title: "Wiring sheets",
+        html: "/wiring",
+        license: "Third-party. Not covered by the MIT or CC BY 4.0 grants in this repository.",
+        upstream: {
+          repo: WIRING_CATALOG.repo,
+          sha: WIRING_CATALOG.sha,
+          url: WIRING_CATALOG.treeUrl,
+          viewer: WIRING_CATALOG.viewerUrl,
+          authors: WIRING_CATALOG.authors,
+        },
+        notice: "/diagrams/wiring/NOTICE.md",
+        sections: WIRING_CATALOG.sections,
+        records: WIRING_CATALOG.sheets.map((sheet) => ({
+          slug: sheet.slug,
+          title: sheet.title,
+          href: sheet.href,
+          src: sheet.src,
+          upstreamUrl: sheet.upstreamUrl,
+          kind: sheet.kind,
+          ph: sheet.ph,
+          sectionId: sheet.sectionId,
+          drive: sheet.drive,
+          body: sheet.body,
+          page: sheet.page,
+          modules: sheet.modules,
+          buses: sheet.buses,
+        })),
       };
     default:
       return null;

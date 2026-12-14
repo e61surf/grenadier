@@ -1,7 +1,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { REFERENCES } from "@/lib/portal/references";
+import { WiringCredit } from "@/components/portal/wiring-credit";
 
 const CATEGORIES = [
   ["ALL", "All"],
@@ -39,6 +41,20 @@ export function ReferencesBrowser() {
           The community, supplier, and standards sources behind this reference. Claims that rest on thin evidence are marked where they appear.
         </p>
       </header>
+
+      <section id="credits" className="doc-section">
+        <h2>Credits and licenses</h2>
+        <div className="prose">
+          <p>
+            Code in this repository is <a href="https://github.com/e61surf/grenadier/blob/master/LICENSE">MIT</a>. Original writing, research notes, and the site&apos;s own diagrams are{" "}
+            <a href="https://github.com/e61surf/grenadier/blob/master/LICENSE-CONTENT">CC BY 4.0</a>. Third-party material stays with its authors. Suggested attribution for original content: Grenadier Technical Reference by David Filbey (Filbey &amp; Associates / e61 Labs), licensed under CC BY 4.0.
+          </p>
+        </div>
+        <WiringCredit />
+        <p className="inline-links">
+          <Link href="/wiring">Wiring sheets</Link>
+        </p>
+      </section>
 
       <section className="doc-section">
         <div className="registry-tools">

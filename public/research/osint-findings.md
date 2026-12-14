@@ -26,7 +26,7 @@ Confidence key: **high** = primary doc / multi-source agreement · **med** = cre
 
 ### Open projects / diagrams
 
-- **[koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg)** — public SVG schematics including bus topology, `ETGW.svg`, `BCM.svg`, `TRM.svg`, power/towing/mod diagrams. Forum: [grenadier wiring schematic SVG github repo](https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/). **No LICENSE file** (GitHub license null). Attribute carefully; do not vendor as owned. **Confidence:** **high** existence; **med** electrical accuracy.
+- **[koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg)** — public SVG schematics including bus topology, `ETGW.svg`, `BCM.svg`, `TRM.svg`, power/towing/mod diagrams. Forum: [grenadier wiring schematic SVG github repo](https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/). **No LICENSE file** (GitHub license null). A copy is vendored at the 2026-12-02 commit and shown on `/wiring`, with attribution, and is not claimed as owned content. **Confidence:** **high** existence; **med** electrical accuracy.
 - Forum **Electrical System Schematics** resource (MY24 zip / V1.00 dated 14/12/2022) — often permission-gated. Pre-release / PTO3 caveats noted.
 
 ### Conflict flags
@@ -132,13 +132,13 @@ Prefer factory aux / DTP / AFB paths over CAN taps. Dual-battery Redarc BCDC dia
 4. Fix Pelican “verified PIDs” wording.
 5. Confirm domain bitrates from grenwiring/schematics before asserting all buses @ 500 kbps.
 6. Cite Red Noland #1 carefully — Part 4 covers B58/ZF/Tremec powertrain, **not** Magna Steyr+Bosch electronics partnership (use INEOS Magna press + Haberl bulletin instead).
-7. Wiring integration: **link/embed/attribute** grenwiring-svg until LICENSE obtained — do not vendor.
+7. Wiring integration: vendored 2026-12-14 at the owner's request, with attribution, outside the MIT and CC BY 4.0 grants. See `public/diagrams/wiring/NOTICE.md`.
 
 ---
 
 ## 9. Suggested next steps
 
-1. Confirm LICENSE with koshari maintainers before Wave 4 vendor.
+1. The grenwiring-svg copy is vendored without an upstream license, by owner decision on 2026-12-14. A later license from the maintainers should replace this note.
 2. Capture OBD arbitration ID pairs on a known MY vehicle.
 3. Pull additional NHTSA TSB PDFs naming ECU lists.
 4. Seek NCA/OFCOM/FCC exhibits for Haberl RF modules beyond forum photos.

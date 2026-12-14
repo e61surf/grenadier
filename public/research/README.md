@@ -35,6 +35,10 @@ Create `sources/<short-kebab-name>.md` with: URL, access date, license (if any),
 
 ## Refresh log
 
+### 2026-12-14
+
+Community wiring sheets from `koshari-dev/grenwiring-svg` are vendored under `public/diagrams/wiring/`, pinned to `1680b0a66f41f73d88032fdedd68559dd31e5e5b` (2026-12-02). The owner accepted the copy knowing the upstream repo has no license. The sheets are credited on `/wiring` and are outside both the MIT code license and the CC BY 4.0 content license. Original site writing and the two e61 diagrams moved to CC BY 4.0 (`LICENSE-CONTENT`). Re-import with `node scripts/kb/sync-wiring.mjs <sha>`. The weekly watcher says when a re-sync is available.
+
 ### 2026-12-07
 
 Four research agents swept diagnostics, towing, audio and vehicle news (briefs in `kb/research-briefs.md`). The first run of the watcher (`kb/README.md`) checked links and prices. Changes:

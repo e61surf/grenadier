@@ -4,7 +4,7 @@
 
 Full catalog: [towing-install-media-catalog.md](towing-install-media-catalog.md)
 
-**Policy:** Unknown rights → no local host. grenwiring = **link-out / ask permission** (no LICENSE).
+**Policy:** Unknown rights → no local host. Exception, 2026-12-14: grenwiring SVGs are vendored on `/wiring` with attribution (upstream still has no LICENSE) and are not covered by this repo's MIT or CC BY 4.0 grants. The rows below recorded the earlier link-out recommendation.
 
 | # | Pick | Topic | URL | Use |
 | --- | --- | --- | --- | --- |

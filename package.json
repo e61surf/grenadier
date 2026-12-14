@@ -17,7 +17,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "kb:watch": "node scripts/kb/watch.mjs"
+    "kb:watch": "node scripts/kb/watch.mjs",
+    "kb:sync-wiring": "node scripts/kb/sync-wiring.mjs"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -25,12 +26,14 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "svgo": "^4.1.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

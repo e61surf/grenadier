@@ -134,6 +134,15 @@ async function checkGithub() {
       const commits = JSON.parse(await fetchText(`https://api.github.com/repos/${repo.repo}/commits?per_page=10`, headers));
       const prev = state.github[repo.repo];
       const shas = commits.map((c) => c.sha);
+      const head = shas[0];
+      const pin = repo.repo === "koshari-dev/grenwiring-svg" ? await readWiringPin() : null;
+      const samePin = pin && head && (head === pin || head.startsWith(pin) || pin.startsWith(head));
+      if (pin && head && !samePin) {
+        section.items.push({
+          kind: "resync",
+          text: `${repo.repo}: re-sync is available. Vendored sheets are pinned at ${pin.slice(0, 7)}; upstream HEAD is ${head.slice(0, 7)}. Run \`node scripts/kb/sync-wiring.mjs ${head}\`.`,
+        });
+      }
       if (prev) {
         const known = new Set(prev.seen);
         for (const c of commits.filter((c) => !known.has(c.sha))) {
@@ -149,6 +158,15 @@ async function checkGithub() {
     }
   }
   return section;
+}
+
+async function readWiringPin() {
+  try {
+    const pin = JSON.parse(await readFile(path.join(ROOT, "public/diagrams/wiring/UPSTREAM.json"), "utf8"));
+    return typeof pin.sha === "string" ? pin.sha : null;
+  } catch {
+    return null;
+  }
 }
 
 async function checkRecalls() {

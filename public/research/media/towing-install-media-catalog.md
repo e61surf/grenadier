@@ -4,7 +4,7 @@
 
 **Purpose:** Candidate pictures and schematics for Grenadier **towing** installation documentation (Path A/B, TRM RR location, BLU/ORG diode, Redarc under-seat, ORGG, factory pre-wire).  
 **Framing:** Independent Filbey & Associates / e61 Labs — nominative fitment language only; not OEM. Do not host dealer-only manuals or INEOS brand marks as site identity.  
-**License rule:** Unknown rights → **do not host locally**; prefer link-out + attribution. grenwiring-svg has **no LICENSE** → link/iframe + ask permission before vendoring.  
+**License rule:** Unknown rights → **do not host locally**; prefer link-out + attribution. Exception, 2026-12-14: the owner accepted a vendored copy of grenwiring-svg (still no LICENSE) under `public/diagrams/wiring/`, credited and excluded from this repo's MIT and CC BY 4.0 grants. Other rows in this catalog stay link-out.  
 **Companion picks:** [towing-media-picks.md](towing-media-picks.md)  
 **Hunt brief:** Project Store `docs/media-hunt-audio-towing.md` (not mirrored here)
 
@@ -24,9 +24,9 @@ Recommended use: **link-out** · **ask permission** · **skip**.
 | **URL** | https://github.com/koshari-dev/grenwiring-svg/blob/main/TRM.svg · raw: https://raw.githubusercontent.com/koshari-dev/grenwiring-svg/main/TRM.svg |
 | **What it shows** | Community-drawn TRM electrical schematic (connector/loom context for Path A module and Path B cavity work) |
 | **Source** | GitHub — [koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg) (holto / forum collective) |
-| **License / rights** | **Unknown** — public repo, **no LICENSE** file. Do not vendor/host until clarified. |
+| **License / rights** | **Unknown** — public repo, **no LICENSE** file. Vendored 2026-12-14 with attribution; not covered by this repo's MIT or CC BY 4.0 grants. |
 | **Grenadier confidence** | **high** |
-| **Use** | **ask permission** (vendor later) · meantime **link-out** / attributed iframe via https://grenadierwiring.netlify.app |
+| **Use** | On-site at `/wiring/trm`, plus the upstream file. |
 
 ### A2. Au_towing.svg — AU towing schematic
 
@@ -36,9 +36,9 @@ Recommended use: **link-out** · **ask permission** · **skip**.
 | **URL** | https://github.com/koshari-dev/grenwiring-svg/blob/main/Au_towing.svg · raw: https://raw.githubusercontent.com/koshari-dev/grenwiring-svg/main/Au_towing.svg |
 | **What it shows** | AU-market towing wiring (Euro/flat socket territory) — useful contrast for Path A OEM vs AU aftermarket packages |
 | **Source** | GitHub — grenwiring-svg |
-| **License / rights** | **Unknown** (no LICENSE) |
+| **License / rights** | **Unknown** (no LICENSE). Vendored 2026-12-14 with the rest of grenwiring-svg; not covered by this repo's MIT or CC BY 4.0 grants. |
 | **Grenadier confidence** | **high** |
-| **Use** | **ask permission** / **link-out** |
+| **Use** | On-site at `/wiring/au-towing`, plus the upstream file. |
 
 ### A3. Power schematic with Redarc BCDC (power context)
 
@@ -407,8 +407,8 @@ Recommended use: **link-out** · **ask permission** · **skip**.
 
 - **NHTSA 26V104000 / Ford ITRM** — not Grenadier; never use as TRM lineage imagery or citation.
 - **OEM dealer-only manuals / ESI schematics** — not in this catalog as hostable media.
-- **grenwiring-svg vendoring** — blocked until LICENSE or written permission (existing portal policy).
+- **grenwiring-svg vendoring** — done 2026-12-14 by owner decision, with attribution, outside the MIT and CC BY 4.0 grants. See `public/diagrams/wiring/NOTICE.md`.
 
 ---
 
-*Catalog compiled 2026-10-17 for Filbey/e61 towing docs media hunt. Prefer link-out + attribution; ask permission before any local host of forum/shop photos or grenwiring SVGs.*
+*Catalog compiled 2026-10-17 for Filbey/e61 towing docs media hunt. Prefer link-out + attribution for forum and shop photos. The grenwiring SVGs were later vendored by owner decision; see the license rule at the top.*
