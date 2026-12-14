@@ -1,5 +1,6 @@
 export const NAV_SECTIONS = [
   { href: "/architecture", label: "Architecture", match: ["/", "/architecture"] },
+  { href: "/wiring", label: "Wiring", match: ["/wiring"] },
   { href: "/heritage", label: "Heritage", match: ["/heritage"] },
   { href: "/uds", label: "UDS", match: ["/uds"] },
   { href: "/tools", label: "Tools", match: ["/tools"] },
@@ -11,6 +12,7 @@ export const NAV_SECTIONS = [
 export const TAB_DESTINATIONS: Record<string, string> = {
   overview: "/",
   architecture: "/",
+  wiring: "/wiring",
   heritage: "/heritage",
   uds: "/uds",
   ecosystem: "/tools",
@@ -26,6 +28,7 @@ export const TAB_DESTINATIONS: Record<string, string> = {
 
 export const GUIDE_DESTINATIONS: Record<string, string> = {
   architecture: "/architecture",
+  wiring: "/wiring",
   heritage: "/heritage",
   uds: "/uds",
   tools: "/tools",

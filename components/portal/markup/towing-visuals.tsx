@@ -1,13 +1,38 @@
-type Link = readonly [label: string, href: string, note: string];
+import Link from "next/link";
+import { sheetByFilename, sheetsForEcu, variantLabel } from "@/lib/portal/wiring";
 
-const GROUPS: { title: string; links: Link[] }[] = [
+type LinkItem = readonly [label: string, href: string, note: string];
+
+function named(filename: string) {
+  const sheet = sheetByFilename(filename);
+  if (!sheet) throw new Error(`Missing wiring sheet ${filename}`);
+  return sheet;
+}
+
+const trm = named("TRM.svg");
+const au = named("Au_towing.svg");
+const iec = named("Grenadier_Interior_Electrical_Centre.svg");
+const power = named("Power_Schematic_MY24MOD_with_Redarc.BCDC_V1.svg");
+const trmSheet = sheetsForEcu("TRM").find((sheet) => sheet.kind === "workshop" && sheet.drive === "LHD" && sheet.body === "SW");
+
+const GROUPS: { title: string; links: LinkItem[] }[] = [
   {
     title: "Schematics",
     links: [
-      ["TRM.svg, trailer module", "https://github.com/koshari-dev/grenwiring-svg/blob/main/TRM.svg", "Connector and loom for the Path A module and the Path B cavity"],
-      ["Au_towing.svg, AU towing loom", "https://github.com/koshari-dev/grenwiring-svg/blob/main/Au_towing.svg", "AU socket and loom, for contrast with NA"],
-      ["Interior Electrical Centre (IEC)", "https://github.com/koshari-dev/grenwiring-svg/blob/main/Grenadier_Interior_Electrical_Centre.svg", "Under-rear-seat fuses for the brake pigtail and Redarc mount"],
-      ["Wiring viewer", "https://grenadierwiring.netlify.app", "Browse the TRM, towing, and IEC schematics"],
+      [trm.title + ", trailer module", trm.href, "Connector and loom for the Path A module and the Path B cavity"],
+      ["View upstream: TRM.svg", trm.upstreamUrl, "Same file at the pinned commit"],
+      ...(trmSheet
+        ? [[`Workshop TRM sheet, ${variantLabel(trmSheet)}`, trmSheet.href, "7-pin trailer module from the workshop set"] as LinkItem,
+           ["View upstream: workshop TRM", trmSheet.upstreamUrl, "Pinned workshop sheet"] as LinkItem]
+        : []),
+      [au.title, au.href, "AU socket and loom, for contrast with NA"],
+      ["View upstream: Au_towing.svg", au.upstreamUrl, "Same file at the pinned commit"],
+      [iec.title, iec.href, "Under-rear-seat fuses for the brake pigtail and Redarc mount"],
+      ["View upstream: IEC", iec.upstreamUrl, "Same file at the pinned commit"],
+      [power.title, power.href, "MY24 power schematic with a Redarc BCDC"],
+      ["View upstream: Redarc power schematic", power.upstreamUrl, "Same file at the pinned commit"],
+      ["All towing sheets", "/wiring?q=trailer", "TRM, towing looms, and power drawings on this site"],
+      ["Upstream viewer", "https://grenadierwiring.netlify.app", "The original hosted viewer"],
     ],
   },
   {
@@ -36,17 +61,24 @@ export function TowingVisuals() {
   return (
     <section id="tow-install-visuals" className="doc-section">
       <h2>Further reading</h2>
-      <p className="prose muted">Community schematics and install photos. None of it is OEM documentation, and the schematics repo has no license.</p>
+      <p className="prose muted">Community schematics and install notes. The drawings are hosted here with attribution. They are not OEM documentation, and this site does not license them.</p>
       {GROUPS.map((group) => (
         <div key={group.title} className="space-y-2">
           <h3>{group.title}</h3>
           <ul className="link-list">
             {group.links.map(([label, href, note]) => (
               <li key={href}>
-                <a href={href} target="_blank" rel="noopener noreferrer">
-                  {label}
-                  <span className="font-sans! max-w-[50%]">{note}</span>
-                </a>
+                {href.startsWith("/") ? (
+                  <Link href={href}>
+                    {label}
+                    <span className="font-sans! max-w-[50%]">{note}</span>
+                  </Link>
+                ) : (
+                  <a href={href} target="_blank" rel="noopener noreferrer">
+                    {label}
+                    <span className="font-sans! max-w-[50%]">{note}</span>
+                  </a>
+                )}
               </li>
             ))}
           </ul>

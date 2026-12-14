@@ -26,6 +26,14 @@ export const SECTIONS: AgentSection[] = [
     description: HOME_SECTION.description,
   },
   {
+    id: "wiring",
+    htmlPath: "/wiring",
+    markdownPath: "/wiring.md",
+    title: "Wiring",
+    description:
+      "Community schematics and workshop wiring sheets, pinned from koshari-dev/grenwiring-svg. Third-party drawings, not covered by the MIT or CC BY 4.0 grants.",
+  },
+  {
     id: "heritage",
     htmlPath: "/heritage",
     markdownPath: "/heritage.md",

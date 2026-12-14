@@ -1,3 +1,9 @@
+The MIT license below applies to the source code in this repository: `app/`, `components/`, `lib/`, `scripts/`, and project configuration (including CSS and tooling).
+
+It does not apply to original written content or original diagrams. Those are CC BY 4.0. See LICENSE-CONTENT.
+
+It does not apply to third-party material. That includes the community wiring sheets under `public/diagrams/wiring/`, anything derived from INEOS workshop material, quoted forum posts, and third-party images. Those remain the property of their authors. See `public/diagrams/wiring/NOTICE.md`.
+
 MIT License
 
 Copyright (c) 2026 David Filbey

@@ -15,6 +15,7 @@ import {
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
 import { SECTIONS } from "@/lib/agent/paths";
+import { WIRING_CATALOG, shortSha, variantLabel } from "@/lib/portal/wiring";
 
 const REFERENCE_LABELS: Record<string, string> = {
   CAN_UDS: "CAN and UDS",
@@ -75,6 +76,8 @@ function architectureMarkdown() {
     "The OBD-II port does not talk to modules directly. Requests pass through the Entry & Terminal Gateway (ETGW). Full records: [ECUs](/data/ecus.json), [buses](/data/buses.json).",
     "",
     "The longer essay at [/docs/ineos_grenadier_diagnostics_architecture.md](/docs/ineos_grenadier_diagnostics_architecture.md) can lag these tables. When they disagree, use this note and the JSON records.",
+    "",
+    `Workshop wiring sheets for these buses and modules are on [Wiring](/wiring.md) and in [wiring.json](/data/wiring.json).`,
     "",
     buses,
     "",
@@ -181,6 +184,8 @@ function towingMarkdown() {
     "",
     "NA trucks built without the factory tow pack still have the lighting harness behind the right-rear quarter panel and a brake-controller pigtail under the rear passenger seat. Path A adds an OEM TRM (0x06BB) and codes it. Path B skips the TRM and uses an isolated aftermarket harness.",
     "",
+    "Trailer-module, AU towing, interior electrical centre, and Redarc power drawings are in [Wiring](/wiring.md).",
+    "",
     "## Parts",
     "",
     bom,
@@ -241,6 +246,37 @@ function audioMarkdown() {
   ].join("\n");
 }
 
+function wiringMarkdown() {
+  const sections = WIRING_CATALOG.sections
+    .map((section) => {
+      const sheets = WIRING_CATALOG.sheets.filter((sheet) => sheet.sectionId === section.id);
+      const lines = sheets
+        .map((sheet) => {
+          const where = [sheet.ph ? `PH-${sheet.ph}` : "", variantLabel(sheet), sheet.page > 1 ? `page ${sheet.page}` : ""]
+            .filter(Boolean)
+            .join(", ");
+          return `- ${link(sheet.title, sheet.href)}${where ? ` (${where})` : ""}`;
+        })
+        .join("\n");
+      return `## ${section.title}\n\n${lines}`;
+    })
+    .join("\n\n");
+
+  return [
+    sectionFrontmatter("wiring"),
+    "# Wiring",
+    "",
+    `${WIRING_CATALOG.fileCount} community drawings copied from [${WIRING_CATALOG.repo}](${WIRING_CATALOG.treeUrl}) at \`${WIRING_CATALOG.sha}\` (${shortSha()}, ${WIRING_CATALOG.committedAt.slice(0, 10)}). Git history at that commit attributes every revision to koshari-dev (holto).`,
+    "",
+    "These sheets are community work derived from INEOS workshop material. This repository does not license them. They are outside the MIT grant and the CC BY 4.0 grant. The notice is [NOTICE.md](/diagrams/wiring/NOTICE.md). Structured records: [wiring.json](/data/wiring.json).",
+    "",
+    "LHD and RHD are drive side. SW is the station wagon and PU is the pick-up. Deep links are `/wiring/<slug>`.",
+    "",
+    sections,
+    "",
+  ].join("\n");
+}
+
 function referencesMarkdown() {
   const groups = Object.entries(REFERENCE_LABELS)
     .map(([cat, label]) => {
@@ -264,6 +300,7 @@ function referencesMarkdown() {
 const RENDERERS: Record<string, () => string> = {
   index: architectureMarkdown,
   architecture: architectureMarkdown,
+  wiring: wiringMarkdown,
   heritage: heritageMarkdown,
   uds: udsMarkdown,
   tools: toolsMarkdown,

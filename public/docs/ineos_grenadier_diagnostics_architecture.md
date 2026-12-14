@@ -7,7 +7,7 @@
 > - The bitrates given below for the internal buses are community figures; the sheets don't state them.
 > - The gateway and electronics supplier attribution is unresolved. Public partner material credits Haberl Electronic with the entry and gateway hardware, so read "engineered jointly by Magna Steyr and Robert Bosch" and "manufactured by Bosch" below as unconfirmed.
 >
-> The site's [Architecture page](/architecture) carries the corrected model. The rest of this paper is unchanged from its original version.
+> The site's [Architecture page](/architecture) carries the corrected model. The sheets themselves are on [Wiring](/wiring). The rest of this paper is unchanged from its original version.
 
 ## Vehicle Electrical and Multiplex Bus Architecture
 The INEOS Grenadier incorporates a distributed automotive electronic multiplex architecture engineered jointly by Magna Steyr and Robert Bosch GmbH. Rather than utilizing a single broadcast network, the vehicle isolates electronic control units across dedicated Controller Area Network (CAN) sub-buses segmented by functional domains and real-time performance requirements. The diagnostic physical interface conforms to the legislated SAE J1962 16-pin Diagnostic Link Connector (DLC) located beneath the steering column. The vehicle connects its diagnostic entry point to high-speed Controller Area Network physical signaling (ISO 11898-2) operating at a nominal bitrate of 500 kbps, using Pin 6 for CAN High and Pin 14 for CAN Low, alongside chassis ground on Pin 4, signal ground on Pin 5, and unswitched battery potential on Pin 16.

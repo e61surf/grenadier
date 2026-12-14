@@ -633,6 +633,74 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
   table.tools-matrix td:nth-child(5)::before { content: "On the Grenadier"; }
 }
 
+/* Wiring viewer */
+.wiring-credit {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-panel);
+  padding: 0.9rem 1rem;
+  background: var(--bg-panel);
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+.wiring-credit p { margin: 0; }
+.wiring-credit p + p { margin-top: 0.45rem; }
+.wiring-filters { align-items: flex-start; }
+.wiring-filters input { flex: 1 1 16rem; max-width: 24rem; }
+.wiring-toc { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+.wiring-toc a { color: var(--text-secondary); text-decoration: none; font-size: 0.875rem; }
+.wiring-toc a:hover { color: var(--accent-data); }
+.wiring-toc span { margin-left: 0.3rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.wiring-groups { display: flex; flex-direction: column; }
+.wiring-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.wiring-group-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.75rem; }
+.wiring-group-title .mono { color: var(--text-muted); font-size: 0.8125rem; }
+.wiring-variants { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.wiring-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0.15rem 0.65rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  color: var(--text-secondary);
+  background: var(--bg-base);
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+.wiring-chip:hover { border-color: var(--border-strong); color: var(--text-primary); }
+.wiring-chip[aria-current="page"] { background: var(--text-primary); color: var(--bg-base); border-color: transparent; }
+.wiring-crumb { margin: 0 0 0.35rem; color: var(--text-muted); font-size: 0.875rem; }
+.wiring-crumb a { color: inherit; }
+.wiring-viewer { display: flex; flex-direction: column; gap: 0.6rem; }
+.wiring-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.wiring-stage {
+  height: min(72vh, 860px);
+  min-height: 420px;
+  cursor: grab;
+  touch-action: none;
+}
+.wiring-stage:active { cursor: grabbing; }
+.wiring-stage img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  max-width: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.wiring-stage-error { margin: 0; color: var(--semantic-err); }
+.link-list .wiring-source-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; }
+.link-list .wiring-source-row > a:first-child { flex: 1 1 16rem; }
+.link-list .wiring-source-row > a:last-child { flex: 0 0 auto; font-size: 0.8125rem; }
+.doc-head .muted { margin: 0.35rem 0 0; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

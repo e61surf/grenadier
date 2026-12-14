@@ -83,7 +83,9 @@ export function PortalChrome({ children }: { children: ReactNode }) {
             </Link>
             <nav className="primary-nav" aria-label="Sections">
               {NAV_SECTIONS.map((section) => {
-                const active = section.match.some((href) => href === pathname);
+                const active = section.match.some(
+                  (href) => pathname === href || (href !== "/" && pathname.startsWith(`${href}/`)),
+                );
                 return (
                   <Link
                     key={section.href}
@@ -117,7 +119,8 @@ export function PortalChrome({ children }: { children: ReactNode }) {
         <footer className="site-footer">
           <div className="shell site-footer-bar">
             <p className="site-footer-note">
-              An independent reference by Filbey &amp; Associates / e61 Labs, built from open and community sources. Not affiliated with INEOS Automotive. <Link href="/references">Sources</Link>
+              An independent reference by Filbey &amp; Associates / e61 Labs. Not affiliated with INEOS Automotive. Code MIT · Original content CC BY 4.0 · Third-party material belongs to its authors, see{" "}
+              <Link href="/references#credits">credits</Link>.
             </p>
           </div>
         </footer>

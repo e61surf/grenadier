@@ -19,7 +19,7 @@ A local run keeps its own state in `kb/state.json`, which git ignores. CI keeps 
 | Links | Every URL in `lib/portal`, `components/portal`, `public/research`, `public/docs` | Dead (404/410/DNS), moved to a different page, or erroring. Pages behind bot protection count as blocked, not broken. |
 | Prices | `BOM_ITEMS` in `lib/portal/bom.ts`, `DIY_LINES` in `lib/portal/orgg-diy.ts`, plus `prices.extra` in `kb/watch.json` | The shop's machine-readable price (Shopify JSON, schema.org) is outside the range the site quotes, has changed, or the item went out of stock. |
 | Feeds | YouTube channels and shop feeds in `kb/watch.json` | New videos and products. |
-| GitHub | Upstream repos in `kb/watch.json` (the community wiring repo) | New commits. |
+| GitHub | Upstream repos in `kb/watch.json` (the community wiring repo) | New commits. When `koshari-dev/grenwiring-svg` is ahead of the pin in `public/diagrams/wiring/UPSTREAM.json`, the issue says a re-sync is available and names `node scripts/kb/sync-wiring.mjs <sha>`. |
 | Recalls | NHTSA recalls and owner complaints, Transport Canada recalls | New campaign or complaint numbers. New NHTSA model strings are picked up automatically. |
 | Pages | Regex watches in `kb/watch.json` (AVD changelog versions, Pelican coverage, GlobeGuard TPMS, Desert Rose beta, Redarc fit list, wiring sheet count) | A watched value appeared or disappeared. |
 | Stale notes | `**Accessed:**` dates in `public/research/sources/*.md` | Notes older than `staleAfterDays` (120). |

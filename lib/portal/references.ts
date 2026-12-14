@@ -526,5 +526,11 @@ export const REFERENCES = [
     "cat": "TOWING",
     "title": "Tow-Pro Link plug-in brake controller and compatibility list — REDARC",
     "url": "https://www.redarcelectronics.com/us/tow-pro-link-compatibility"
+  },
+  {
+    "id": 90,
+    "cat": "TOOLS_HW",
+    "title": "Credits: community wiring sheets vendored from koshari-dev/grenwiring-svg at 1680b0a (koshari-dev / holto). Not covered by this site's MIT or CC BY 4.0 grants.",
+    "url": "https://github.com/koshari-dev/grenwiring-svg/tree/1680b0a66f41f73d88032fdedd68559dd31e5e5b"
   }
 ] as const;

@@ -110,7 +110,7 @@ const SOURCE_NOTES: ResearchLink[] = [
   {
     href: "/research/sources/koshari-dev-grenwiring-svg.md",
     title: "grenwiring-svg",
-    note: "Community wiring SVGs. No license file.",
+    note: "Upstream community wiring repo. Sheets are vendored under /wiring with attribution and are not covered by this site's MIT or CC BY 4.0 grants.",
   },
   {
     href: "/research/sources/fuseboxinfo-grenadier-2023.md",
@@ -143,7 +143,7 @@ export function renderLlmsTxt(): string {
     "",
     "The site root `/` is the architecture section. Its markdown alternate is [/index.md](/index.md), the same note as [/architecture.md](/architecture.md). Send `Accept: text/markdown` to a section URL to receive that note without adding `.md`.",
     "",
-    "Search the catalogs with [/data/search?q=](/data/search?q=). Replace the empty query. One request returns every ECU, DID, tow-part, and ORGG hit, unlike the on-page box which shows 12.",
+    "Search the catalogs with [/data/search?q=](/data/search?q=). Replace the empty query. One request returns every ECU, DID, tow-part, ORGG, and wiring-sheet hit, unlike the on-page box which shows 12.",
     "",
     "## Sections",
     "",

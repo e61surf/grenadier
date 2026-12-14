@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { BusSchematic } from "@/components/portal/markup/bus-schematic";
 import { BUS_DETAILS } from "@/lib/portal/buses";
+import { sheetsForBus, variantLabel } from "@/lib/portal/wiring";
 
 const BUSES = [
   ["dlc", "OBD-II port"],
@@ -42,7 +44,27 @@ export function BusExplorer() {
             <li key={bullet}>{bullet}</li>
           ))}
         </ul>
+        <BusSheets bus={bus} />
       </div>
     </section>
+  );
+}
+
+function BusSheets({ bus }: { bus: BusKey }) {
+  const sheets = sheetsForBus(bus);
+  if (sheets.length === 0) return null;
+  const primary = sheets.find((sheet) => sheet.kind === "workshop") ?? sheets[0];
+  const where = variantLabel(primary);
+  return (
+    <p className="inline-links">
+      <Link href={primary.href}>
+        Workshop sheet: {primary.title}
+        {where ? `, ${where}` : ""}
+      </Link>
+      <Link href={`/wiring?bus=${bus}`}>All {sheets.length} sheets</Link>
+      <a href={primary.upstreamUrl} target="_blank" rel="noopener noreferrer">
+        View upstream
+      </a>
+    </p>
   );
 }
