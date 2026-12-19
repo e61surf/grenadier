@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { REAR_BUMPER_PATH } from "@/lib/portal/rear-bumper";
 import { sheetByFilename, sheetsForEcu, variantLabel } from "@/lib/portal/wiring";
 
 type LinkItem = readonly [label: string, href: string, note: string];
@@ -16,6 +17,10 @@ const power = named("Power_Schematic_MY24MOD_with_Redarc.BCDC_V1.svg");
 const trmSheet = sheetsForEcu("TRM").find((sheet) => sheet.kind === "workshop" && sheet.drive === "LHD" && sheet.body === "SW");
 
 const GROUPS: { title: string; links: LinkItem[] }[] = [
+  {
+    title: "Guides",
+    links: [["Rear bumper corner removal", REAR_BUMPER_PATH, "Right rear corner, step by step, with 14 forum photos"]],
+  },
   {
     title: "Schematics",
     links: [

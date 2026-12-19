@@ -12,6 +12,7 @@ The site is an App Router reference, not a single `public/index.html`. Edit one 
 - Agent index, JSON catalogs, and markdown notes: `lib/agent/` (`/llms.txt`, `/data/*.json`, `/<section>.md`)
 - Routes: `app/<section>/page.tsx` (`/` and `/architecture` both render the architecture view). Wiring sheets are `/wiring` and `/wiring/<slug>`
 - Vendored community wiring SVGs: `public/diagrams/wiring/`. Re-import with `node scripts/kb/sync-wiring.mjs <sha>`. Do not edit the drawing contents by hand
+- Hosted third-party photos: `public/photos/<guide>/`, each folder with a `NOTICE.md` naming the author and source post. The rear bumper guide is `/towing/rear-bumper`, data in `lib/portal/rear-bumper.ts`
 - Legacy `?tab=` and `/guides/<slug>` redirects: `proxy.ts` and `next.config.ts`
 
 Do not add auth, Studio, or Tow-Isolate product UI. Wiring diagrams in Towing and Audio should scale to the panel (`components/portal/diagram-frame.tsx`) instead of a fixed-width horizontal scroller. The workshop viewer is `components/portal/wiring-stage.tsx`.

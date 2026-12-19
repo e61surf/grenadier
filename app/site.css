@@ -634,7 +634,7 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
 }
 
 /* Wiring viewer */
-.wiring-credit {
+.wiring-credit, .credit {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-panel);
   padding: 0.9rem 1rem;
@@ -642,8 +642,9 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
   color: var(--text-secondary);
   font-size: 0.9375rem;
 }
-.wiring-credit p { margin: 0; }
-.wiring-credit p + p { margin-top: 0.45rem; }
+.wiring-credit p, .credit p { margin: 0; }
+.wiring-credit p + p, .credit p + p { margin-top: 0.45rem; }
+.credit strong { color: var(--text-primary); font-weight: 600; }
 .wiring-filters { align-items: flex-start; }
 .wiring-filters input { flex: 1 1 16rem; max-width: 24rem; }
 .wiring-toc { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
@@ -676,8 +677,8 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
 }
 .wiring-chip:hover { border-color: var(--border-strong); color: var(--text-primary); }
 .wiring-chip[aria-current="page"] { background: var(--text-primary); color: var(--bg-base); border-color: transparent; }
-.wiring-crumb { margin: 0 0 0.35rem; color: var(--text-muted); font-size: 0.875rem; }
-.wiring-crumb a { color: inherit; }
+.wiring-crumb, .crumb { margin: 0 0 0.35rem; color: var(--text-muted); font-size: 0.875rem; }
+.wiring-crumb a, .crumb a { color: inherit; }
 .wiring-viewer { display: flex; flex-direction: column; gap: 0.6rem; }
 .wiring-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
 .wiring-stage {
@@ -700,6 +701,16 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
 .link-list .wiring-source-row > a:first-child { flex: 1 1 16rem; }
 .link-list .wiring-source-row > a:last-child { flex: 0 0 auto; font-size: 0.8125rem; }
 .doc-head .muted { margin: 0.35rem 0 0; }
+
+/* Photo guides: third-party photos at their own aspect ratio, each opening full size */
+.steps.alpha { list-style: lower-alpha; }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); align-items: start; gap: 1.25rem 1rem; }
+.photo { display: flex; flex-direction: column; gap: 0.5rem; margin: 0; }
+.photo-frame { display: block; overflow: hidden; border-radius: var(--radius-panel); background: var(--bg-panel); cursor: zoom-in; }
+.photo-frame:hover, .photo-frame:focus-visible { outline: 2px solid var(--border-strong); outline-offset: 2px; }
+.photo-frame img { display: block; width: 100%; height: auto; }
+.photo figcaption { color: var(--text-secondary); font-size: 0.875rem; line-height: 1.45; }
+.photo-num { margin-right: 0.3rem; color: var(--text-muted); font-family: var(--font-plex-mono), monospace; font-size: 0.8125rem; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

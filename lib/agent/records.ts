@@ -24,6 +24,18 @@ import {
   VEHICLE_HOOKUP,
   WARRANTY_NOTE,
 } from "@/lib/portal/orgg-diy";
+import {
+  REAR_BUMPER_BEHIND,
+  REAR_BUMPER_CAVEATS,
+  REAR_BUMPER_PARTS_NOTE,
+  REAR_BUMPER_PATH,
+  REAR_BUMPER_PHOTOS,
+  REAR_BUMPER_REFIT,
+  REAR_BUMPER_SOURCE,
+  REAR_BUMPER_STAGES,
+  REAR_BUMPER_SUMMARY,
+  REAR_BUMPER_TOOLS,
+} from "@/lib/portal/rear-bumper";
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
 import { buildUdsFrame, UDS_SERVICES } from "@/lib/portal/uds-sim";
@@ -65,6 +77,11 @@ export const CATALOGS: CatalogFile[] = [
     file: "orgg-diy.json",
     title: "ORGG 4-wire DIY kit",
     description: "ORGG-TW1 product facts, DIY parts lines, vehicle and socket hookup, and install notes.",
+  },
+  {
+    file: "rear-bumper.json",
+    title: "Rear bumper corner removal",
+    description: "Right rear corner removal steps, tools, caveats, and 14 captioned photos. Photos are third-party (forum user andremacd), hosted with credit, not covered by the MIT or CC BY 4.0 grants.",
   },
   {
     file: "tools.json",
@@ -184,6 +201,22 @@ function catalogBody(file: string): unknown {
           TOWING: "Towing and trailer wiring",
         },
         records: REFERENCES,
+      };
+    case "rear-bumper.json":
+      return {
+        id: "rear-bumper",
+        title: "Rear bumper corner removal",
+        html: REAR_BUMPER_PATH,
+        source: REAR_BUMPER_SOURCE,
+        license: "Step text: summary by this site, CC BY 4.0. Photos: third-party, property of their author, not covered by the MIT or CC BY 4.0 grants.",
+        summary: REAR_BUMPER_SUMMARY,
+        caveats: REAR_BUMPER_CAVEATS,
+        tools: REAR_BUMPER_TOOLS,
+        stages: REAR_BUMPER_STAGES,
+        behind: REAR_BUMPER_BEHIND,
+        refit: REAR_BUMPER_REFIT,
+        partsNote: REAR_BUMPER_PARTS_NOTE,
+        photos: REAR_BUMPER_PHOTOS,
       };
     case "wiring.json":
       return {

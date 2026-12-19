@@ -12,6 +12,18 @@ import {
   SOCKET_NOTE,
   VEHICLE_HOOKUP,
 } from "@/lib/portal/orgg-diy";
+import {
+  REAR_BUMPER_BEHIND,
+  REAR_BUMPER_CAVEATS,
+  REAR_BUMPER_PARTS_NOTE,
+  REAR_BUMPER_PATH,
+  REAR_BUMPER_PHOTOS,
+  REAR_BUMPER_REFIT,
+  REAR_BUMPER_SOURCE,
+  REAR_BUMPER_STAGES,
+  REAR_BUMPER_SUMMARY,
+  REAR_BUMPER_TOOLS,
+} from "@/lib/portal/rear-bumper";
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
 import { SECTIONS } from "@/lib/agent/paths";
@@ -154,6 +166,42 @@ function toolsMarkdown() {
   ].join("\n");
 }
 
+function rearBumperMarkdown() {
+  const source = REAR_BUMPER_SOURCE;
+  const stages = REAR_BUMPER_STAGES.map((stage) =>
+    [`### ${stage.title}`, "", ...stage.steps.map((step) => `- ${step}`), "", `Photos: ${stage.photos.join(", ")}.`].join("\n"),
+  ).join("\n\n");
+  const photos = table(
+    ["#", "Photo", "Shows"],
+    REAR_BUMPER_PHOTOS.map((photo) => [String(photo.n), link(photo.src.split("/").pop() ?? photo.src, photo.src), photo.caption]),
+  );
+  return [
+    "## Rear bumper corner removal",
+    "",
+    `Guide with photos: ${link(REAR_BUMPER_PATH, REAR_BUMPER_PATH)}. Steps summarized from post #${source.postNumber} by ${source.author} in ${link(source.threadTitle, source.threadUrl)} on ${source.site}, ${source.posted} (${link("original post", source.postUrl)}). The photos are ${source.author}'s, hosted with credit. They are third-party and not covered by this site's MIT or CC BY 4.0 grants: ${link("notice", source.notice)}.`,
+    "",
+    REAR_BUMPER_SUMMARY,
+    "",
+    ...REAR_BUMPER_CAVEATS.map((caveat) => `- ${caveat}`),
+    "",
+    `Tools: ${REAR_BUMPER_TOOLS.join(", ")}.`,
+    "",
+    stages,
+    "",
+    `${REAR_BUMPER_BEHIND.text} Photos: ${REAR_BUMPER_BEHIND.photos.join(", ")}.`,
+    "",
+    REAR_BUMPER_REFIT,
+    "",
+    `${REAR_BUMPER_PARTS_NOTE} (${link("post #9", source.partsPostUrl)})`,
+    "",
+    "### Photos",
+    "",
+    photos,
+    "",
+    "Steps, captions, and source links as JSON: [rear-bumper.json](/data/rear-bumper.json).",
+  ].join("\n");
+}
+
 function towingMarkdown() {
   const bom = table(
     ["Code", "Name", "Cost", "Note"],
@@ -225,6 +273,8 @@ function towingMarkdown() {
     "Parts lines, install steps, safety notes, and product-claim status are in [orgg-diy.json](/data/orgg-diy.json).",
     "",
     "Install footage: [towing media catalog](/research/media/towing-install-media-catalog.md), [condensed picks](/research/media/towing-media-picks.md).",
+    "",
+    rearBumperMarkdown(),
     "",
   ].join("\n");
 }
