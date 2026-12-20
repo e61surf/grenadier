@@ -7,7 +7,11 @@ Local home for original diagrams and the vendored community wiring set.
 | Asset | Path | Notes |
 |---|---|---|
 | Multiplex bus topology | `../assets/schematics/multiplex_bus_topology.svg` | Also inlined as the interactive bus map on Architecture |
-| TRM / Redarc diode wiring | `../assets/schematics/trm_redarc_diode_wiring.svg` | Also inlined on Towing |
+| TRM / Redarc diode wiring | `../assets/schematics/trm_redarc_diode_wiring.svg` | Inlined on `/towing/tow-pro` in the trigger section |
+| Tow-Pro cabin zones | `../assets/schematics/tow_pro_zone_overview.svg` | Original overview on `/towing/tow-pro` |
+| Tow-Pro pigtail map | `../assets/schematics/tow_pro_pigtail_map.svg` | Original under-seat wire map on `/towing/tow-pro` |
+| Tow-Pro diode approaches | `../assets/schematics/tow_pro_diode_approaches.svg` | Original pin 9 / pin 2 restore drawing on `/towing/tow-pro` |
+| Tow-Pro 7-pin test | `../assets/schematics/tow_pro_seven_pin_test.svg` | Original brake-output test drawing on `/towing/tow-pro` |
 
 These are original Filbey / e61 Labs diagrams synthesizing open claims. They are covered by `LICENSE-CONTENT` (CC BY 4.0), not by the MIT code license. They are not OEM drawings.
 

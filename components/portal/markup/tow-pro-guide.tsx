@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { TowProFigureGrid } from "@/components/portal/markup/tow-pro-figures";
 import {
   TOW_PRO_AU,
   TOW_PRO_CAVEATS,
@@ -41,6 +42,10 @@ export function TowProCredit() {
       <p>
         Forum posts and any photos in those threads stay with their authors. They are outside this site&apos;s MIT and CC BY 4.0
         grants. This page does not host those photos.
+      </p>
+      <p>
+        Figures 1–5 are original diagrams by this site, licensed CC BY 4.0. Figures 6 and 7 are community wiring drawings, shown
+        with credit and linked to the wiring viewer. They are not covered by the MIT or CC BY 4.0 grants.
       </p>
       <p className="inline-links">
         <a href={sources.master.url} {...ext}>
@@ -100,6 +105,7 @@ export function TowProGuide() {
         <p className="prose muted">
           The same parts, with prices, are on the <Link href="/towing#bom">towing parts list</Link>.
         </p>
+        <TowProFigureGrid numbers={[1]} />
       </section>
 
       <section id="wires" className="doc-section">
@@ -131,6 +137,7 @@ export function TowProGuide() {
             ))}
           </tbody>
         </table>
+        <TowProFigureGrid numbers={[2]} />
       </section>
 
       {TOW_PRO_STAGES.map((stage) => (
@@ -197,6 +204,7 @@ export function TowProGuide() {
               .
             </p>
           ) : null}
+          <TowProFigureGrid numbers={stage.figures} />
         </section>
       ))}
 

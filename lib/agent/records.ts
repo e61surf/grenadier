@@ -49,6 +49,7 @@ import {
   TOW_PRO_STAGES,
   TOW_PRO_SUMMARY,
   TOW_PRO_WIRES,
+  TOW_PRO_FIGURES,
 } from "@/lib/portal/tow-pro";
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
@@ -100,7 +101,7 @@ export const CATALOGS: CatalogFile[] = [
   {
     file: "tow-pro.json",
     title: "Redarc Tow-Pro Elite install",
-    description: "NA factory-tow Tow-Pro Elite steps, wire map, diode notes, AU/RoW and LINK callouts. Summarized from The INEOS Forum. Forum posts are third-party and not covered by the MIT or CC BY 4.0 grants.",
+    description: "NA factory-tow Tow-Pro Elite steps, wire map, diode notes, original diagrams, AU/RoW and LINK callouts. Summarized from The INEOS Forum. Forum posts are third-party and not covered by the MIT or CC BY 4.0 grants.",
   },
   {
     file: "tools.json",
@@ -244,11 +245,12 @@ function catalogBody(file: string): unknown {
         html: TOW_PRO_PATH,
         source: TOW_PRO_SOURCES,
         license:
-          "Step text: summary by this site, CC BY 4.0. Forum posts and photos: third-party, property of their authors, not covered by the MIT or CC BY 4.0 grants. This catalog does not host forum photos.",
+          "Step text and original figures 1–5: this site, CC BY 4.0. Forum posts and photos: third-party, property of their authors, not covered by the MIT or CC BY 4.0 grants. This catalog does not host forum photos. Figures 6–7 are community wiring drawings, third-party, not covered by those grants.",
         summary: TOW_PRO_SUMMARY,
         caveats: TOW_PRO_CAVEATS,
         parts: TOW_PRO_PARTS,
         wires: TOW_PRO_WIRES,
+        figures: TOW_PRO_FIGURES,
         stages: TOW_PRO_STAGES,
         diode: TOW_PRO_DIODE,
         chmsl: TOW_PRO_CHMSL,

@@ -23,7 +23,7 @@ Production: [grenadier-ten.vercel.app](https://grenadier-ten.vercel.app) · Trun
 | Tools | `/tools` | `components/portal/markup/tools-section.tsx` |
 | Towing | `/towing` | `components/portal/tow-lab.tsx`, `orgg-diy-panel.tsx`, `bom-builder.tsx`, `markup/tow-schematic.tsx`, `markup/towing-*.tsx`, `lib/portal/bom.ts`, `lib/portal/orgg-diy.ts` |
 | Rear bumper guide | `/towing/rear-bumper` | `components/portal/markup/rear-bumper-guide.tsx`, steps and captions in `lib/portal/rear-bumper.ts`, photos in `public/photos/rear-bumper-removal/` |
-| Redarc Tow-Pro guide | `/towing/tow-pro` | `components/portal/markup/tow-pro-guide.tsx`, steps and wire map in `lib/portal/tow-pro.ts`. Forum posts are cited, not hosted |
+| Redarc Tow-Pro guide | `/towing/tow-pro` | `components/portal/markup/tow-pro-guide.tsx`, steps, wire map, and figures in `lib/portal/tow-pro.ts`. Original diagrams in `public/assets/schematics/`. Forum posts are cited, not hosted |
 | Audio | `/audio` | `components/portal/markup/audio-section.tsx` |
 | Sources | `/references` | `components/portal/references-browser.tsx`, `lib/portal/references.ts` |
 | ECU / bus / DID data | search and architecture tools | `lib/portal/ecus.ts`, `buses.ts`, `uds-sim.ts`, `search.ts` |
@@ -76,7 +76,7 @@ Three separate grants. Do not treat the repository as one license.
 | Tier | What it covers | Where |
 | --- | --- | --- |
 | **MIT** | Site code: `app/`, `components/` (the implementation), `lib/`, `scripts/`, and project configuration, including CSS | [LICENSE](LICENSE). The `license` field in `package.json` is MIT because that is the code. |
-| **CC BY 4.0** | Original content by David Filbey: essays in `public/docs/`, research notes in `public/research/` (claims register, citations, OSINT findings, source notes), explanatory prose in the site sections, and original diagrams in `public/assets/schematics/` (`multiplex_bus_topology.svg`, `trm_redarc_diode_wiring.svg`) | [LICENSE-CONTENT](LICENSE-CONTENT). Suggested attribution: Grenadier Technical Reference by David Filbey (Filbey & Associates / e61 Labs), licensed under CC BY 4.0. https://grenadier-ten.vercel.app |
+| **CC BY 4.0** | Original content by David Filbey: essays in `public/docs/`, research notes in `public/research/` (claims register, citations, OSINT findings, source notes), explanatory prose in the site sections, and original diagrams in `public/assets/schematics/` (`multiplex_bus_topology.svg`, `trm_redarc_diode_wiring.svg`, and the Tow-Pro install drawings) | [LICENSE-CONTENT](LICENSE-CONTENT). Suggested attribution: Grenadier Technical Reference by David Filbey (Filbey & Associates / e61 Labs), licensed under CC BY 4.0. https://grenadier-ten.vercel.app |
 | **Not licensed here** | Third-party material. The vendored `koshari-dev/grenwiring-svg` sheets in `public/diagrams/wiring/`, anything derived from INEOS workshop material, quoted forum posts, and third-party images or media | Property of their authors. Wiring copies are credited in `public/diagrams/wiring/NOTICE.md` and on every sheet page. The rear bumper photos are credited in `public/photos/rear-bumper-removal/NOTICE.md` and on the guide page. |
 
 The footer states the same split: code MIT, original content CC BY 4.0, third-party material belongs to its authors.

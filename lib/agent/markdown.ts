@@ -34,6 +34,7 @@ import {
   TOW_PRO_PATH,
   TOW_PRO_RELATED,
   TOW_PRO_SOURCES,
+  TOW_PRO_FIGURES,
   TOW_PRO_STAGES,
   TOW_PRO_SUMMARY,
   TOW_PRO_WIRES,
@@ -223,8 +224,17 @@ function towProMarkdown() {
     TOW_PRO_WIRES.map((row) => [row.redarc, row.role, row.vehicle, row.note]),
   );
   const stages = TOW_PRO_STAGES.map((stage) =>
-    [`### ${stage.title}`, "", ...stage.steps.map((step) => `- ${step}`)].join("\n"),
+    [
+      `### ${stage.title}`,
+      "",
+      ...stage.steps.map((step) => `- ${step}`),
+      ...(stage.figures.length > 0 ? ["", `Figures: ${stage.figures.join(", ")}.`] : []),
+    ].join("\n"),
   ).join("\n\n");
+  const figures = table(
+    ["#", "Figure", "Shows"],
+    TOW_PRO_FIGURES.map((figure) => [String(figure.n), link(figure.src.split("/").pop() ?? figure.src, figure.src), figure.caption]),
+  );
   const related = TOW_PRO_RELATED.map((item) => `- ${link(item.label, item.href)}: ${item.note}`).join("\n");
   return [
     "## Redarc Tow-Pro Elite install",
@@ -237,9 +247,13 @@ function towProMarkdown() {
     "",
     `Parts: ${TOW_PRO_PARTS.join("; ")}.`,
     "",
+    "Figure 1: cabin zones.",
+    "",
     "### Wire mapping",
     "",
     wires,
+    "",
+    "Figure 2: factory pigtail to Tow-Pro Elite.",
     "",
     stages,
     "",
@@ -255,11 +269,17 @@ function towProMarkdown() {
     "",
     TOW_PRO_LINK,
     "",
+    "### Figures",
+    "",
+    figures,
+    "",
+    "Figures 1–5 are original diagrams by this site, CC BY 4.0. Figures 6–7 are community wiring drawings, third-party, not covered by the MIT or CC BY 4.0 grants.",
+    "",
     "### Related pages",
     "",
     related,
     "",
-    "Steps, wire map, and source links as JSON: [tow-pro.json](/data/tow-pro.json).",
+    "Steps, wire map, figures, and source links as JSON: [tow-pro.json](/data/tow-pro.json).",
   ].join("\n");
 }
 

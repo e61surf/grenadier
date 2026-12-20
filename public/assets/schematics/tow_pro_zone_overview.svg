@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-label="Grenadier cabin zones for a Tow-Pro Elite install: dash remote head, driver-side FI13, rear passenger seat and ZCASE, right-rear trailer module, and 7-pin socket">
+  <rect width="880" height="460" fill="#181A19"/>
+  <text x="440" y="32" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="16" font-weight="700">Tow-Pro Elite install zones</text>
+  <text x="440" y="52" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">NA factory tow package · wagon shown from above, nose to the left</text>
+
+  <!-- Vehicle outline -->
+  <rect x="70" y="78" width="740" height="300" rx="48" fill="#1F2220" stroke="#3A3E3B" stroke-width="2"/>
+  <rect x="118" y="108" width="644" height="240" rx="28" fill="#181A19" stroke="#262927" stroke-width="1.5"/>
+  <text x="92" y="232" fill="#8D928E" font-family="IBM Plex Mono, monospace" font-size="11" transform="rotate(-90 92 232)">FRONT</text>
+  <text x="788" y="232" fill="#8D928E" font-family="IBM Plex Mono, monospace" font-size="11" transform="rotate(90 788 232)">REAR</text>
+
+  <!-- Dash remote head -->
+  <rect x="148" y="188" width="150" height="84" rx="8" fill="#181A19" stroke="#8DBBA2" stroke-width="2"/>
+  <text x="223" y="214" text-anchor="middle" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700">1  Dash</text>
+  <text x="223" y="234" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">Remote head</text>
+  <text x="223" y="252" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">RHWK-004 13 ft</text>
+
+  <!-- Driver FI13 -->
+  <rect x="330" y="118" width="168" height="92" rx="8" fill="#181A19" stroke="#C4A35A" stroke-width="2"/>
+  <text x="414" y="144" text-anchor="middle" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700">2  Driver rear seat</text>
+  <text x="414" y="164" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">FI13 fuse</text>
+  <text x="414" y="182" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Yellow/Red already fused</text>
+  <text x="414" y="198" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">No second inline fuse</text>
+
+  <!-- Passenger ZCASE / pigtail -->
+  <rect x="330" y="250" width="168" height="92" rx="8" fill="#181A19" stroke="#8DBBA2" stroke-width="2"/>
+  <text x="414" y="276" text-anchor="middle" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700">3  Passenger rear seat</text>
+  <text x="414" y="296" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">ZCASE + 4-wire pigtail</text>
+  <text x="414" y="314" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Main unit mounts here</text>
+  <text x="414" y="330" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Heat-shrunk bundle</text>
+
+  <!-- TRM -->
+  <rect x="530" y="118" width="200" height="92" rx="8" fill="#181A19" stroke="#C45C4A" stroke-width="2"/>
+  <text x="630" y="144" text-anchor="middle" fill="#C45C4A" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700">4  Right-rear panel</text>
+  <text x="630" y="164" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">Trailer module (TRM)</text>
+  <text x="630" y="182" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Pin 9 Blue/Orange brake</text>
+  <text x="630" y="198" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Wagon: below the window</text>
+
+  <!-- 7-pin -->
+  <rect x="530" y="250" width="200" height="92" rx="8" fill="#181A19" stroke="#A8945A" stroke-width="2"/>
+  <text x="630" y="276" text-anchor="middle" fill="#A8945A" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700">5  Rear bumper</text>
+  <text x="630" y="296" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">NA 7-pin socket</text>
+  <text x="630" y="314" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Check the brake pin</text>
+  <text x="630" y="330" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Right of the hitch</text>
+
+  <!-- Cable hint -->
+  <path d="M298 230 C 318 230, 318 164, 330 164" fill="none" stroke="#8DBBA2" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M498 296 C 518 296, 518 296, 530 296" fill="none" stroke="#A8945A" stroke-width="2"/>
+  <path d="M498 164 C 518 164, 518 164, 530 164" fill="none" stroke="#C45C4A" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <text x="440" y="430" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Original diagram. Not an OEM drawing. Confirm every location on the truck.</text>
+  <text x="440" y="448" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Quartermaster: trailer module is on the cabin back wall; rear seats come out to reach it.</text>
+</svg>

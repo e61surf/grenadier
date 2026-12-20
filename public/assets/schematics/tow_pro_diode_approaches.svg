@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-label="Two ways to restore the Tow-Pro brake trigger from trailer-module pin 9 through a blocking diode">
+  <rect width="880" height="520" fill="#181A19"/>
+  <text x="440" y="30" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="16" font-weight="700">Restore the brake trigger at the trailer module</text>
+  <text x="440" y="50" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Live signal is Blue/Orange at pin 9 · diode cathode band toward the Redarc</text>
+
+  <!-- TRM -->
+  <rect x="24" y="78" width="250" height="250" rx="8" fill="#1F2220" stroke="#3A3E3B" stroke-width="2"/>
+  <text x="149" y="104" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="13" font-weight="700">Trailer module</text>
+  <text x="149" y="122" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Right-rear panel on a wagon</text>
+  <line x1="40" y1="134" x2="258" y2="134" stroke="#262927"/>
+  <text x="44" y="162" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Pin 9  BLU/ORG</text>
+  <text x="44" y="180" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">~0 V pedal up · ~12 V pedal down</text>
+  <text x="44" y="214" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Pin 2  VIO/ORG</text>
+  <text x="44" y="232" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Two Violet/Orange wires in the loom</text>
+  <text x="44" y="266" fill="#C45C4A" font-family="Inter, sans-serif" font-size="11">Trace the wire that leaves pin 2,</text>
+  <text x="44" y="282" fill="#C45C4A" font-family="Inter, sans-serif" font-size="11">or work at the plug.</text>
+  <text x="44" y="310" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Bundle can have 3× BLU/ORG.</text>
+
+  <!-- Diode -->
+  <rect x="330" y="148" width="220" height="110" rx="8" fill="#1F2220" stroke="#C4A35A" stroke-width="2"/>
+  <text x="440" y="174" text-anchor="middle" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">EPDK-001 / NTE506</text>
+  <polygon points="400,196 400,228 432,212" fill="#C4A35A"/>
+  <line x1="436" y1="192" x2="436" y2="232" stroke="#ECEDEB" stroke-width="3"/>
+  <text x="440" y="248" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Cathode stripe → Redarc</text>
+
+  <line x1="274" y1="162" x2="330" y2="190" stroke="#8DBBA2" stroke-width="3"/>
+  <line x1="550" y1="203" x2="606" y2="203" stroke="#C45C4A" stroke-width="3"/>
+
+  <!-- Redarc -->
+  <rect x="606" y="148" width="250" height="110" rx="8" fill="#1F2220" stroke="#8DBBA2" stroke-width="2"/>
+  <text x="731" y="184" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="13" font-weight="700">Redarc Red</text>
+  <text x="731" y="206" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Brake signal trigger</text>
+  <text x="731" y="228" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Must rise with the pedal</text>
+
+  <!-- Approach A -->
+  <rect x="24" y="352" width="408" height="128" rx="8" fill="#1F2220" stroke="#8DBBA2" stroke-width="2"/>
+  <text x="44" y="378" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Approach A</text>
+  <text x="44" y="400" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">Tap Blue/Orange at pin 9.</text>
+  <text x="44" y="420" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Put the diode inline.</text>
+  <text x="44" y="440" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Run a new 18 AWG wire forward to Redarc Red.</text>
+  <text x="44" y="460" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Leave the dead under-seat Violet/Orange unused.</text>
+
+  <!-- Approach B -->
+  <rect x="448" y="352" width="408" height="128" rx="8" fill="#1F2220" stroke="#C4A35A" stroke-width="2"/>
+  <text x="468" y="378" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Approach B</text>
+  <text x="468" y="400" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">Jumper pin 9 through the diode to pin 2.</text>
+  <text x="468" y="420" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Move Violet/Orange onto the diode output,</text>
+  <text x="468" y="440" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">EPDK pin 1, so the under-seat wire carries it.</text>
+  <text x="468" y="460" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">EPDK: vehicle signal on pin 2; outputs on 1 and 3.</text>
+
+  <text x="440" y="504" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Original diagram. Without the diode, owners reported trailer-module and braking warnings.</text>
+</svg>
