@@ -61,7 +61,7 @@ export const SECTIONS: AgentSection[] = [
     htmlPath: "/towing",
     markdownPath: "/towing.md",
     title: "Towing",
-    description: "Trailer wiring without the factory tow pack, the parts list, and the ORGG 4-wire DIY kit.",
+    description: "Trailer wiring without the factory tow pack, the parts list, the ORGG 4-wire DIY kit, and the Redarc Tow-Pro install on factory-tow NA trucks.",
   },
   {
     id: "audio",

@@ -3,6 +3,7 @@ import { DIDS } from "@/lib/portal/dids";
 import { ECU_LIST } from "@/lib/portal/ecus";
 import { ORGG_DIY_SEARCH } from "@/lib/portal/orgg-diy";
 import { REAR_BUMPER_SEARCH } from "@/lib/portal/rear-bumper";
+import { TOW_PRO_SEARCH } from "@/lib/portal/tow-pro";
 import { WIRING_CATALOG, sheetSearchText, variantLabel } from "@/lib/portal/wiring";
 
 export type SearchHit = {
@@ -43,7 +44,7 @@ export function searchPortal(raw: string, limit = 12): SearchHit[] {
     }
   }
 
-  for (const item of [...ORGG_DIY_SEARCH, ...REAR_BUMPER_SEARCH]) {
+  for (const item of [...ORGG_DIY_SEARCH, ...REAR_BUMPER_SEARCH, ...TOW_PRO_SEARCH]) {
     if (matches(query, item.title, item.sub, item.keywords)) {
       results.push({ type: item.type, title: item.title, sub: item.sub, href: item.href });
     }

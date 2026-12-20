@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { REAR_BUMPER_PATH } from "@/lib/portal/rear-bumper";
+import { TOW_PRO_PATH } from "@/lib/portal/tow-pro";
 import { sheetByFilename, sheetsForEcu, variantLabel } from "@/lib/portal/wiring";
 
 type LinkItem = readonly [label: string, href: string, note: string];
@@ -19,7 +20,10 @@ const trmSheet = sheetsForEcu("TRM").find((sheet) => sheet.kind === "workshop" &
 const GROUPS: { title: string; links: LinkItem[] }[] = [
   {
     title: "Guides",
-    links: [["Rear bumper corner removal", REAR_BUMPER_PATH, "Right rear corner, step by step, with 14 forum photos"]],
+    links: [
+      ["Rear bumper corner removal", REAR_BUMPER_PATH, "Right rear corner, step by step, with 14 forum photos"],
+      ["Redarc Tow-Pro Elite install", TOW_PRO_PATH, "NA factory tow package: pigtail, dead trigger, diode, calibration"],
+    ],
   },
   {
     title: "Schematics",
@@ -44,6 +48,8 @@ const GROUPS: { title: string; links: LinkItem[] }[] = [
     title: "Install threads",
     links: [
       ["NA trailer brake controller install", "https://www.theineosforum.com/threads/na-trailer-brake-controller-install.12414979/", "Under-seat 4-wire pre-wire, TRM location, Redarc mount"],
+      ["Redarc Tow-Pro LINK", "https://www.theineosforum.com/threads/redarc-tow-pro-link.12422803/", "LINK discussion; NA fit is not plug-and-play"],
+      ["Tow-Pro LINK NA installs", "https://www.theineosforum.com/threads/brake-controller-tow-pro-link-by-red-arc-any-na-installs-out-there.12422790/", "Aptiv Deutsch-style connector, CURT 56475 splice, trailer test still open"],
       ["Same thread, page 13", "https://www.theineosforum.com/threads/na-trailer-brake-controller-install.12414979/page-13", "Diode restore at the TRM pins: BLU/ORG pin 9 and VIO/ORG pin 2"],
       ["Same thread, page 9", "https://www.theineosforum.com/threads/na-trailer-brake-controller-install.12414979/page-9", "Working Redarc with an EPDK beside the controller"],
       ["Redarc: diode or not?", "https://www.theineosforum.com/threads/redarc-diode-or-not.12422073/", "When the blocking diode is needed"],

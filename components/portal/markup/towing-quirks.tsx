@@ -1,11 +1,14 @@
+import Link from "next/link";
+import { TOW_PRO_PATH } from "@/lib/portal/tow-pro";
+
 export function TowingQuirks() {
   return (
     <section className="doc-section">
       <h2>Known issues</h2>
       <div className="detail">
-        <h3>Dead VIO/ORG wire under the seat (early MY24 NA)</h3>
+        <h3>Dead VIO/ORG wire under the seat (NA factory tow)</h3>
         <p>
-          Early MY24 NA trucks often show 0 V on the under-seat <span className="mono">VIO/ORG</span> wire, because the TRM routes brake-sense from <span className="mono">BLU/ORG</span> (pin 9). With a
+          NA factory-tow trucks often show about 0.2 V on the under-seat <span className="mono">VIO/ORG</span> wire, and it does not switch with the brake pedal, because the TRM does not pass brake-sense from <span className="mono">BLU/ORG</span> (pin 9) to pin 2. Owners still reported this on MY25 and MY26 trucks. A couple of live-wire reports are unconfirmed across the fleet. With a
           Redarc or Tekonsha controller, splice an{" "}
           <a href="https://www.redarcelectronics.com/us/encapsulated-power-diode" target="_blank" rel="noopener noreferrer">
             EPDK-001
@@ -19,7 +22,8 @@ export function TowingQuirks() {
           <a href="https://www.theineosforum.com/threads/na-trailer-brake-controller-install.12414979/" target="_blank" rel="noopener noreferrer">
             forum reports
           </a>{" "}
-          (Dec 2026), not INEOS documents.
+          (Dec 2026), not INEOS documents. The factory-tow walkthrough is the{" "}
+          <Link href={TOW_PRO_PATH}>Redarc Tow-Pro Elite install</Link>.
         </p>
       </div>
       <div className="detail">
@@ -33,7 +37,8 @@ export function TowingQuirks() {
           <a href="https://www.redarcelectronics.com/us/tow-pro-link-compatibility" target="_blank" rel="noopener noreferrer">
             compatibility list
           </a>{" "}
-          doesn&apos;t mention the Grenadier either way, so fit is unverified. It only applies to trucks with a factory 7-pin socket and a live brake output.
+          doesn&apos;t mention the Grenadier either way, so fit is unverified. It only applies to trucks with a factory 7-pin socket and a live brake output. NA factory harnesses use an Aptiv Deutsch-style connector hardwired to the 7-pin, with no USCAR socket, so the LINK currently needs a splice. See the{" "}
+          <Link href={`${TOW_PRO_PATH}#link`}>Tow-Pro LINK note</Link>.
         </p>
       </div>
       <div className="detail">

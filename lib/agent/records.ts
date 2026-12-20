@@ -36,6 +36,20 @@ import {
   REAR_BUMPER_SUMMARY,
   REAR_BUMPER_TOOLS,
 } from "@/lib/portal/rear-bumper";
+import {
+  TOW_PRO_AU,
+  TOW_PRO_CAVEATS,
+  TOW_PRO_CHMSL,
+  TOW_PRO_DIODE,
+  TOW_PRO_LINK,
+  TOW_PRO_PARTS,
+  TOW_PRO_PATH,
+  TOW_PRO_RELATED,
+  TOW_PRO_SOURCES,
+  TOW_PRO_STAGES,
+  TOW_PRO_SUMMARY,
+  TOW_PRO_WIRES,
+} from "@/lib/portal/tow-pro";
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
 import { buildUdsFrame, UDS_SERVICES } from "@/lib/portal/uds-sim";
@@ -82,6 +96,11 @@ export const CATALOGS: CatalogFile[] = [
     file: "rear-bumper.json",
     title: "Rear bumper corner removal",
     description: "Right rear corner removal steps, tools, caveats, and 14 captioned photos. Photos are third-party (forum user andremacd), hosted with credit, not covered by the MIT or CC BY 4.0 grants.",
+  },
+  {
+    file: "tow-pro.json",
+    title: "Redarc Tow-Pro Elite install",
+    description: "NA factory-tow Tow-Pro Elite steps, wire map, diode notes, AU/RoW and LINK callouts. Summarized from The INEOS Forum. Forum posts are third-party and not covered by the MIT or CC BY 4.0 grants.",
   },
   {
     file: "tools.json",
@@ -217,6 +236,25 @@ function catalogBody(file: string): unknown {
         refit: REAR_BUMPER_REFIT,
         partsNote: REAR_BUMPER_PARTS_NOTE,
         photos: REAR_BUMPER_PHOTOS,
+      };
+    case "tow-pro.json":
+      return {
+        id: "tow-pro",
+        title: "Redarc Tow-Pro Elite install",
+        html: TOW_PRO_PATH,
+        source: TOW_PRO_SOURCES,
+        license:
+          "Step text: summary by this site, CC BY 4.0. Forum posts and photos: third-party, property of their authors, not covered by the MIT or CC BY 4.0 grants. This catalog does not host forum photos.",
+        summary: TOW_PRO_SUMMARY,
+        caveats: TOW_PRO_CAVEATS,
+        parts: TOW_PRO_PARTS,
+        wires: TOW_PRO_WIRES,
+        stages: TOW_PRO_STAGES,
+        diode: TOW_PRO_DIODE,
+        chmsl: TOW_PRO_CHMSL,
+        auRow: TOW_PRO_AU,
+        link: TOW_PRO_LINK,
+        related: TOW_PRO_RELATED,
       };
     case "wiring.json":
       return {
