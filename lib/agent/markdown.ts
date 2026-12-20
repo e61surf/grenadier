@@ -24,6 +24,20 @@ import {
   REAR_BUMPER_SUMMARY,
   REAR_BUMPER_TOOLS,
 } from "@/lib/portal/rear-bumper";
+import {
+  TOW_PRO_AU,
+  TOW_PRO_CAVEATS,
+  TOW_PRO_CHMSL,
+  TOW_PRO_DIODE,
+  TOW_PRO_LINK,
+  TOW_PRO_PARTS,
+  TOW_PRO_PATH,
+  TOW_PRO_RELATED,
+  TOW_PRO_SOURCES,
+  TOW_PRO_STAGES,
+  TOW_PRO_SUMMARY,
+  TOW_PRO_WIRES,
+} from "@/lib/portal/tow-pro";
 import { REFERENCES } from "@/lib/portal/references";
 import { TOOL_MATRIX } from "@/lib/portal/tools";
 import { SECTIONS } from "@/lib/agent/paths";
@@ -202,6 +216,53 @@ function rearBumperMarkdown() {
   ].join("\n");
 }
 
+function towProMarkdown() {
+  const sources = TOW_PRO_SOURCES;
+  const wires = table(
+    ["Redarc", "Role", "Grenadier", "Note"],
+    TOW_PRO_WIRES.map((row) => [row.redarc, row.role, row.vehicle, row.note]),
+  );
+  const stages = TOW_PRO_STAGES.map((stage) =>
+    [`### ${stage.title}`, "", ...stage.steps.map((step) => `- ${step}`)].join("\n"),
+  ).join("\n\n");
+  const related = TOW_PRO_RELATED.map((item) => `- ${link(item.label, item.href)}: ${item.note}`).join("\n");
+  return [
+    "## Redarc Tow-Pro Elite install",
+    "",
+    `Guide: ${link(TOW_PRO_PATH, TOW_PRO_PATH)}. Steps summarized from ${link(sources.master.title, sources.master.url)} on ${sources.site}, started by ${sources.master.starter}, ${sources.master.started}. Related threads: ${link(sources.trigger.title, sources.trigger.url)}, ${link(sources.diode.title, sources.diode.url)}, ${link(sources.link.title, sources.link.url)}, ${link(sources.linkNa.title, sources.linkNa.url)}. Forum posts stay with their authors and are not covered by this site's MIT or CC BY 4.0 grants. This page does not host forum photos.`,
+    "",
+    TOW_PRO_SUMMARY,
+    "",
+    ...TOW_PRO_CAVEATS.map((caveat) => `- ${caveat}`),
+    "",
+    `Parts: ${TOW_PRO_PARTS.join("; ")}.`,
+    "",
+    "### Wire mapping",
+    "",
+    wires,
+    "",
+    stages,
+    "",
+    `**${TOW_PRO_DIODE.title}.** ${TOW_PRO_DIODE.text}`,
+    "",
+    TOW_PRO_CHMSL,
+    "",
+    "### AU and rest of world",
+    "",
+    TOW_PRO_AU,
+    "",
+    "### Tow-Pro LINK",
+    "",
+    TOW_PRO_LINK,
+    "",
+    "### Related pages",
+    "",
+    related,
+    "",
+    "Steps, wire map, and source links as JSON: [tow-pro.json](/data/tow-pro.json).",
+  ].join("\n");
+}
+
 function towingMarkdown() {
   const bom = table(
     ["Code", "Name", "Cost", "Note"],
@@ -275,6 +336,8 @@ function towingMarkdown() {
     "Install footage: [towing media catalog](/research/media/towing-install-media-catalog.md), [condensed picks](/research/media/towing-media-picks.md).",
     "",
     rearBumperMarkdown(),
+    "",
+    towProMarkdown(),
     "",
   ].join("\n");
 }

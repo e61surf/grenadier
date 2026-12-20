@@ -111,6 +111,8 @@ HTTP checks via `curl` (browser UA where needed). **200** = resolves; **403** = 
 | 60 | TOOLS_HW | udsoncan — Python Implementation of ISO 14229-1 Unified Diagnostic Services | https://udsoncan.readthedocs.io/en/latest/udsoncan/examples.html | inline `<a>` in tab `ecosystem` as “udsoncan Docs ↗”; inline `<a>` in tab `ecosystem` as “udsoncan + can-isotp + python-can ↗” |
 | 61 | TOOLS_HW | SavvyCAN — Cross-Platform Qt CAN Bus Reverse Engineering & ISO-TP Analyzer | https://www.savvycan.com/ | inline `<a>` in tab `ecosystem` as “SavvyCAN Analyzer ↗”; inline `<a>` in tab `ecosystem` as “SavvyCAN (collin80) ↗” |
 | 62 | TOOLS_HW | GAP Diagnostic IIDTool (Defender L663 CCF Reference Comparison) | https://www.gap-diagnostic.com/products/iidtool/ | inline `<a>` in tab `heritage` as “GAP Diagnostic IIDTool”; inline `<a>` in tab `heritage` as “GAP Diagnostic IIDTool” |
+| 91 | TOWING | Redarc Tow-Pro LINK — The INEOS Forum | https://www.theineosforum.com/threads/redarc-tow-pro-link.12422803/ | `/towing/tow-pro` LINK callout |
+| 92 | TOWING | Brake Controller - Tow Pro LINK by Red Arc - Any NA installs out there? — The INEOS Forum | https://www.theineosforum.com/threads/brake-controller-tow-pro-link-by-red-arc-any-na-installs-out-there.12422790/ | `/towing/tow-pro` LINK callout; Aptiv Deutsch-style connector and CURT 56475 splice |
 
 ## Inline / BOM URLs not in Sources registry
 
@@ -131,7 +133,7 @@ What each major source cluster is used to support on the site (claimed, not yet 
 | OBDb / Expedition HQ | #4, #7 | J1979 / extended OBD coverage; regional scanner options |
 | Open-source stack | #60, #61 | udsoncan / SavvyCAN as aftermarket toolchain foundations |
 | JLR comparison | #62 | GAP IIDTool / Defender L663 CCF contrast |
-| NA towing master | #28 + pages #38,#47,#48,#52; #32; #35; #39; #45–46; #50 | Pinouts, diode, VIO/ORG defect, 7-pin, LED load, 14.1/14.2V |
+| NA towing master | #28 + pages #38,#47,#48,#52; #32; #35; #39; #45–46; #50; #91–92 | Pinouts, diode, VIO/ORG defect, 7-pin, LED load, 14.1/14.2V, Tow-Pro LINK |
 | Product vendors | #56–59 | Redarc Tow-Pro/EPDK, Tekonsha ZCI, ORGG |
 | Forum misc diagnostics | #6, #12–17, #19, #21–22, #30 | Oil reset, EGR, OBD codes, right-to-repair, testers |
 | Parts / suppliers | #9, #10, #41 | OEM ECU market listings; AU third parties; tow brackets |

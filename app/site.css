@@ -314,7 +314,7 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
 /* Document layout */
 .page-shell { flex: 1; width: 100%; min-width: 0; padding-top: 3.5rem; padding-bottom: 2rem; }
 .tab-panel > * { min-width: 0; max-width: 100%; }
-.tab-panel, [id^="audio-"], [id^="tow-"], #atAGlance, #busTopologyPanel, #ecuTablePanel,
+.tab-panel, .doc-section[id], [id^="audio-"], [id^="tow-"], #atAGlance, #busTopologyPanel, #ecuTablePanel,
 #wiringDiagramsPanel, #sources, #bom, #orgg-diy, #orgg-diy-cost {
   scroll-margin-top: var(--header-offset);
 }

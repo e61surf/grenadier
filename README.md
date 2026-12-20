@@ -23,6 +23,7 @@ Production: [grenadier-ten.vercel.app](https://grenadier-ten.vercel.app) · Trun
 | Tools | `/tools` | `components/portal/markup/tools-section.tsx` |
 | Towing | `/towing` | `components/portal/tow-lab.tsx`, `orgg-diy-panel.tsx`, `bom-builder.tsx`, `markup/tow-schematic.tsx`, `markup/towing-*.tsx`, `lib/portal/bom.ts`, `lib/portal/orgg-diy.ts` |
 | Rear bumper guide | `/towing/rear-bumper` | `components/portal/markup/rear-bumper-guide.tsx`, steps and captions in `lib/portal/rear-bumper.ts`, photos in `public/photos/rear-bumper-removal/` |
+| Redarc Tow-Pro guide | `/towing/tow-pro` | `components/portal/markup/tow-pro-guide.tsx`, steps and wire map in `lib/portal/tow-pro.ts`. Forum posts are cited, not hosted |
 | Audio | `/audio` | `components/portal/markup/audio-section.tsx` |
 | Sources | `/references` | `components/portal/references-browser.tsx`, `lib/portal/references.ts` |
 | ECU / bus / DID data | search and architecture tools | `lib/portal/ecus.ts`, `buses.ts`, `uds-sim.ts`, `search.ts` |
@@ -44,6 +45,7 @@ Home: [http://localhost:3000/](http://localhost:3000/). Vercel preview builds ar
 | Path | Notes |
 |------|--------|
 | `/`, `/architecture` | Architecture, including the hero |
+| `/towing/rear-bumper`, `/towing/tow-pro` | Towing guides. Linked from `/towing` |
 | `/wiring`, `/wiring/<slug>` | Community wiring schematics and workshop sheets. Each sheet has a stable URL |
 | `/heritage`, `/uds`, `/tools`, `/towing`, `/audio`, `/references` | Section pages. The nav highlights the active section |
 | `/?tab=<name>`, `/index.html?tab=<name>` | Redirect to the matching section. `section` is kept for audio deep links |

@@ -532,5 +532,17 @@ export const REFERENCES = [
     "cat": "TOOLS_HW",
     "title": "Credits: community wiring sheets vendored from koshari-dev/grenwiring-svg at 1680b0a (koshari-dev / holto). Not covered by this site's MIT or CC BY 4.0 grants.",
     "url": "https://github.com/koshari-dev/grenwiring-svg/tree/1680b0a66f41f73d88032fdedd68559dd31e5e5b"
+  },
+  {
+    "id": 91,
+    "cat": "TOWING",
+    "title": "Redarc Tow-Pro LINK — The INEOS Forum",
+    "url": "https://www.theineosforum.com/threads/redarc-tow-pro-link.12422803/"
+  },
+  {
+    "id": 92,
+    "cat": "TOWING",
+    "title": "Brake Controller - Tow Pro LINK by Red Arc - Any NA installs out there? — The INEOS Forum",
+    "url": "https://www.theineosforum.com/threads/brake-controller-tow-pro-link-by-red-arc-any-na-installs-out-there.12422790/"
   }
 ] as const;

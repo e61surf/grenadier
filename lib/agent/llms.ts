@@ -122,6 +122,11 @@ const SOURCE_NOTES: ResearchLink[] = [
     title: "NA trailer brake thread",
     note: "Forum master thread for the brake-controller install.",
   },
+  {
+    href: "/research/sources/ineos-forum-tow-pro-link.md",
+    title: "Tow-Pro LINK threads",
+    note: "Forum notes on the Tow-Pro LINK and why it is not plug-and-play on NA Grenadiers.",
+  },
 ];
 
 function list(items: ResearchLink[]) {
@@ -143,7 +148,7 @@ export function renderLlmsTxt(): string {
     "",
     "The site root `/` is the architecture section. Its markdown alternate is [/index.md](/index.md), the same note as [/architecture.md](/architecture.md). Send `Accept: text/markdown` to a section URL to receive that note without adding `.md`.",
     "",
-    "Search the catalogs with [/data/search?q=](/data/search?q=). Replace the empty query. One request returns every ECU, DID, tow-part, ORGG, and wiring-sheet hit, unlike the on-page box which shows 12.",
+    "Search the catalogs with [/data/search?q=](/data/search?q=). Replace the empty query. One request returns every ECU, DID, tow-part, ORGG, guide, and wiring-sheet hit, unlike the on-page box which shows 12.",
     "",
     "## Sections",
     "",
