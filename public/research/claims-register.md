@@ -756,6 +756,7 @@
 - **Cited support (on-page):** REF #4
 - **Status:** `incorrect`
 - **Wave 3 note:** Pelican Grenadier page shows “Tester needed” for all model years (checked 2026-10-16) — not a verified PID catalog.
+- **2026-12-20 note:** The former Pelican Grenadier PID page now redirects to `https://github.com/orgs/OBDb/repositories?q=ineos`. OBDb currently has no Grenadier parameter repository.
 
 ### C-087 — tools · `ecosystem`
 

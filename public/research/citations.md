@@ -14,7 +14,7 @@ HTTP checks via `curl` (browser UA where needed). **200** = resolves; **403** = 
 |---:|---|---|
 | 1 Red Noland Part 4 | **200** (browser UA; bare curl 403) | Resolves. Content is B58/ZF/Tremec powertrain — **does not support** Magna Steyr+Bosch electronics claim used inline. |
 | 2–3, 6, 8, 10, 12–17, 20–22, 25–28, 30–32, 34–41, 44–52 | **200** | theineosforum.com threads OK |
-| 4 Pelican | **200** | Page shows **“Tester needed”** — wrong support mapping for “verified PIDs” |
+| 4 Pelican | **200** (2026-10-16); **302** as of 2026-12-20 | Wave 3: page showed **“Tester needed”**. The Pelican URL now redirects to `https://github.com/orgs/OBDb/repositories?q=ineos`. OBDb currently has no Grenadier parameter repository. |
 | 5 FuseBoxInfo 2023 | **403** Cloudflare challenge | Likely alive for browsers; agent cannot scrape. Prefer also cite 2025 map URL. |
 | 7 Expedition HQ UCR9000 | **200** | OK |
 | 9 eBay.at Parts Box | not rechecked this pass | Regional store URL — recheck before publish if used prominently |
@@ -52,7 +52,7 @@ HTTP checks via `curl` (browser UA where needed). **200** = resolves; **403** = 
 | 1 | CAN_UDS | Part 4 – A Deep Dive into the INEOS Grenadier's Powertrain — Red Noland INEOS Grenadier | https://www.rednolandineosgrenadier.com/blog/2025/september/5/building-the-grenadier-ndash-part-4-ndash-a-deep-dive-into-the-ineos-grenadier-rsquo-s-powertrain.htm | inline `<a>` in tab `overview` as “Magna Steyr and Robert Bosch GmbH”; inline `<a>` in tab `heritage` as “Red Noland Powertrain Deep Dive ↗” |
 | 2 | CAN_UDS | Looking for REAL OBD2 / CAN Bus Experts — The INEOS Forum | https://www.theineosforum.com/threads/looking-for-real-obd2-can-bus-experts.12421509/ | inline `<a>` in tab `ecosystem` as “CAN Bus Experts Thread ↗” |
 | 3 | CAN_UDS | AVD Vehicle Health Scans - Post yours! — The INEOS Forum | https://www.theineosforum.com/threads/avd-vehicle-health-scans-post-yours.12422390/ | inline `<a>` in tab `ecosystem` as “AVD Health Scans Thread ↗” |
-| 4 | CAN_UDS | OBD-II PID Support for INEOS Grenadier — Pelican (Clutch Engineering) | https://pelican.clutch.engineering/cars/ineos/grenadier/ | inline `<a>` in tab `ecosystem` as “Pelican (Clutch Engineering)”; inline `<a>` in tab `ecosystem` as “Pelican Grenadier PIDs ↗” |
+| 4 | CAN_UDS | INEOS OBD-II repositories — OBDb (GitHub) | https://github.com/orgs/OBDb/repositories?q=ineos | inline `<a>` in tab `ecosystem` as “OBDb GitHub search for INEOS”. The former Pelican Grenadier PID page redirects here. |
 | 5 | TOOLS_HW | INEOS Grenadier 2023 Fuse Box Diagram & Assignments — FuseBoxInfo | https://fuseboxinfo.com/index.php/cars/113-ineos/5460-ineos-grenadier-2023-fuses | inline `<a>` in tab `overview` as “2023 Fuse Box Map ↗”; Towing BOM item 6: 12 AWG & 16 AWG Automotive GPT/TXL Wire + 15A Inline Fuse (15–20 ft) |
 | 6 | CAN_UDS | Service Reset Procedure / Oil Change (Dealer Scan Tools) — The INEOS Forum | https://www.theineosforum.com/threads/service-reset-procedure-oil-change-currently-only-possible-with-dealer-level-scan-tools.12415359/page-7 | — |
 | 7 | TOOLS_HW | UCR9000 OBD2 Diagnostic Scanner for INEOS Grenadier & Quartermaster — Expedition HQ | https://expeditionhq.com.au/product/ucr9000-obd2-diagnostic-scanner-ineos-grenadier-quartermaster/ | inline `<a>` in tab `ecosystem` as “Expedition HQ UCR9000” |
@@ -128,7 +128,7 @@ What each major source cluster is used to support on the site (claimed, not yet 
 | koshari wiring | #53, #54, #31 | ETGW/AFB/towing SVG schematics, fuse callouts, interactive viewer |
 | FuseBoxInfo 2023 | #5 | Fuse IDs FI16/FI19/FI37/FU05 and power feeds |
 | ETAS / Grade-X | #23, #24, #29 | OEM dealership toolchain, cloud seed-key, Optimotive ODX |
-| Pelican / Expedition HQ | #4, #7 | J1979 PIDs; regional scanner options |
+| OBDb / Expedition HQ | #4, #7 | J1979 / extended OBD coverage; regional scanner options |
 | Open-source stack | #60, #61 | udsoncan / SavvyCAN as aftermarket toolchain foundations |
 | JLR comparison | #62 | GAP IIDTool / Defender L663 CCF contrast |
 | NA towing master | #28 + pages #38,#47,#48,#52; #32; #35; #39; #45–46; #50 | Pinouts, diode, VIO/ORG defect, 7-pin, LED load, 14.1/14.2V |

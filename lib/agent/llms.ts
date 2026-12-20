@@ -99,8 +99,8 @@ const SOURCE_NOTES: ResearchLink[] = [
   },
   {
     href: "/research/sources/pelican-grenadier-pids.md",
-    title: "Pelican PIDs",
-    note: "OBD-II PID page. Tester-needed status matters.",
+    title: "OBDb INEOS PIDs",
+    note: "Former Pelican Grenadier PID page now redirects to the OBDb GitHub search. No Grenadier parameter repository yet.",
   },
   {
     href: "/research/sources/red-noland-powertrain-part4.md",
