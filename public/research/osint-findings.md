@@ -36,7 +36,7 @@ Confidence key: **high** = primary doc / multi-source agreement · **med** = cre
 | Sole “Bosch ETGW” / jointly Magna Steyr & Robert Bosch for gateway | Haberl Supplier Bulletin 2021 + Haberl press: **entry system + engine↔network gateway**. Magna Steyr = series engineering. Forum also says “ETGW developed by Bosch.” → unresolved multi-supplier attribution | C-005, C-010, C-013, C-023, C-056 |
 | “Post-2024 CAN bus fully encrypted” (DVA Mechanics) | Conflicts with Desert Rose / AVD / Grade-X UDS workflows. Likely conflates gateway filtering / SecOC with blanket encryption | (not a portal claim; reject if proposed) |
 | NHTSA **26V104000** ↔ Grenadier TRM | **Ford** ITRM recall (F-150, Super Duty, etc.) — **not** INEOS | C-035, C-101 |
-| Pelican “verified SAE J1979 PIDs” | Pelican page shows **“Tester needed”** for all model years | C-086 |
+| Pelican “verified SAE J1979 PIDs” | Pelican page showed **“Tester needed”** (2026-10-16). As of 2026-12-20 the URL redirects to OBDb GitHub search `https://github.com/orgs/OBDb/repositories?q=ineos`, which has no Grenadier repository | C-086 |
 
 ---
 
@@ -118,7 +118,7 @@ Prefer factory aux / DTP / AFB paths over CAN taps. Dual-battery Redarc BCDC dia
 | Desert Rose | Offline iOS multi-ECU read/clear — https://desertrose.app/ | **high** existence |
 | Agile AVD | Windows; coding/TPMS/service; **$449.99** — https://agileoffroad.com/ | **high** marketing |
 | GlobeGuard BASIC INEOS | Hardware + app; service reset per 2026 reviews — https://globeguard.ch | **high** |
-| Pelican | Page **“Tester needed”** — not verified PID catalog | **low** for portal “verified” claim |
+| Pelican / OBDb | Former Pelican page was **“Tester needed”**; URL now redirects to OBDb GitHub INEOS search with no Grenadier repository | **low** for portal “verified” claim |
 | Autel | No official Grenadier support (2025 staff) | **high** for unsupported |
 | Open stacks | SocketCAN, udsoncan, can-isotp, SavvyCAN — no public Grenadier DBC | **high** as tools |
 

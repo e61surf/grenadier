@@ -61,12 +61,17 @@ jobs:
 
       - name: Save state to the kb-watch-state branch
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Identity must be set in the temp repo. `git config` in the checkout
+          # does not apply after `cd` into a freshly initialized directory, and
+          # GitHub-hosted runners have no global user.name/email.
           dir=$(mktemp -d)
           cp kb/state.json "$dir/state.json"
           cd "$dir"
           git init -q -b kb-watch-state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state.json
           git commit -qm "KB watch state $(date -u +%F)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kb-watch-state
+          # Force-push a single-commit orphan so the first run can create the
+          # branch and later runs can replace it without a shared history.
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/kb-watch-state

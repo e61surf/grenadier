@@ -180,10 +180,10 @@
     },
     {
       "id": "pelican-status",
-      "label": "Pelican PID coverage",
-      "url": "https://pelican.clutch.engineering/cars/ineos/grenadier/",
-      "pattern": "(Tester needed|\\d+\\s+(?:signals|parameters|PIDs))",
-      "affects": "lib/portal/tools.ts"
+      "label": "OBDb INEOS / Grenadier coverage",
+      "url": "https://github.com/orgs/OBDb/repositories?q=ineos",
+      "pattern": "(Grenadier|Tester needed|\\d+\\s+(?:signals|parameters|PIDs))",
+      "affects": "components/portal/markup/tools-section.tsx"
     },
     {
       "id": "globeguard-tpms",

@@ -20,8 +20,8 @@ export const REFERENCES = [
   {
     "id": 4,
     "cat": "CAN_UDS",
-    "title": "OBD-II PID Support for INEOS Grenadier — Pelican (Clutch Engineering)",
-    "url": "https://pelican.clutch.engineering/cars/ineos/grenadier/"
+    "title": "INEOS OBD-II repositories — OBDb (GitHub)",
+    "url": "https://github.com/orgs/OBDb/repositories?q=ineos"
   },
   {
     "id": 5,

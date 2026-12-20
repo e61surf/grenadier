@@ -21,7 +21,7 @@ A local run keeps its own state in `kb/state.json`, which git ignores. CI keeps 
 | Feeds | YouTube channels and shop feeds in `kb/watch.json` | New videos and products. |
 | GitHub | Upstream repos in `kb/watch.json` (the community wiring repo) | New commits. When `koshari-dev/grenwiring-svg` is ahead of the pin in `public/diagrams/wiring/UPSTREAM.json`, the issue says a re-sync is available and names `node scripts/kb/sync-wiring.mjs <sha>`. |
 | Recalls | NHTSA recalls and owner complaints, Transport Canada recalls | New campaign or complaint numbers. New NHTSA model strings are picked up automatically. |
-| Pages | Regex watches in `kb/watch.json` (AVD changelog versions, Pelican coverage, GlobeGuard TPMS, Desert Rose beta, Redarc fit list, wiring sheet count) | A watched value appeared or disappeared. |
+| Pages | Regex watches in `kb/watch.json` (AVD changelog versions, OBDb INEOS/Grenadier coverage, GlobeGuard TPMS, Desert Rose beta, Redarc fit list, wiring sheet count) | A watched value appeared or disappeared. |
 | Stale notes | `**Accessed:**` dates in `public/research/sources/*.md` | Notes older than `staleAfterDays` (120). |
 
 The links and prices come from the site's own data files, so a new citation or BOM line is watched as soon as it is merged. Only add a source to `kb/watch.json` if the site doesn't already cite it.

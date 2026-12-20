@@ -97,8 +97,9 @@ export function ToolsSection() {
         </div>
         <ul className="list">
           <li>
-            <a href="https://pelican.clutch.engineering/cars/ineos/grenadier/" {...ext}>Pelican (Clutch Engineering)</a> lists the Grenadier as an OBD-II
-            candidate, but its PID coverage is still marked &quot;Tester needed&quot;, so it isn&apos;t a verified catalog yet.
+            The former Pelican Grenadier PID page now redirects to the{" "}
+            <a href="https://github.com/orgs/OBDb/repositories?q=ineos" {...ext}>OBDb GitHub search for INEOS</a>.
+            That catalog currently has no Grenadier-specific parameter repository, so extended OBD-II PIDs remain unverified.
           </li>
           <li>
             <a href="https://globeguard.ch" {...ext}>GlobeGuard BASIC – INEOS</a> and the{" "}
