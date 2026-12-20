@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-label="Under-seat factory four-wire pigtail mapped to the Redarc Tow-Pro Elite harness, with FI13, dead Violet/Orange, and the diode-protected trigger">
+  <rect width="880" height="500" fill="#181A19"/>
+  <text x="440" y="30" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="16" font-weight="700">Factory pigtail to Tow-Pro Elite</text>
+  <text x="440" y="50" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Under the rear passenger seat · identify by color and by a meter</text>
+
+  <!-- FI13 -->
+  <rect x="24" y="72" width="200" height="88" rx="8" fill="#1F2220" stroke="#C4A35A" stroke-width="2"/>
+  <text x="124" y="98" text-anchor="middle" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">FI13</text>
+  <text x="124" y="118" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">Driver-side rear seat</text>
+  <text x="124" y="138" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Fuses Yellow/Red +12 V</text>
+
+  <!-- Factory pigtail -->
+  <rect x="24" y="180" width="250" height="248" rx="8" fill="#1F2220" stroke="#3A3E3B" stroke-width="2"/>
+  <text x="149" y="206" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="13" font-weight="700">Factory 4-wire pigtail</text>
+  <text x="149" y="224" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Passenger side, near ZCASE</text>
+  <line x1="40" y1="236" x2="258" y2="236" stroke="#262927"/>
+
+  <rect x="44" y="250" width="12" height="12" rx="2" fill="#C4A35A"/>
+  <text x="64" y="261" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">YEL/RED</text>
+  <text x="150" y="261" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">+12 V constant</text>
+
+  <rect x="44" y="286" width="12" height="12" rx="2" fill="#8D928E"/>
+  <text x="64" y="297" fill="#ECEDEB" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">BLK</text>
+  <text x="150" y="297" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Ground</text>
+
+  <rect x="44" y="322" width="12" height="12" rx="2" fill="#8DBBA2"/>
+  <text x="64" y="333" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">GRY 12 AWG</text>
+  <text x="168" y="333" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Brake out</text>
+
+  <rect x="44" y="358" width="12" height="12" rx="2" fill="#C45C4A"/>
+  <text x="64" y="369" fill="#C45C4A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">VIO/ORG</text>
+  <text x="150" y="369" fill="#C45C4A" font-family="Inter, sans-serif" font-size="12">Dead trigger</text>
+
+  <text x="44" y="400" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Four wires = brake controller.</text>
+  <text x="44" y="416" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Three wires = compressor, not this job.</text>
+
+  <!-- Redarc -->
+  <rect x="606" y="180" width="250" height="248" rx="8" fill="#1F2220" stroke="#8DBBA2" stroke-width="2"/>
+  <text x="731" y="206" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="13" font-weight="700">Redarc Tow-Pro Elite</text>
+  <text x="731" y="224" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Main unit under the same seat</text>
+  <line x1="622" y1="236" x2="840" y2="236" stroke="#262927"/>
+
+  <text x="626" y="261" fill="#ECEDEB" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">BLK</text>
+  <text x="690" y="261" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">12 V constant</text>
+
+  <text x="626" y="297" fill="#ECEDEB" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">WHT</text>
+  <text x="690" y="297" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Ground</text>
+
+  <text x="626" y="333" fill="#ECEDEB" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">BLU</text>
+  <text x="690" y="333" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Trailer brake output</text>
+
+  <text x="626" y="369" fill="#C45C4A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">RED</text>
+  <text x="690" y="369" fill="#C45C4A" font-family="Inter, sans-serif" font-size="12">Brake trigger</text>
+
+  <text x="626" y="400" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">Leave Red off Violet/Orange</text>
+  <text x="626" y="416" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">until that wire is measured.</text>
+
+  <!-- Joins -->
+  <line x1="274" y1="256" x2="606" y2="256" stroke="#C4A35A" stroke-width="3"/>
+  <text x="440" y="248" text-anchor="middle" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="11">YEL/RED → BLK</text>
+
+  <line x1="274" y1="292" x2="606" y2="292" stroke="#8D928E" stroke-width="3"/>
+  <text x="440" y="284" text-anchor="middle" fill="#B0B4B1" font-family="IBM Plex Mono, monospace" font-size="11">BLK → WHT</text>
+
+  <line x1="274" y1="328" x2="606" y2="328" stroke="#8DBBA2" stroke-width="3"/>
+  <text x="440" y="320" text-anchor="middle" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="11">GRY → BLU</text>
+
+  <line x1="274" y1="364" x2="400" y2="364" stroke="#C45C4A" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="430" y="368" fill="#C45C4A" font-family="Inter, sans-serif" font-size="11">do not join yet</text>
+
+  <!-- Diode trigger -->
+  <rect x="250" y="68" width="380" height="100" rx="8" fill="#1F2220" stroke="#C45C4A" stroke-width="2"/>
+  <text x="440" y="92" text-anchor="middle" fill="#C45C4A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Diode-protected trigger</text>
+  <text x="440" y="112" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">TRM pin 9 Blue/Orange → diode → Redarc Red</text>
+  <text x="440" y="132" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Cathode band toward the Redarc.</text>
+  <text x="440" y="150" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="11">Leave Violet/Orange unused until it switches.</text>
+
+  <path d="M630 116 C 700 116, 731 150, 731 180" fill="none" stroke="#C45C4A" stroke-width="2.5"/>
+  <path d="M124 160 L 124 180" fill="none" stroke="#C4A35A" stroke-width="2.5"/>
+
+  <text x="440" y="456" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Original diagram. Factory-tow NA reports did not add a second fuse on Yellow/Red.</text>
+  <text x="440" y="476" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">One 2025 Quartermaster owner found the trailer-module brake-sense wire as White/Orange.</text>
+</svg>

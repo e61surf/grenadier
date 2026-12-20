@@ -965,5 +965,5 @@
 - **Location:** assets/schematics
 - **Claim:** Site embeds TRM/Redarc diode wiring SVG (also assets/schematics/trm_redarc_diode_wiring.svg)
 - **Current wording:** Right-Rear TRM Connector & Under-Seat Redarc TBC Schematic
-- **Cited support (on-page):** Original e61 Labs diagram synthesizing forum pinouts
+- **Cited support (on-page):** Original e61 Labs diagram synthesizing forum pinouts. Inlined on `/towing/tow-pro` with the factory-tow diode restore.
 - **Status:** `confirmed`

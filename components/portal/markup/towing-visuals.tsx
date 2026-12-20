@@ -22,7 +22,7 @@ const GROUPS: { title: string; links: LinkItem[] }[] = [
     title: "Guides",
     links: [
       ["Rear bumper corner removal", REAR_BUMPER_PATH, "Right rear corner, step by step, with 14 forum photos"],
-      ["Redarc Tow-Pro Elite install", TOW_PRO_PATH, "NA factory tow package: pigtail, dead trigger, diode, calibration"],
+      ["Redarc Tow-Pro Elite install", TOW_PRO_PATH, "NA factory tow package: pigtail, dead trigger, diode, calibration, with diagrams"],
     ],
   },
   {

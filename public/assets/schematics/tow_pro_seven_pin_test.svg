@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="NA 7-pin trailer socket test: 20 watt bulb between ground pin 1 and electric brake pin 2">
+  <rect width="880" height="360" fill="#181A19"/>
+  <text x="440" y="30" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="16" font-weight="700">Brake-output test at the NA 7-pin</text>
+  <text x="440" y="50" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Right of the hitch · look at the socket before chasing cabin wiring</text>
+
+  <!-- Socket -->
+  <rect x="40" y="78" width="360" height="240" rx="8" fill="#1F2220" stroke="#A8945A" stroke-width="2"/>
+  <text x="220" y="106" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="13" font-weight="700">Rear bumper 7-pin</text>
+  <line x1="60" y1="118" x2="380" y2="118" stroke="#262927"/>
+  <text x="64" y="146" fill="#8D928E" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Pin 1</text>
+  <text x="130" y="146" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Chassis ground</text>
+  <text x="64" y="174" fill="#8DBBA2" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">Pin 2</text>
+  <text x="130" y="174" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="12">12 AWG electric brake</text>
+  <text x="64" y="202" fill="#8D928E" font-family="IBM Plex Mono, monospace" font-size="12">Pin 3</text>
+  <text x="130" y="202" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Tail / running lights</text>
+  <text x="64" y="230" fill="#8D928E" font-family="IBM Plex Mono, monospace" font-size="12">Pin 4</text>
+  <text x="130" y="230" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">+12 V aux charge</text>
+  <text x="64" y="258" fill="#8D928E" font-family="IBM Plex Mono, monospace" font-size="12">Pins 5–7</text>
+  <text x="130" y="258" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Turns, stop, reverse</text>
+  <text x="64" y="292" fill="#C45C4A" font-family="Inter, sans-serif" font-size="11">Confirm the brake pin is present.</text>
+
+  <!-- Bulb test -->
+  <rect x="440" y="78" width="400" height="240" rx="8" fill="#1F2220" stroke="#8DBBA2" stroke-width="2"/>
+  <text x="640" y="106" text-anchor="middle" fill="#ECEDEB" font-family="Inter, sans-serif" font-size="13" font-weight="700">Load test</text>
+  <line x1="460" y1="118" x2="820" y2="118" stroke="#262927"/>
+  <circle cx="640" cy="188" r="36" fill="none" stroke="#C4A35A" stroke-width="3"/>
+  <path d="M624 188 Q640 160 656 188 Q640 216 624 188" fill="none" stroke="#C4A35A" stroke-width="2"/>
+  <text x="640" y="246" text-anchor="middle" fill="#C4A35A" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700">~20 W incandescent</text>
+  <text x="640" y="270" text-anchor="middle" fill="#B0B4B1" font-family="Inter, sans-serif" font-size="12">Between pin 1 ground and pin 2 brake</text>
+  <text x="640" y="292" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="11">A meter or LED is a poor stand-in for that load.</text>
+
+  <text x="440" y="344" text-anchor="middle" fill="#8D928E" font-family="Inter, sans-serif" font-size="12">Original diagram. The controller wants a trailer connected before manual test mode.</text>
+</svg>

@@ -478,9 +478,13 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
 /* Diagrams */
 .figure, .diagram-frame { padding: 1rem; border-radius: var(--radius-panel); background: var(--bg-panel); }
 .diagram-frame { position: relative; width: 100%; max-width: 100%; overflow: hidden; }
+.diagram-frame:has(.diagram-zoom-btn) { padding-bottom: 3.4rem; }
 .diagram-frame-canvas { width: 100%; max-width: 100%; }
 .diagram-frame-canvas[data-tap="true"] { cursor: zoom-in; }
-.diagram-frame-svg .diagram-frame-canvas svg { display: block; width: 100%; height: auto; max-width: 100%; min-width: 0; }
+.diagram-frame-svg .diagram-frame-canvas svg,
+.diagram-frame-svg .diagram-frame-canvas .inline-svg svg { display: block; width: 100%; height: auto; max-width: 100%; min-width: 0; }
+.diagram-frame-canvas .inline-svg,
+.diagram-lightbox-scale .inline-svg { width: 100%; }
 .diagram-frame-text .audio-arch { overflow: hidden; width: max-content; max-width: none; }
 .diagram-zoom-btn {
   position: absolute;
@@ -520,7 +524,8 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
   touch-action: pan-x pan-y pinch-zoom;
 }
 .diagram-lightbox-scale { min-width: min(100%, 880px); }
-.diagram-lightbox svg { display: block; width: 100%; max-width: none; height: auto; }
+.diagram-lightbox svg,
+.diagram-lightbox .inline-svg svg { display: block; width: 100%; max-width: none; height: auto; }
 .diagram-lightbox .audio-arch {
   font-size: calc(0.85rem * var(--diagram-zoom, 1));
   width: max-content;
@@ -711,6 +716,26 @@ nav.primary-nav::-webkit-scrollbar { display: none; }
 .photo-frame img { display: block; width: 100%; height: auto; }
 .photo figcaption { color: var(--text-secondary); font-size: 0.875rem; line-height: 1.45; }
 .photo-num { margin-right: 0.3rem; color: var(--text-muted); font-family: var(--font-plex-mono), monospace; font-size: 0.8125rem; }
+.guide-figure-grid { grid-template-columns: 1fr; }
+.guide-figure .diagram-frame { padding: 0.75rem; }
+.guide-figure .diagram-frame:has(.diagram-zoom-btn) { padding-bottom: 3.4rem; }
+.figure-credit { display: block; margin-top: 0.2rem; color: var(--text-muted); font-size: 0.8125rem; }
+.sheet-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 24rem;
+  background: #fff;
+  border: 1px solid var(--border-subtle);
+}
+.sheet-preview img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 24rem;
+  object-fit: contain;
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

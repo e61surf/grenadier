@@ -94,16 +94,104 @@ export const TOW_PRO_WIRES: TowProWire[] = [
   },
 ];
 
+export const TOW_PRO_SCHEMATIC_DIR = "/assets/schematics";
+
+export type TowProFigure = {
+  n: number;
+  src: string;
+  alt: string;
+  caption: string;
+  kind: "original" | "community";
+  href?: string;
+  credit: string;
+  width?: number;
+  height?: number;
+};
+
+export const TOW_PRO_FIGURES: TowProFigure[] = [
+  {
+    n: 1,
+    src: `${TOW_PRO_SCHEMATIC_DIR}/tow_pro_zone_overview.svg`,
+    alt: "Top-down cabin zones for a Tow-Pro Elite install: dash remote head, driver-side FI13, rear passenger seat and ZCASE, right-rear trailer module, and 7-pin socket.",
+    caption: "Where the work sits: dash remote head, FI13, the passenger-seat pigtail, the trailer module, and the 7-pin.",
+    kind: "original",
+    credit: "Original diagram by this site, CC BY 4.0.",
+  },
+  {
+    n: 2,
+    src: `${TOW_PRO_SCHEMATIC_DIR}/tow_pro_pigtail_map.svg`,
+    alt: "Factory four-wire pigtail mapped to the Redarc Tow-Pro Elite: Yellow/Red to Black, Black to White, Grey 12 AWG to Blue, dead Violet/Orange left off, FI13, and the diode-protected trigger into Redarc Red.",
+    caption: "Under-seat map. Join Yellow/Red, Black, and Grey. Leave Violet/Orange off until it switches. Feed Redarc Red from the diode.",
+    kind: "original",
+    credit: "Original diagram by this site, CC BY 4.0.",
+  },
+  {
+    n: 3,
+    src: `${TOW_PRO_SCHEMATIC_DIR}/trm_redarc_diode_wiring.svg`,
+    alt: "Original TRM and Redarc diode schematic: right-rear harness, Blue/Orange pin 9 brake tap, blocking diode with cathode toward the Redarc, under-seat pigtail colors, and NA 7-pin pinout.",
+    caption:
+      "Pin 9 Blue/Orange through a blocking diode, cathode toward the Redarc. The center box on this drawing is a Path B Tekonsha isolator, not the factory trailer module. On a factory-tow truck the live signal is still pin 9.",
+    kind: "original",
+    credit: "Original diagram by this site, CC BY 4.0.",
+  },
+  {
+    n: 4,
+    src: `${TOW_PRO_SCHEMATIC_DIR}/tow_pro_diode_approaches.svg`,
+    alt: "Two trailer-module restore methods: Approach A runs a new 18 AWG lead from pin 9 through the diode to Redarc Red; Approach B jumpers pin 9 through the diode to pin 2 so Violet/Orange carries the signal.",
+    caption: "Approach A runs a new trigger lead. Approach B puts the diode between pin 9 and pin 2 so the under-seat Violet/Orange wire can carry the signal.",
+    kind: "original",
+    credit: "Original diagram by this site, CC BY 4.0.",
+  },
+  {
+    n: 5,
+    src: `${TOW_PRO_SCHEMATIC_DIR}/tow_pro_seven_pin_test.svg`,
+    alt: "NA 7-pin trailer socket with a 20 watt incandescent bulb between chassis ground pin 1 and electric-brake pin 2.",
+    caption: "Check the brake pin, then load-test pin 2 against ground with about a 20 W bulb.",
+    kind: "original",
+    credit: "Original diagram by this site, CC BY 4.0.",
+  },
+  {
+    n: 6,
+    src: "/diagrams/wiring/schematics/TRM.svg",
+    href: "/wiring/trm",
+    alt: "Community trailer-module schematic showing the TRM connector and loom.",
+    caption: "Preview of the community TRM drawing. Open the wiring viewer for the full sheet.",
+    kind: "community",
+    credit: "koshari-dev/grenwiring-svg. Third-party, not covered by this site's MIT or CC BY 4.0 grants.",
+    width: 1122,
+    height: 1587,
+  },
+  {
+    n: 7,
+    src: "/diagrams/wiring/schematics/Grenadier_Interior_Electrical_Centre.svg",
+    href: "/wiring/grenadier-interior-electrical-centre",
+    alt: "Community interior electrical centre drawing covering the under-rear-seat fuse area.",
+    caption: "Preview of the community under-seat fuse drawing, including the brake-provision geography around FI13. Open the wiring viewer for the full sheet.",
+    kind: "community",
+    credit: "koshari-dev/grenwiring-svg. Third-party, not covered by this site's MIT or CC BY 4.0 grants.",
+    width: 1564,
+    height: 1000,
+  },
+];
+
+export function towProFigure(n: number): TowProFigure {
+  const found = TOW_PRO_FIGURES.find((item) => item.n === n);
+  if (!found) throw new Error(`Missing Tow-Pro figure ${n}`);
+  return found;
+}
+
 export type TowProStage = {
   id: string;
   title: string;
   steps: string[];
+  figures: number[];
 };
 
 export const TOW_PRO_STAGES: TowProStage[] = [
   {
     id: "pigtail",
     title: "1. Find the factory pigtail",
+    figures: [7],
     steps: [
       "Remove the plastic covers under the rear seat. The four brake-controller wires are bundled and heat-shrunk on the passenger side, near the ZCASE fuse panel.",
       "Count the wires. Four wires are the brake-controller pigtail. A three-wire bundle in that area is compressor wiring, not the brake controller.",
@@ -114,6 +202,7 @@ export const TOW_PRO_STAGES: TowProStage[] = [
   {
     id: "map",
     title: "2. Map the four wires",
+    figures: [],
     steps: [
       "Join Redarc Black to Yellow/Red, White to Black, and Blue to Grey.",
       "Leave Redarc Red off the Violet/Orange wire until you have measured that wire with the brake pedal pressed.",
@@ -123,6 +212,7 @@ export const TOW_PRO_STAGES: TowProStage[] = [
   {
     id: "trigger",
     title: "3. Restore the brake trigger",
+    figures: [3, 4, 6],
     steps: [
       "On a wagon, the trailer module is behind the right-rear trim panel below the window. On a Quartermaster it is on the cabin back wall. The rear seats have to come out to reach it there.",
       "The live brake signal is the Blue/Orange wire at trailer-module pin 9. Probe it. It should be near 0 V with the pedal up and about 12 V with the pedal down.",
@@ -135,6 +225,7 @@ export const TOW_PRO_STAGES: TowProStage[] = [
   {
     id: "mount",
     title: "4. Mount the main unit and the remote head",
+    figures: [],
     steps: [
       "Mount the main unit under the rear seat. Owners zip-tied it to the bracket, or used an Agile under-seat bracket.",
       "A fabricated plate also appears in the same thread: a 1/16 inch aluminum plate on a VHB-taped base, held with thumb screws. That write-up is a Tekonsha dash mount, not a Redarc under-seat photo. Use it only as a fabrication idea.",
@@ -145,6 +236,7 @@ export const TOW_PRO_STAGES: TowProStage[] = [
   {
     id: "test",
     title: "5. Test and calibrate",
+    figures: [5],
     steps: [
       "Before you chase wiring, look at the rear trailer plug. At least one owner found the trailer brake pin missing from the factory. That report is a 13-pin wagon socket. Check the NA 7-pin brake pin the same way.",
       "A blinking green and blue LED means the controller has not finished calibration. A short drive with real brake applications teaches orientation. Manual-override presses alone are a poor substitute once the trigger is live.",
@@ -181,9 +273,9 @@ export const TOW_PRO_SEARCH: { type: string; title: string; sub: string; href: s
   {
     type: "Guide",
     title: "Redarc Tow-Pro Elite install",
-    sub: "NA factory tow package: under-seat pigtail, dead Violet/Orange trigger, diode at the trailer module, calibration.",
+    sub: "NA factory tow package: under-seat pigtail, dead Violet/Orange trigger, diode at the trailer module, calibration. Original diagrams.",
     href: TOW_PRO_PATH,
     keywords:
-      "redarc tow-pro tow pro elite link brake controller trailer install pigtail vio/org violet orange blu/org blue orange fi13 epdk nte506 rhwk-004 rhwk diode trm factory tow package",
+      "redarc tow-pro tow pro elite link brake controller trailer install pigtail vio/org violet orange blu/org blue orange fi13 epdk nte506 rhwk-004 rhwk diode trm factory tow package diagram schematic figure",
   },
 ];

@@ -5,7 +5,7 @@ This grant covers original content in this repository by David Filbey (Filbey & 
 - Written docs and essays in public/docs/
 - Research notes in public/research/, including the claims register, citations, and OSINT findings
 - Explanatory prose in the site sections (components/portal/markup/ and the reference wording around the tools)
-- Original diagrams in public/assets/schematics/, including multiplex_bus_topology.svg and trm_redarc_diode_wiring.svg
+- Original diagrams in public/assets/schematics/, including multiplex_bus_topology.svg, trm_redarc_diode_wiring.svg, tow_pro_zone_overview.svg, tow_pro_pigtail_map.svg, tow_pro_diode_approaches.svg, and tow_pro_seven_pin_test.svg
 
 The TypeScript, React, and CSS that render those pages stay under the MIT license in LICENSE. The words and the original drawings are CC BY 4.0.
 
