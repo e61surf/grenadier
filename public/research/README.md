@@ -37,7 +37,7 @@ Create `sources/<short-kebab-name>.md` with: URL, access date, license (if any),
 
 ### 2026-12-14
 
-Community wiring sheets from `koshari-dev/grenwiring-svg` are vendored under `public/diagrams/wiring/`, pinned to `1680b0a66f41f73d88032fdedd68559dd31e5e5b` (2026-12-02). The owner accepted the copy knowing the upstream repo has no license. The sheets are credited on `/wiring` and are outside both the MIT code license and the CC BY 4.0 content license. Original site writing and the two e61 diagrams moved to CC BY 4.0 (`LICENSE-CONTENT`). Re-import with `node scripts/kb/sync-wiring.mjs <sha>`. The weekly watcher says when a re-sync is available.
+Community wiring sheets from `koshari-dev/grenwiring-svg` are vendored under `public/diagrams/wiring/`, pinned to `3c6b72d8287d9f8772cd380fc41d880b4c845258` (2026-12-19). The Grenadier schematics and workshop sheets are the same drawings as the 2026-12-02 import. The two later commits only add `misc/` files, which the importer does not copy. The owner accepted the copy knowing the upstream repo has no license. The sheets are credited on `/wiring` and are outside both the MIT code license and the CC BY 4.0 content license. Original site writing and the two e61 diagrams moved to CC BY 4.0 (`LICENSE-CONTENT`). Re-import with `node scripts/kb/sync-wiring.mjs <sha>`. The weekly watcher says when a re-sync is available.
 
 ### 2026-12-07
 

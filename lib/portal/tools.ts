@@ -10,7 +10,7 @@ export type ToolRow = {
 export const TOOL_MATRIX: ToolRow[] = [
   {
     tool: "Bosch Grade-X Runtime 2.0",
-    href: "https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/",
+    href: "https://www.etas.com/en/products-services/diagnosis-information-solutions/grade-x/",
     role: "OEM dealer tool",
     layer: "Full app (UDS, cloud)",
     license: "Proprietary OEM",

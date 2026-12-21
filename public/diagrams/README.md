@@ -22,7 +22,7 @@ On 2026-12-14 the owner accepted a copy of [koshari-dev/grenwiring-svg](https://
 | | |
 |---|---|
 | Path | `wiring/` (`schematics/`, `sheets/`, `toc.csv`, `NOTICE.md`, `UPSTREAM.json`) |
-| Pin | `1680b0a66f41f73d88032fdedd68559dd31e5e5b` (2026-12-02, "Add 164 vector wiring diagrams from workshop PDF") |
+| Pin | `3c6b72d8287d9f8772cd380fc41d880b4c845258` (2026-12-19). Grenadier drawings match the 2026-12-02 workshop import. Later commits only add `misc/` files, which the importer does not copy. |
 | Viewer | `/wiring` and `/wiring/<slug>` |
 | Upstream viewer | https://grenadierwiring.netlify.app (kept as an outbound link) |
 | Forum | https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/ |
