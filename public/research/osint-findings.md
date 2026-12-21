@@ -26,7 +26,7 @@ Confidence key: **high** = primary doc / multi-source agreement · **med** = cre
 
 ### Open projects / diagrams
 
-- **[koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg)** — public SVG schematics including bus topology, `ETGW.svg`, `BCM.svg`, `TRM.svg`, power/towing/mod diagrams. Forum: [grenadier wiring schematic SVG github repo](https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/). **No LICENSE file** (GitHub license null). A copy is vendored at the 2026-12-02 commit and shown on `/wiring`, with attribution, and is not claimed as owned content. **Confidence:** **high** existence; **med** electrical accuracy.
+- **[koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg)** — public SVG schematics including bus topology, `ETGW.svg`, `BCM.svg`, `TRM.svg`, power/towing/mod diagrams. Forum: [grenadier wiring schematic SVG github repo](https://www.theineosforum.com/threads/grenadier-wiring-schematic-svg-github-repo.12422109/). **No LICENSE file** (GitHub license null). A copy is vendored at `3c6b72d` (2026-12-19) and shown on `/wiring`, with attribution, and is not claimed as owned content. The Grenadier drawings match the 2026-12-02 workshop import. **Confidence:** **high** existence; **med** electrical accuracy.
 - Forum **Electrical System Schematics** resource (MY24 zip / V1.00 dated 14/12/2022) — often permission-gated. Pre-release / PTO3 caveats noted.
 
 ### Conflict flags

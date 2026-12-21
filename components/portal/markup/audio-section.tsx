@@ -282,7 +282,7 @@ export function AudioSection() {
           <p>
             <a href="https://www.audiotec-fischer.de/en/helix/amplifiers/amplify/2-series/206-dsp" {...ext}>HELIX AMPLIFY 206 DSP</a>{" "}
             (bridged pairs are rated at 4 Ω only),{" "}
-            <a href="https://www.gladen.com/en-us/mosconi/mosconi-pico/mosconi-pico-v2-4-8-dsp" {...ext}>Mosconi PICO V2 4|8 DSP</a>,
+            <a href="https://www.gladen.com/en-us/mosconi/mosconi-pico/mosconi-pico-v2-4-8-dsp-amplifier/" {...ext}>Mosconi PICO V2 4|8 DSP</a>,
             Audison AF M5.11 bit or AF C4.10 bit, or{" "}
             <a href="https://shop.car-u-audio.de/plug-and-play-Soundsystem-V3-fuer-Ineos-Grenadier-und-Quartermaster/KIT-SOUND-GRENADIER-V3" {...ext}>Car-U V3</a>.
           </p>

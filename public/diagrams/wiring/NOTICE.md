@@ -1,6 +1,6 @@
 # NOTICE — community wiring sheets
 
-These SVG files are a copy of [koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg) pinned to commit [`1680b0a66f41f73d88032fdedd68559dd31e5e5b`](https://github.com/koshari-dev/grenwiring-svg/tree/1680b0a66f41f73d88032fdedd68559dd31e5e5b) (2026-12-02).
+These SVG files are a copy of [koshari-dev/grenwiring-svg](https://github.com/koshari-dev/grenwiring-svg) pinned to commit [`3c6b72d8287d9f8772cd380fc41d880b4c845258`](https://github.com/koshari-dev/grenwiring-svg/tree/3c6b72d8287d9f8772cd380fc41d880b4c845258) (2026-12-19).
 
 They are community drawings. The workshop sheets were traced from INEOS workshop material and published by the upstream project. They are not INEOS documents, they are not original to this site, and **this repository does not license them**. They are excluded from the MIT grant in `LICENSE` and from the CC BY 4.0 grant in `LICENSE-CONTENT`. Rights stay with their authors and with whoever holds rights in the workshop material they were drawn from.
 
@@ -8,7 +8,7 @@ They are community drawings. The workshop sheets were traced from INEOS workshop
 
 Git history at the pinned commit:
 
-- koshari-dev <holto@hotmail.com> (34 commits)
+- koshari-dev <holto@hotmail.com> (36 commits)
 
 The log has no other author names and no `Co-authored-by` trailers. The address on those commits is the public git identity of holto, the GitHub account [koshari-dev](https://github.com/koshari-dev). Earlier notes on this site also mentioned KristinaM, Mitchell300, TD5-90, and DenisM. Those names are not in the git history at this pin, so they are not listed as authors of this copy.
 
@@ -24,7 +24,7 @@ The log has no other author names and no `Co-authored-by` trailers. The address 
 | Render failures | 0 |
 
 
-Upstream file links use the pinned commit, for example a root schematic [`TRM.svg`](https://github.com/koshari-dev/grenwiring-svg/blob/1680b0a66f41f73d88032fdedd68559dd31e5e5b/TRM.svg).
+Upstream file links use the pinned commit, for example a root schematic [`TRM.svg`](https://github.com/koshari-dev/grenwiring-svg/blob/3c6b72d8287d9f8772cd380fc41d880b4c845258/TRM.svg).
 
 ## Re-sync
 

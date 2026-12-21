@@ -141,7 +141,7 @@ export const REFERENCES = [
     "id": 24,
     "cat": "CAN_UDS",
     "title": "ETAS Cloud-Hosted Diagnostics Solution for Vehicle Service",
-    "url": "https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/"
+    "url": "https://www.etas.com/en/products-services/diagnosis-information-solutions/grade-x/"
   },
   {
     "id": 25,
@@ -530,8 +530,8 @@ export const REFERENCES = [
   {
     "id": 90,
     "cat": "TOOLS_HW",
-    "title": "Credits: community wiring sheets vendored from koshari-dev/grenwiring-svg at 1680b0a (koshari-dev / holto). Not covered by this site's MIT or CC BY 4.0 grants.",
-    "url": "https://github.com/koshari-dev/grenwiring-svg/tree/1680b0a66f41f73d88032fdedd68559dd31e5e5b"
+    "title": "Credits: community wiring sheets vendored from koshari-dev/grenwiring-svg at 3c6b72d (koshari-dev / holto). Not covered by this site's MIT or CC BY 4.0 grants.",
+    "url": "https://github.com/koshari-dev/grenwiring-svg/tree/3c6b72d8287d9f8772cd380fc41d880b4c845258"
   },
   {
     "id": 91,

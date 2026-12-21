@@ -164,7 +164,7 @@ The VX700/5i takes the head unit’s speaker-level feed up to **16 V RMS**, so t
 
 ### Alternatives
 
-[HELIX AMPLIFY 206 DSP](https://www.audiotec-fischer.de/en/helix/amplifiers/amplify/2-series/206-dsp) (bridge pairs at 4 Ω only), [Mosconi PICO V2 4|8 DSP](https://www.gladen.com/en-us/mosconi/mosconi-pico/mosconi-pico-v2-4-8-dsp), Audison **AF M5.11 bit** or **AF C4.10 bit**, or [Car-U V3](https://shop.car-u-audio.de/plug-and-play-Soundsystem-V3-fuer-Ineos-Grenadier-und-Quartermaster/KIT-SOUND-GRENADIER-V3). V3 is a 360 W four-channel DSP kit: front 16.5 cm woofers, adapters, a 20 cm sub under the passenger seat, harnesses, and an amp plate. The 25 mm A-pillar tweeters are a separate option, and the base box has no rear speakers. The listing does not name the amplifier. Shop price checked 21 Oct 2026 was **€1,789 incl. VAT**. Confirm current availability.
+[HELIX AMPLIFY 206 DSP](https://www.audiotec-fischer.de/en/helix/amplifiers/amplify/2-series/206-dsp) (bridge pairs at 4 Ω only), [Mosconi PICO V2 4|8 DSP](https://www.gladen.com/en-us/mosconi/mosconi-pico/mosconi-pico-v2-4-8-dsp-amplifier/), Audison **AF M5.11 bit** or **AF C4.10 bit**, or [Car-U V3](https://shop.car-u-audio.de/plug-and-play-Soundsystem-V3-fuer-Ineos-Grenadier-und-Quartermaster/KIT-SOUND-GRENADIER-V3). V3 is a 360 W four-channel DSP kit: front 16.5 cm woofers, adapters, a 20 cm sub under the passenger seat, harnesses, and an amp plate. The 25 mm A-pillar tweeters are a separate option, and the base box has no rear speakers. The listing does not name the amplifier. Shop price checked 21 Oct 2026 was **€1,789 incl. VAT**. Confirm current availability.
 
 ### Signal flow
 

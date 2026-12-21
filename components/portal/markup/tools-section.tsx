@@ -86,7 +86,7 @@ export function ToolsSection() {
         <div className="prose">
           <p>
             Dealers run <strong>Grade-X Runtime</strong> (version varies) over{" "}
-            <a href="https://www.etas.com/en/products-services/diagnosis-information-solutions/cloud-hosted-diagnostics-solution/" {...ext}>ETAS cloud-hosted diagnostics</a>.
+            <a href="https://www.etas.com/en/products-services/diagnosis-information-solutions/grade-x/" {...ext}>ETAS cloud-hosted diagnostics</a>.
             Consultancies such as <a href="https://optimotive.co.uk/consultancy/" {...ext}>Optimotive</a> publish Grade-X / ODX capability, though that
             shows consultancy presence rather than a Grenadier product.
           </p>
@@ -114,8 +114,10 @@ export function ToolsSection() {
         <div className="prose">
           <p>
             The community schematics by <a href="https://github.com/koshari-dev" {...ext}>koshari-dev (holto)</a> are not OEM. On 2026-12-02 the upstream repo
-            added 164 sheets taken from a workshop PDF, including the bus topology this site&apos;s bus map follows. Those drawings are now on{" "}
-            <Link href="/wiring">Wiring</Link>, pinned to that commit and credited on every sheet. Git history at the pin names koshari-dev as the only author.
+            added 164 sheets taken from a workshop PDF, including the bus topology this site&apos;s bus map follows. Those drawings are on{" "}
+            <Link href="/wiring">Wiring</Link>, credited on every sheet, and the copy is pinned to commit{" "}
+            <a href="https://github.com/koshari-dev/grenwiring-svg/tree/3c6b72d8287d9f8772cd380fc41d880b4c845258" {...ext}>3c6b72d</a> (2026-12-19).
+            Git history at the pin names koshari-dev as the only author.
             The repo still has no license, so the copies stay the authors&apos; property and are outside this site&apos;s MIT and CC BY 4.0 grants. The set covers the Redarc BCDC
             power schematic, the auxiliary fuse box, AU and NA towing looms, HVAC, diff locks, and winch prep.
           </p>
