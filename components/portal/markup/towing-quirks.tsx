@@ -27,6 +27,19 @@ export function TowingQuirks() {
         </p>
       </div>
       <div className="detail">
+        <h3>NA trucks carry stop and turn on the same rear wire</h3>
+        <p>
+          On the{" "}
+          <Link href="/wiring/48-ph-5-4-1-trm-trailer-module-lhd-sw">MY24 trailer-module sheet</Link>, the NAFTA option feeds trailer-module pins 20 (left, <span className="mono">YE/GY</span>) and 19
+          (right, <span className="mono">BN/GN</span>) from the BCM&apos;s brake-light outputs. The separate turn outputs are marked for other markets. So a tap on either wire should see the brake pedal
+          as well as the turn signal. Pin 9 is the center brake light only. This is read from a community copy of the sheet, not measured.
+        </p>
+        <p>
+          The same sheet runs the module&apos;s trailer outputs to the rear bumper connector <span className="mono">X8</span>, and the 7-pin&apos;s constant 12 V (FI31, 25 A) and electric-brake wire to{" "}
+          <span className="mono">X8_B</span>. The bumper loom takes them on to the socket.
+        </p>
+      </div>
+      <div className="detail">
         <h3>Plug-in brake controllers need a working factory 7-pin</h3>
         <p>
           Redarc&apos;s{" "}
