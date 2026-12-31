@@ -55,7 +55,7 @@ export const TOW_PRO_PARTS = [
 export const TOW_PRO_CAVEATS = [
   "This is a summary of owner reports on The INEOS Forum, not an INEOS procedure. None of it has been checked against workshop information.",
   "It covers a North American truck with the factory tow package: trailer module, 7-pin socket, and the four-wire pigtail. AU and rest-of-world trucks, and the Tow-Pro LINK, are called out separately.",
-  "Identify wires by color and by a meter. One 2025 Quartermaster owner found the trailer-module brake-sense wire as White/Orange rather than Blue/Orange.",
+  "Identify wires by color and by a meter. One 2025 Quartermaster owner found the trailer-module brake-sense wire as White/Orange rather than Blue/Orange. The MY24 workshop sheets agree: White/Orange at pin 9 on a Quartermaster, Blue/Orange on a wagon.",
   "A March 2024 towing software bulletin did not restore the under-seat trigger on the trucks owners kept measuring. A couple of later reports say a dealer or a MY24 truck had a live wire. That is unconfirmed across the fleet.",
   "In Oct 2026 one owner reported 12.4 V on the under-seat trigger of a MY26, and a Phoenix dealer tech said the MY26 bundle had been reliable. Treat that as an open report. Measure your own truck before you skip the trailer-module tap.",
 ];
@@ -72,7 +72,7 @@ export const TOW_PRO_WIRES: TowProWire[] = [
     redarc: "Black",
     role: "12 V constant",
     vehicle: "Yellow/Red",
-    note: "Already fused at FI13. No extra inline fuse on the factory-tow reports.",
+    note: "Already fused: FI13 (40 A) feeds FI25 (25 A), which feeds this wire on the MY24 sheet. No extra inline fuse on the factory-tow reports.",
   },
   {
     redarc: "White",
@@ -112,15 +112,15 @@ export const TOW_PRO_FIGURES: TowProFigure[] = [
   {
     n: 1,
     src: `${TOW_PRO_SCHEMATIC_DIR}/tow_pro_zone_overview.svg`,
-    alt: "Top-down cabin zones for a Tow-Pro Elite install: dash remote head, driver-side FI13, rear passenger seat and ZCASE, right-rear trailer module, and 7-pin socket.",
-    caption: "Where the work sits: dash remote head, FI13, the passenger-seat pigtail, the trailer module, and the 7-pin.",
+    alt: "Top-down cabin zones for a Tow-Pro Elite install: dash remote head, driver-side FI13 and FI25, rear passenger seat and ZCASE, right-rear trailer module, and 7-pin socket.",
+    caption: "Where the work sits: dash remote head, FI13 and FI25, the passenger-seat pigtail, the trailer module, and the 7-pin.",
     kind: "original",
     credit: "Original diagram by this site, CC BY 4.0.",
   },
   {
     n: 2,
     src: `${TOW_PRO_SCHEMATIC_DIR}/tow_pro_pigtail_map.svg`,
-    alt: "Factory four-wire pigtail mapped to the Redarc Tow-Pro Elite: Yellow/Red to Black, Black to White, Grey 12 AWG to Blue, dead Violet/Orange left off, FI13, and the diode-protected trigger into Redarc Red.",
+    alt: "Factory four-wire pigtail mapped to the Redarc Tow-Pro Elite: Yellow/Red to Black, Black to White, Grey 12 AWG to Blue, dead Violet/Orange left off, FI13 and FI25, and the diode-protected trigger into Redarc Red.",
     caption: "Under-seat map. Join Yellow/Red, Black, and Grey. Leave Violet/Orange off until it switches. Feed Redarc Red from the diode.",
     kind: "original",
     credit: "Original diagram by this site, CC BY 4.0.",
@@ -166,7 +166,7 @@ export const TOW_PRO_FIGURES: TowProFigure[] = [
     src: "/diagrams/wiring/schematics/Grenadier_Interior_Electrical_Centre.svg",
     href: "/wiring/grenadier-interior-electrical-centre",
     alt: "Community interior electrical centre drawing covering the under-rear-seat fuse area.",
-    caption: "Preview of the community under-seat fuse drawing, including the brake-provision geography around FI13. Open the wiring viewer for the full sheet.",
+    caption: "Preview of the community under-seat fuse drawing, including the brake-provision geography around FI13 and FI25. Open the wiring viewer for the full sheet.",
     kind: "community",
     credit: "koshari-dev/grenwiring-svg. Third-party, not covered by this site's MIT or CC BY 4.0 grants.",
     width: 1564,
@@ -195,7 +195,7 @@ export const TOW_PRO_STAGES: TowProStage[] = [
     steps: [
       "Remove the plastic covers under the rear seat. The four brake-controller wires are bundled and heat-shrunk on the passenger side, near the ZCASE fuse panel.",
       "Count the wires. Four wires are the brake-controller pigtail. A three-wire bundle in that area is compressor wiring, not the brake controller.",
-      "The Yellow/Red feed is already fused at FI13 under the driver's-side rear seat. The factory-tow installs did not add a second inline fuse.",
+      "The Yellow/Red feed is already fused under the driver's-side rear seat. Owners name FI13. The MY24 sheet shows FI13 (40 A) feeding FI25 (25 A), and FI25 feeding the wire, so check both if it is dead. The factory-tow installs did not add a second inline fuse.",
       "The wire ends are short and sealed with a waxy coat. Strip them without cutting more length than you need.",
     ],
   },

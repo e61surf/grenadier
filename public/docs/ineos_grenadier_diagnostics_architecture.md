@@ -4,7 +4,7 @@
 >
 > - There are more than three domain buses. The sheets show FA-CAN, LP-CAN, FlexRay, CH-CAN, Body-CAN, HMI-CAN, a diagnostic D-CAN and LIN.
 > - FA-CAN is only the engine PCM ↔ gateway link. The transmission (EGS), gear shifter (GWS) and SCR module sit on LP-CAN behind the PCM. The telltale controller is on Body-CAN, and the head unit is on its own HMI-CAN.
-> - The bitrates given below for the internal buses are community figures; the sheets don't state them.
+> - The workshop sheets don't state bitrates for the internal buses. The older Magna V0.29 topology drawing in the same repo prints 500k for FA-CAN, LP-CAN, CH-CAN, Body-CAN and HMI-CAN, and 10 Mb for FlexRay. Nobody has published a measurement.
 > - The gateway and electronics supplier attribution is unresolved. Public partner material credits Haberl Electronic with the entry and gateway hardware, so read "engineered jointly by Magna Steyr and Robert Bosch" and "manufactured by Bosch" below as unconfirmed.
 >
 > The site's [Architecture page](/architecture) carries the corrected model. The sheets themselves are on [Wiring](/wiring). The rest of this paper is unchanged from its original version.

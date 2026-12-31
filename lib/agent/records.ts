@@ -71,7 +71,7 @@ export const CATALOGS: CatalogFile[] = [
   {
     file: "buses.json",
     title: "Buses",
-    description: "DLC (D-CAN), ETGW, powertrain (FA-CAN, LP-CAN, FlexRay), CHCAN, BodyCAN plus HMI-CAN, and LIN, per the Dec 2026 workshop topology sheets. Only the OBD-II DLC bitrate is confirmed at 500 kbps.",
+    description: "DLC (D-CAN), ETGW, powertrain (FA-CAN, LP-CAN, FlexRay), CHCAN, BodyCAN plus HMI-CAN, and LIN, per the Dec 2026 workshop topology sheets. The OBD-II DLC bitrate is confirmed at 500 kbps. Internal bus rates come from the Magna V0.29 topology drawing and have not been measured.",
   },
   {
     file: "uds.json",

@@ -20,7 +20,7 @@ Confidence key: **high** = primary doc / multi-source agreement · **med** = cre
 | Multiplex architecture includes **CAN** (and community discussion of **LIN**; FlexRay sometimes mentioned) | **med** | Forum / schematic discussion; not a full OEM network whitepaper in open web | C-016–C-020 |
 | OBD-II DLC under steering column / driver footwell; CAN on pins **6/14** (ISO 15765 / SAE J1962) | **high** | Owner posts + TSB wording (“VCI connected to the OBD port in the driver’s footwell”) | C-007, C-008 |
 | Diagnostic CAN at legislated **500 kbps** (ISO 15765-4 context) | **high** for DLC rate | Does **not** alone prove every internal domain is 500 kbps | C-001, C-008, C-009 |
-| Domain labels **FACAN / CHCAN / BodyCAN** and “three HS-CAN domains @ 500 kbps” | **low–med** | Live site + community SVG (`BusTopography.svg` / `GrenadierBusTopology_MY24.svg`) — grassroots until schematic confirmation | C-001, C-016–C-018 |
+| Domain labels **FACAN / CHCAN / BodyCAN** and “three HS-CAN domains @ 500 kbps” | **med** | `GrenadierBusTopology_MY24.svg` (Magna title block, V0.29, 14.12.2022) prints 500k on each. No public measurement | C-001, C-016–C-018 |
 | Magna Steyr = series development partner | **high** | Official INEOS media release | C-005 |
 | BMW B58/B57 + ZF 8HP powertrain hardware; vehicle electronics are **INEOS-specific** (BMW ISTA/E-Sys not drop-in) | **high** | OEM partner announcements + owner/tech interviews | C-046–C-049 |
 
@@ -101,7 +101,7 @@ Prefer factory aux / DTP / AFB paths over CAN taps. Dual-battery Redarc BCDC dia
 
 | Finding | Confidence |
 | --- | --- |
-| TRM named ECU; FI14 40A; FI13/FI25 trailer brake provision | **high** |
+| TRM named ECU; FI14 40A, which also feeds FI31 (25A, 7-pin +12 V); trailer brake provision is FI13 (40A) feeding FI25 (25A) on the MY24 sheet | **high** |
 | NA under-seat TBC pigtail; TRM RR quarter; BLU/ORG tap when VIO/ORG dead | **high** (community) |
 | OEM tow needs TRM + harness + hitch + software enable | **med–high** |
 | Diode/isolation when splicing Redarc/Tekonsha to BLU/ORG | **med** |
@@ -130,7 +130,7 @@ Prefer factory aux / DTP / AFB paths over CAN taps. Dual-battery Redarc BCDC dia
 2. Hold `0x068x` ID table pending vehicle capture.
 3. Delete Ford 26V104000 ↔ Grenadier TRM link.
 4. Fix Pelican “verified PIDs” wording.
-5. Confirm domain bitrates from grenwiring/schematics before asserting all buses @ 500 kbps.
+5. Domain bitrates: read from the V0.29 topology drawing on 2026-12-31 (500k). Still wants a measurement on a truck.
 6. Cite Red Noland #1 carefully — Part 4 covers B58/ZF/Tremec powertrain, **not** Magna Steyr+Bosch electronics partnership (use INEOS Magna press + Haberl bulletin instead).
 7. Wiring integration: vendored 2026-12-14 at the owner's request, with attribution, outside the MIT and CC BY 4.0 grants. See `public/diagrams/wiring/NOTICE.md`.
 
